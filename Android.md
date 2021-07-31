@@ -1,6 +1,6 @@
-https://docs.gradle.org/current/release-notes.html
-https://docs.gradle.org/7.2-rc-1/release-notes.html
-https://docs.gradle.org/nightly/release-notes.html
+* https://docs.gradle.org/current/release-notes.html
+* https://docs.gradle.org/7.2-rc-1/release-notes.html
+* https://docs.gradle.org/nightly/release-notes.html
 
 https://maven.google.com/web/index.html#com.android.tools.build:gradle
 
