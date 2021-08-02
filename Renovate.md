@@ -1,0 +1,3 @@
+- https://docs.renovatebot.com/presets-config/
+- https://docs.renovatebot.com/presets-default/
+  - https://docs.renovatebot.com/configuration-options/
