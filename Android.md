@@ -5,6 +5,6 @@
 - https://developer.android.com/ndk/downloads
 - https://developer.android.com/ndk/downloads#beta-downloads
 
-https://maven.google.com/web/index.html#com.android.tools.build:gradle
+* https://maven.google.com/web/index.html#com.android.tools.build:gradle
 
-https://androidstudio.googleblog.com/
+- https://androidstudio.googleblog.com/
