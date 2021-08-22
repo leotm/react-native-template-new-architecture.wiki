@@ -1,10 +1,15 @@
+# Android Studio
+* https://androidstudio.googleblog.com
+* https://developer.android.com/studio/releases
+
+# Gradle
 * https://docs.gradle.org/current/release-notes.html
 * https://docs.gradle.org/X.X-rc-X/release-notes.html
 * https://docs.gradle.org/nightly/release-notes.html
 
-- https://developer.android.com/ndk/downloads
-- https://developer.android.com/ndk/downloads#beta-downloads
-
+## AGP
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 
-- https://androidstudio.googleblog.com/
+# NDK
+* https://developer.android.com/ndk/downloads
+* https://developer.android.com/ndk/downloads#beta-downloads
