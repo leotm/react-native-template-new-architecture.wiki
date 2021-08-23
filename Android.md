@@ -7,6 +7,8 @@
 * https://docs.gradle.org/X.X-rc-X/release-notes.html
 * https://docs.gradle.org/nightly/release-notes.html
 
+- https://gradle.com/training
+
 # AGP
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
