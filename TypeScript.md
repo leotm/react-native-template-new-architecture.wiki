@@ -1,7 +1,7 @@
 # 4.4 beta
 https://devblogs.microsoft.com/typescript/announcing-typescript-4-4-beta
 
-# Control flow analysis of aliased conditional expressions and discriminants
+## Control flow analysis of aliased conditional expressions and discriminants
 https://github.com/microsoft/TypeScript/pull/44730
 
 # Design Goals
