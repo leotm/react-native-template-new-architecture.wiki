@@ -16,3 +16,5 @@
 # React Native EU 2021 - Virtual Conference: Day II
 
 https://www.youtube.com/watch?v=fkrTGpBMAu8
+
+# [Discord](https://discord.com/invite/4Uzbr8md)
