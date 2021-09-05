@@ -27,4 +27,4 @@
 * 7:35 PM - Akshat Paul: Real Time video communication made easy with React Native (and WebRTC) 
 * 7:55 PM - Wojciech Kwiatek: Creating a VoIP app in React Native - the beginner's guide
 
-# [Discord](https://discord.com/invite/4Uzbr8md)
+# [Discord](https://discord.gg/u5Kqf2G3)
