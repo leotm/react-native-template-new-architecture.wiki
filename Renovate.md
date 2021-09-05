@@ -5,3 +5,7 @@
 # Dashboard
 
 https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescript
+
+# Dependency Dashboard (aka Master Issue)
+
+https://github.com/leotm/react-native-template-typescript/issues/71
