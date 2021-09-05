@@ -18,12 +18,10 @@
 * 3:00 PM - Lorenzo Sciandra, Tommy Nguyen: Improve all the repos - exploring Microsoft’s DevExp
 * 3:30 PM - Paweł Trysła: Code Splitting in React Native
 * 3:55 PM - Monica Restrepo: What went wrong?! Deep dive into debugging React Native applications
-* 4:10-4:25 PM - Break
 * 4:25 PM - Grant Sander: Modern Animating in React Native - an Introduction to Reanimated V2
 * 4:55 PM - Alexander Kuttig: Animate everything - How to use Animations with 60 fps
 * 5:35 PM - Mateo Silguero: H*ck yourself
 * 5:55 PM - Thor Schaeff: “Show me the money” - securely accepting payments in React Native apps
-* 6:20-6:50 PM - Break
 * 6:50 PM - Louis Zawadzki: Going 100% TDD with React Native Testing Library
 * 7:15 PM - Lars Thorup: Sub-second integration tests for your React Native app and Bluetooth device
 * 7:35 PM - Akshat Paul: Real Time video communication made easy with React Native (and WebRTC) 
