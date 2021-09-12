@@ -4,4 +4,4 @@
 * verify apple via brave
 * xcode 13b5 (9.7 GB)
 * macOS Public Beta Access Utility Profile
-* macOS Monterey beta (11.71 GB)
+* macOS Monterey beta (11.71 GB) [install 1 hr]
