@@ -1,0 +1,7 @@
+default apple verification via safari with auto fingerprint bugged
+brew
+brave
+verify apple via brave
+xcode 13b5 (9.7 GB)
+macOS Public Beta Access Utility Profile
+macOS Monterey beta (11.71 GB)
