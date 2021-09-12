@@ -8,3 +8,4 @@
 * xcode-select -install (CLI tools) install eta 125 hrs (⊙＿⊙')
 * android-studio-preview-canary
 * [Wiki - React Native - Setup](https://github.com/leotm/react-native-template-typescript/wiki/React-Native#setup)
+* Initial Preview v3: Google APIs System Image (1.3 GB)
