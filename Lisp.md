@@ -1,3 +1,7 @@
+# The Nature of Lisp
+
+https://www.defmacro.org/ramblings/lisp.html
+
 # Structure and Interpretation of Computer Programs
 
 https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html
