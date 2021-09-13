@@ -6,6 +6,6 @@
 * macOS Public Beta Access Utility Profile
 * macOS Monterey beta (11.71 GB) install eta 1 hr
 * xcode-select -install (CLI tools) install eta 125 hrs (⊙＿⊙')
-* android-studio-preview-canary
+* android-studio-preview-canary (not booting, downgrade to prev canary)
 * [React Native - Setup](https://github.com/leotm/react-native-template-typescript/wiki/React-Native#setup)
 * Initial Preview v3: Google APIs System Image (1.3 GB)
