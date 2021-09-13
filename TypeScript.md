@@ -6,3 +6,11 @@ https://github.com/microsoft/TypeScript/pull/44730
 
 # Design Goals
 https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
+
+# Deep Dive
+
+https://www.typescriptlang.org/docs/handbook/declaration-files/deep-dive.html
+
+# Deep Dive (Basarat)
+
+https://basarat.gitbook.io/typescript
