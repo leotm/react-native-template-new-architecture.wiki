@@ -18,6 +18,10 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 https://www.typescriptlang.org/docs/handbook/declaration-files/deep-dive.html
 
+# TSConfig
+
+https://www.typescriptlang.org/tsconfig
+
 # Deep Dive (Basarat)
 
 https://basarat.gitbook.io/typescript
