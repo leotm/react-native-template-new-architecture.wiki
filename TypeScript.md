@@ -1,3 +1,7 @@
+# Blog
+
+https://devblogs.microsoft.com/typescript
+
 # 4.4 beta
 
 https://devblogs.microsoft.com/typescript/announcing-typescript-4-4-beta
