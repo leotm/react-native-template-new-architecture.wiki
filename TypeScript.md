@@ -14,10 +14,11 @@ https://devblogs.microsoft.com/typescript/announcing-typescript-4-3
 
 https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
-# Deep Dive
+# Deep Dives
 
-https://www.typescriptlang.org/docs/handbook/declaration-files/deep-dive.html
+- Official: https://www.typescriptlang.org/docs/handbook/declaration-files/deep-dive.html
+- Unofficial: https://basarat.gitbook.io/typescript
 
-# Deep Dive (Basarat)
+# TSConfig
 
-https://basarat.gitbook.io/typescript
+https://www.typescriptlang.org/tsconfig
