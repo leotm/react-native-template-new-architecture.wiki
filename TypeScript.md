@@ -6,9 +6,7 @@ https://devblogs.microsoft.com/typescript
 
 https://devblogs.microsoft.com/typescript/announcing-typescript-4-4
 
-## Control flow analysis of aliased conditional expressions and discriminants
-
-https://github.com/microsoft/TypeScript/pull/44730
+_https://github.com/microsoft/TypeScript/pull/44730_
 
 # 4.3
 
