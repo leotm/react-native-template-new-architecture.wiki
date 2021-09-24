@@ -5,7 +5,7 @@
 * xcode 13b5 (9.7 GB)
 * macOS Public Beta Access Utility Profile
 * macOS Monterey beta (11.71 GB) install eta 1 hr
-* xcode-select -install (CLI tools) install eta 125 hrs (⊙＿⊙')
+* xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
 * adoptopenjdk (17)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
 * yarn (set version canary)
