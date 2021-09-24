@@ -9,3 +9,7 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 # macOS beta
 
 https://beta.apple.com/sp/betaprogram/guide#macos
+
+# XCode beta
+
+https://developer.apple.com/download
