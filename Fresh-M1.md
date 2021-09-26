@@ -1,6 +1,5 @@
 * default apple verification via safari with auto fingerprint bugged
 * brew
-* brew tap homebrew/cask-versions
 * brave-browser-nightly
 * verify apple
 * xcode 13b5 (9.7 GB)
