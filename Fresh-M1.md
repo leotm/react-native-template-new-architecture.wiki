@@ -11,5 +11,6 @@
 * yarn (set version canary)
 * [React Native - Setup](https://github.com/leotm/react-native-template-typescript/wiki/React-Native#setup)
 * Initial Preview v3: Google APIs System Image (1.3 GB)
+* flux
 
 Note differences in [others](https://amanhimself.dev/blog/setup-macbook-m1)
