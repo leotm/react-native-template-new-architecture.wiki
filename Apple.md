@@ -12,4 +12,4 @@ https://beta.apple.com/sp/betaprogram/guide#macos
 
 # XCode beta
 
-https://developer.apple.com/download
+https://developer.apple.com/download/all/?q=xcode%2013%20beta
