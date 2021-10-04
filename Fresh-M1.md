@@ -2,7 +2,7 @@
 * brew
 * brave-browser-nightly
 * verify apple
-* xcode 13b5 (9.7 GB)
+* Xcode 13b5 (9.7 GB)
 * macOS Public Beta Access Utility Profile
 * macOS Monterey beta (11.71 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
