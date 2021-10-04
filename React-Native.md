@@ -8,6 +8,10 @@ https://reactnative.dev/blog
 
 https://blog.logrocket.com
 
+# JS Env
+
+https://reactnative.dev/docs/javascript-environment
+
 # Setup
 
 https://reactnative.dev/docs/environment-setup
