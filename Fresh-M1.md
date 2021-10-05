@@ -1,3 +1,5 @@
+# Setup
+
 * default apple verification via safari with auto fingerprint bugged
 * brew
 * brave-browser-nightly
