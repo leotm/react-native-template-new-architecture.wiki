@@ -9,3 +9,7 @@ https://rnfirebase.io
 # Realm
 
 https://docs.mongodb.com/realm/tutorial/react-native
+
+# WatermelonDB
+
+https://nozbe.github.io/WatermelonDB
