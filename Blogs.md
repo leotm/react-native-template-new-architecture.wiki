@@ -1,10 +1,8 @@
-# Blogs
-
-## Official
+# Official
 
 https://reactnative.dev/blog
 
-## LogRocket
+# LogRocket
 
 https://blog.logrocket.com
 
