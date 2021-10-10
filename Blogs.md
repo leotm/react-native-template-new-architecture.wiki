@@ -4,11 +4,7 @@
 
 https://reactnative.dev/blog
 
-## Unofficial
+## LogRocket
 
 https://blog.logrocket.com
-
-# JS Env
-
-https://reactnative.dev/docs/javascript-environment
 
