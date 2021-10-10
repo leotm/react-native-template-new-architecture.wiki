@@ -1,6 +1,8 @@
 # React Navigation
 
-https://reactnavigation.org
+## React Navigation 6.x, freshly baked out the oven
+
+https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s
 
 # React Native Navigation
 
