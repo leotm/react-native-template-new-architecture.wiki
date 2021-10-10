@@ -22,8 +22,6 @@ https://reactnative.dev/docs/environment-setup
 
 https://github.com/facebook/react-native/tree/main/template
 
-https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample
-
 ## Unofficial
 
 https://github.com/leotm/react-native-template-typescript
