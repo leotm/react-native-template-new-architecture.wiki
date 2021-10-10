@@ -1,3 +1,7 @@
-# Discussions
+# Proposal
 
 https://github.com/react-native-community/discussions-and-proposals/issues/4
+
+# The New React Native: Bringing the Fabric renderer to the “Facebook” app
+
+https://www.youtube.com/watch?v=xKOkILSLs0Q&t=3985s
