@@ -12,10 +12,6 @@ https://blog.logrocket.com
 
 https://reactnative.dev/docs/javascript-environment
 
-# Setup
-
-https://reactnative.dev/docs/environment-setup
-
 # Templates
 
 ## Official
