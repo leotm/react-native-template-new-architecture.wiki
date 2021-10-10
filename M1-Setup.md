@@ -11,7 +11,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * adoptopenjdk (17)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
 * yarn (set version canary)
-* [React Native - Setup](https://github.com/leotm/react-native-template-typescript/wiki/React-Native#setup)
+* [Setting up the development environment](https://reactnative.dev/docs/environment-setup)
 * Initial Preview v3: Google APIs System Image (1.3 GB)
 * flux
 
