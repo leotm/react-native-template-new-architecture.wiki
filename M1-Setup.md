@@ -15,8 +15,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 * Initial Preview v3: Google APIs System Image (1.3 GB)
 * flux
 
-Looks like i forgot to mention Cocoapods with brew?
-
 Note differences in [others](https://amanhimself.dev/blog/setup-macbook-m1)
 
 https://medium.com/ayuth/iterm2-zsh-oh-my-zsh-the-most-power-full-of-terminal-on-macos-bdb2823fb04c
