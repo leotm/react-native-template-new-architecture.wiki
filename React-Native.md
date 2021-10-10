@@ -12,14 +12,3 @@ https://blog.logrocket.com
 
 https://reactnative.dev/docs/javascript-environment
 
-# Templates
-
-## Official
-
-https://github.com/facebook/react-native/tree/main/template
-
-## Unofficial
-
-https://github.com/leotm/react-native-template-typescript
-
-https://github.com/react-native-community/react-native-template-typescript
