@@ -28,7 +28,7 @@ https://github.com/infinitered/ignite/tree/master/boilerplate
   - theme
     - index
     - fonts
-    - colour
+    - colours
     - palette
     - spacing
     - timing?
