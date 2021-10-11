@@ -4,6 +4,16 @@
 
 https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s
 
+- Jan15 NavigatorIOS, native, smooth, limited styling
+- Mar15 (RN Android launch) Navigator, JS, customisable
+- Feb16 NavigationExperimental (fb), low level, customisable, hard
+- Mar16 React Native Navigation (Wix), screens separate registered upfront, JS + some native, not everything pos
+- Jun16 ExNavigation (Expo) JS, tabs/drawer/etc, customisable
+- Sep16 Native Navigation (airbnb) Easier brownfield integration, screens registered upfront
+- Jan17 React Navigation 4 (community/fb/expo) JS, customisable, screens static API
+- Feb20 React Navigation 5 (community/fb/expo) dynamic API, component-based, hard migration
+-    21 React Navigation 6, screen props, @react-navigation/elements for any app, easier transitions, easier headers, transparent modals, easier nav from outside components (redux), flat nav tree for less nesting (TS, perf, etc), Stack.Group (config, not fragments, good perf, no nesting), renders header by default, Native navigation - native primitives (perf), some default type checking, declare root type (declaration merging), Flipper - React Navigation (Redux Devtools not flexible) and not using Chrome Debugger, migration guide (breaking changes, deprecations, mix v5/v6 pkgs), GitHub Discussions
+
 ## Example
 
 https://github.com/react-navigation/react-navigation/tree/main/example
