@@ -1,18 +1,4 @@
 ```
-├── src/MyApp
-│   ├── assets
-│   │   ├── animations
-│   │   ├── fonts
-│   │   ├── icons
-│   │   └── images
-│   └── utils
-├── bin
-├── e2e
-├── storybook
-└── App.tsx
-```
-
-```
 src/MyApp
 ├── assets
 │   ├── animations
