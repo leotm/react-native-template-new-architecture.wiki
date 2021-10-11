@@ -28,23 +28,13 @@ src/MyApp
 │   └── typography
 ├── types
 ├── utils
+│   └── storage
 └── App.tsx
 bin
+├── postInstall
+└── setup
 e2e
 storybook
+└── views
+test
 ```
-
-│   ├── Avatar.js
-│   ├── Button.js
-│   └── List.js
-
-- app
-  - utils
-    - storage
-- bin
-  - postInstall
-  - setup
-- e2e
-- storybook
-  - views
-- test
