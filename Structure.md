@@ -28,6 +28,7 @@ src/MyApp
 │   ├── timing?
 │   └── typography
 ├── types
+│   └── enums
 ├── utils
 │   └── storage
 └── App.tsx
