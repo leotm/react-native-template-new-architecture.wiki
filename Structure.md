@@ -17,6 +17,7 @@ src/MyApp
 ├── screens
 ├── services
 │   ├── api
+│   ├── mocks?
 │   └── reactotron
 ├── theme
 │   ├── index
