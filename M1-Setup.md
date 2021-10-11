@@ -3,6 +3,7 @@
 _Default apple verification via safari with auto fingerprint bugged_
 * brew
 * brave-browser-nightly
+* open -a 'Brave Browser Nightly'
 * verify apple
 * Xcode 13b5 (9.7 GB)
 * macOS Public Beta Access Utility Profile
