@@ -11,6 +11,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
 * adoptopenjdk (17)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
+* android-platform-tools
 * yarn (set version canary)
 * [Setting up the development environment](https://reactnative.dev/docs/environment-setup)
 * Initial Preview v3: Google APIs System Image (1.3 GB)
