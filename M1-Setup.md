@@ -12,7 +12,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * adoptopenjdk (17)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
 * android-platform-tools
-* android-file-transfer
+* android-file-transfer, adb devices, Allow USB debugging (auth)
 * yarn (set version canary)
 * [Setting up the development environment](https://reactnative.dev/docs/environment-setup)
 * Initial Preview v3: Google APIs System Image (1.3 GB)
