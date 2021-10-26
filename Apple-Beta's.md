@@ -1,5 +1,7 @@
 # macOS Public Beta Access Utility
 
+_Enrol in Apple Developer Seed Programme_
+
 https://beta.apple.com/sp/download/1013338
 
 # iOS beta
