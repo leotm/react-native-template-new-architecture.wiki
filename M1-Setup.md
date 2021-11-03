@@ -18,6 +18,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 * flux
 
-Note differences in [others](https://amanhimself.dev/blog/setup-macbook-m1)
+NB diffs in [others](https://amanhimself.dev/blog/setup-macbook-m1)
 
 https://medium.com/ayuth/iterm2-zsh-oh-my-zsh-the-most-power-full-of-terminal-on-macos-bdb2823fb04c
