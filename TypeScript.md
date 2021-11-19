@@ -2,9 +2,9 @@
 
 https://devblogs.microsoft.com/typescript
 
-# 4.5 Beta
+# 4.5
 
-https://devblogs.microsoft.com/typescript/announcing-typescript-4-5-beta
+https://devblogs.microsoft.com/typescript/announcing-typescript-4-5
 
 # 4.4
 
