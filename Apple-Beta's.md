@@ -1,3 +1,7 @@
+⚠️ _Disclaimer: [Careful tho](https://www.reddit.com/r/MacOSBeta/comments/qwcbq6/this_is_really_bad_bug/)_ ⚠️
+
+---
+
 # macOS Public Beta Access Utility
 
 _Enrol in Apple Developer Seed Programme_
