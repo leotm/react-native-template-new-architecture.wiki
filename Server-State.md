@@ -2,6 +2,10 @@
 
 https://react-query.tanstack.com/react-native
 
+# SWR
+
+https://github.com/vercel/swr
+
 # RTK Query
 
 https://redux-toolkit.js.org/rtk-query/overview
