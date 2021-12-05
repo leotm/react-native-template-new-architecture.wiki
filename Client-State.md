@@ -21,3 +21,7 @@ https://github.com/pmndrs/valtio
 # RTK (Redux)
 
 https://redux-toolkit.js.org
+
+# Akita
+
+https://datorama.github.io/akita
