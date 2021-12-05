@@ -2,9 +2,9 @@
 
 https://github.com/pmndrs/zustand
 
-Jotai
+# Jotai
 
-# https://github.com/pmndrs/jotai
+https://github.com/pmndrs/jotai
 
 # Valtio
 
