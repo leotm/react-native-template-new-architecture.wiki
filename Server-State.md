@@ -16,4 +16,4 @@ https://redux-toolkit.js.org/rtk-query/overview
 
 ## GraphQL only
 
-
+https://github.com/leotm/react-native-template-typescript/wiki/GraphQL
