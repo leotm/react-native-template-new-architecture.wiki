@@ -1,6 +1,6 @@
 - Errors
 - Performance
-- Analytics
+- (Analytics)
 
 # LogRocket
 
