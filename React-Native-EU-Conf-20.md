@@ -14,3 +14,9 @@ Getting the links
 for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(item.children[0].href) }
 // or firstElementChild
 ```
+
+Putting 'em together
+
+```js
+for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(`[${item.firstElementChild.href}](${item.firstElementChild.firstElementChild.children[2].children[1].children[1].innerHTML})`) }
+```
