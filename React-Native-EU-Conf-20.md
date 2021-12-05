@@ -15,12 +15,11 @@ for (const item of document.querySelectorAll('[id=playlist-items]')) { console.l
 // or firstElementChild
 ```
 
-Putting 'em together (old skool Vanilla JS awakening 🤯)
+Putting 'em all together (old skool Vanilla JS awakening 🤯)
 
 ```js
 for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(`[${item.firstElementChild.href}](${item.firstElementChild.firstElementChild.children[2].children[1].children[1].innerHTML})`) }
 ```
-
 
 - [React Native EU 2020: Eli White - Modernizing React Native’s JavaScript](https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=1)
 - [React Native EU 2020: Steven Moyes - Building For Desktops And Dual Screens](https://www.youtube.com/watch?v=gWOrCedNR9M&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=2)
