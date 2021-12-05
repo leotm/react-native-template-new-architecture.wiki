@@ -11,5 +11,6 @@ for (const item of document.getElementsByTagName('h4')) { console.log(item.child
 Getting the links
 
 ```js
-for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(item.children[0].href) } // or firstElementChild
+for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(item.children[0].href) }
+// or firstElementChild
 ```
