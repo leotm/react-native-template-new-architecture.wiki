@@ -1,0 +1,8 @@
+- release: adopt, crash-free sessions, handled/unhandled, issues
+- kno: device/sourcemaps/breadcrumbs
+- fps (2), ram (2), nested views (cached)
+- network rtt be/fe
+- ci/cd e2e screens/vids
+- git/github issues(regressions)/pr's/commits
+- bc hillchart
+- analytics during payment, receipt info
