@@ -1,10 +1,8 @@
-# RN New
+# RN Old->New
 
+![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
-
-# RN Old
-
-
+_TODO: More detailed/extended diagram_
 
 # JS (browser)
 
