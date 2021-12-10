@@ -2,6 +2,8 @@
 
 _Default apple verification via safari with auto fingerprint bugged_
 * brew
+* iterm2
+* zsh
 * brave-browser-nightly
 * open -a 'Brave Browser Nightly'
 * verify apple
@@ -19,5 +21,3 @@ _Default apple verification via safari with auto fingerprint bugged_
 * flux
 
 NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs
-
-https://medium.com/ayuth/iterm2-zsh-oh-my-zsh-the-most-power-full-of-terminal-on-macos-bdb2823fb04c
