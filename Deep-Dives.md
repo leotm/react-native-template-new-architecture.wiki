@@ -1,3 +1,13 @@
+# React Native RFCs
+
+https://github.com/react-native-community/discussions-and-proposals/pulls
+
+# React RFCs
+
+https://github.com/reactjs/rfcs/pulls
+
+---
+
 # default Module imports
 
 https://esdiscuss.org/topic/moduleimport
@@ -6,13 +16,13 @@ https://esdiscuss.org/topic/moduleimport
 
 https://docs.renovatebot.com/dependency-pinning
 
-# React Native RFCs
+# React defaultProps for FCs
 
-https://github.com/react-native-community/discussions-and-proposals/pulls
+https://github.com/facebook/react/issues/16970
 
-# React RFCs
+# eslint react-hooks/exhaustive-deps
 
-https://github.com/reactjs/rfcs/pulls
+https://github.com/facebook/react/issues/14920
 
 ---
 
