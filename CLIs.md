@@ -16,6 +16,6 @@ https://github.com/infinitered/ignite
 
 https://github.com/nrwl/nx-react-native
 
-## Guide
+## Blog
 
-https://blog.nrwl.io/introducing-react-native-support-for-nx-48d335e90c89
+https://blog.nrwl.io
