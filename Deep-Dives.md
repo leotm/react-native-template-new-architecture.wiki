@@ -6,6 +6,10 @@ https://esdiscuss.org/topic/moduleimport
 
 https://docs.renovatebot.com/dependency-pinning
 
+# React RFCs
+
+https://github.com/reactjs/rfcs/pulls
+
 ---
 
 https://github.com/leotm/react-native-template-typescript/wiki/TypeScript#deep-dives
