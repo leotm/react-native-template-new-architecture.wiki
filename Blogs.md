@@ -6,3 +6,6 @@ https://reactnative.dev/blog
 
 https://blog.logrocket.com
 
+# This Week In React
+
+https://www.getrevue.co/profile/thisweekinreact
