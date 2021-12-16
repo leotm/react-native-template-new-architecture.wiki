@@ -1,4 +1,4 @@
-- RN: nav, css-in-js, JSI, bridge
+- RN: nav, css-in-js, JSI (bridge)
 - React: hooks, FC, lifecycle, VDOM
 - JS: fp, immutability, pure components, stateless functions, ES5-13
 - TS: conventions/patterns, FE/BE
