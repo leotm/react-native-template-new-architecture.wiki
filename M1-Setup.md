@@ -20,11 +20,12 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [Setting up the development environment](https://reactnative.dev/docs/environment-setup)
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 * flux
-* vysor
 * rectangle
-* negative
+* flipper
 * reactotron
+* vysor
 * github
 * vpn
+* negative
 
 NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs
