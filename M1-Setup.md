@@ -24,5 +24,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 * rectangle
 * negative
 * reactotron
+* github
 
 NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs
