@@ -21,5 +21,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 * flux
 * vysor
+* rectangle
 
 NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs
