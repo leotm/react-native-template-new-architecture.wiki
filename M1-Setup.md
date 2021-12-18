@@ -28,4 +28,13 @@ _Default apple verification via safari with auto fingerprint bugged_
 * vpn
 * negative
 
-NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs
+_NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs_
+
+---
+
+# Erasing
+
+- [What to do before you sell, give away, or trade in your Mac
+](https://support.apple.com/en-us/HT201065)
+- [Erase all content and settings on Mac
+](https://support.apple.com/en-gb/HT212749)
