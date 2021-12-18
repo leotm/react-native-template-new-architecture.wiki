@@ -36,5 +36,6 @@ _NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs_
 
 - [What to do before you sell, give away, or trade in your Mac
 ](https://support.apple.com/en-us/HT201065)
-- [Erase all content and settings on Mac
+  - [8 Use Disk Utility to erase a Mac with Apple silicon]()
+    - [Erase all content and settings on Mac
 ](https://support.apple.com/en-gb/HT212749)
