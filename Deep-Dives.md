@@ -16,6 +16,10 @@ https://esdiscuss.org/topic/moduleimport
 
 https://docs.renovatebot.com/dependency-pinning
 
+# a hundred things i learned working on the react team 
+
+https://twitter.com/dan_abramov/status/1470613731071696896
+
 # React defaultProps for FCs
 
 https://github.com/facebook/react/issues/16970
