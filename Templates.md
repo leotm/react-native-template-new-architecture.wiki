@@ -4,6 +4,10 @@
 
 https://github.com/facebook/react-native/tree/main/template
 
+## Facebook RNTester
+
+https://github.com/facebook/react-native/tree/main/packages/rn-tester
+
 ## Community
 
 https://github.com/react-native-community/react-native-template-typescript/tree/master/template
