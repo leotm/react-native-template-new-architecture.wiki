@@ -2,8 +2,8 @@
 - React: hooks, FC, lifecycle, VDOM
 - JS: fp, immutability, pure components, stateless functions, ES5-13
 - TS: conventions/patterns, FE/BE
-- CI/CD: bundle (Re.Pack, Metro), lint (ESlint, Lint Staged), format (Prettier), commit hooks (Husky), pipeline (M1, BitRise), CodePush (AppCenter), code sign (Fastlane match, cloud), deploy/publish (Fastlane deliver/supply, BitRise Ship Beta), beta's (Fastlane), screenshots (Fastlane, Detox), vids (Detox)
-- Testing: E2E testing (Detox), UI regression testing (Reg Suit), unit (snapshot) tests (Jest, Mocha, Chai)
+- CI/CD: bundle (Re.Pack, Metro), lint (ESlint, Lint Staged), format (Prettier), commit hooks (Husky), pipeline (M1, BitRise), CodePush (AppCenter), code sign (Fastlane match, cloud), deploy/publish (Fastlane deliver/supply, BitRise Ship Beta), beta's (Fastlane), screenshots (Fastlane, Reg Suite, Detox), vids (Detox)
+- Testing: E2E (Detox), UI regressions (Reg Suit, Loki, Jest snapshots), units (Jest, Mocha, Chai)
 - RESTful/GraphQL arch/conventions
 - DB: Neo4j, SQL, NoSQL
 
