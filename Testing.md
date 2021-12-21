@@ -2,9 +2,9 @@
 
 - E2E (Detox)
 - components (RNTL)
+- units (Jest, Mocha, Chai)
 - render snapshots (Jest)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
-- units (Jest, Mocha, Chai)
 - screens (Loki, Detox)
 - vids (Detox)
 
