@@ -1,3 +1,5 @@
+_Oh ye YoungLispers_
+
 # RTFM
 
 https://docs.racket-lang.org/sicp-manual/SICP_Language.html
