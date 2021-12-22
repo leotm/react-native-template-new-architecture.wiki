@@ -2,7 +2,7 @@
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
-_TODO: More detailed/extended diagram textgenned_
+_TODO: More detailed/extended diagram textgenned - integrate with draw.io incl. VS Code Insiders plugin?_
 
 # JS (browser)
 
