@@ -1,3 +1,9 @@
+# Static Analysis
+
+- types (TypeScript)
+- rules (ESLint > Lint Staged)
+- formatting (Prettier)
+
 # Overview
 
 - E2E (Detox)
