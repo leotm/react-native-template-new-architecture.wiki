@@ -1,6 +1,6 @@
 # Coming soon
 
-[This project](https://github.com/leotm/react-native-template-typescript/projects/1#card-65643765) to e.g. choose which Client State lib u want
+[This project](https://github.com/leotm/react-native-template-typescript/projects/1#card-65643765) to e.g. choose which [Client State](https://github.com/leotm/react-native-template-typescript/wiki/Client-State) lib u want
 
 # Community
 
