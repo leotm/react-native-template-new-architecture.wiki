@@ -7,7 +7,7 @@
 # Overview
 
 - E2E (Detox)
-- components (RNTL)
+- component interactions (RNTL)
 - units (Jest, Mocha, Chai)
 - component render snapshots (Jest)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
