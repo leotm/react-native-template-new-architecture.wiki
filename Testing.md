@@ -4,7 +4,7 @@
 - rules (ESLint > Lint Staged)
 - formatting (Prettier)
 
-# Overview
+# Tests
 
 - E2E (Detox)
 - component interactions (RNTL)
