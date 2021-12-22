@@ -1,3 +1,7 @@
+# Coming soon
+
+[This project](https://github.com/leotm/react-native-template-typescript/projects/1#card-65643765) to e.g. choose which Client State lib u want
+
 # Community
 
 https://github.com/react-native-community/cli
