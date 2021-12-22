@@ -10,6 +10,10 @@ https://callstack.com/blog
 
 https://blog.logrocket.com
 
+# The Pragmatic Engineer
+
+https://blog.pragmaticengineer.com
+
 # This Week In React
 
 https://www.getrevue.co/profile/thisweekinreact
