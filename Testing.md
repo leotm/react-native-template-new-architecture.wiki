@@ -14,4 +14,6 @@
 - screens (Loki, Detox)
 - vids (Detox)
 
+---
+
 https://reactnative.dev/docs/testing-overview
