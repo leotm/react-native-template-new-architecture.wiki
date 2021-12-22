@@ -2,6 +2,9 @@
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
+[📚 The New Architecture Playbook
+](https://github.com/facebook/react-native-website/pull/2879)
+
 _TODO: More detailed/extended diagram textgenned - integrate with draw.io incl. VS Code Insiders plugin?_
 
 # JS (browser)
