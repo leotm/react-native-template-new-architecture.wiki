@@ -11,3 +11,7 @@ https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescr
 # Dependency Dashboard (aka Master Issue)
 
 https://github.com/leotm/react-native-template-typescript/issues/71
+
+# Issues
+
+## e.g. typescript hangs on 4.5 beta, never moves to e.g. 4.5.4 stable
