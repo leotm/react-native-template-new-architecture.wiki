@@ -12,6 +12,7 @@
 # AGP
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
+* https://android.googlesource.com/platform/tools/base/+log
 
 # NDK
 * https://developer.android.com/ndk/downloads
