@@ -1,0 +1,21 @@
+![Capture](https://media4.giphy.com/media/Plg469Oxmig6lowyVM/giphy.gif?cid=ecf05e47uul7s1wjgzc6s6w7zy894dfpp7xaoy8mw7s4bvbl&rid=giphy.gif&ct=g)
+
+# Android
+
+- Build Tool CLI: Gradle Wrapper
+- Dev Tool UI: Android Studio
+
+# iOS
+- Build Tool CLI: [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
+- Dev Tool UI: Xcode
+
+# Automation tool
+
+- fastlane (CLI)
+
+# CI workflow (yml)
+
+- GitHub Actions
+  - (Fastlane)
+- BitRise
+  - (Fastlane)
