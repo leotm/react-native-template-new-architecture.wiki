@@ -10,4 +10,10 @@ This is the complete Xcode developer toolset for Apple Watch, Apple TV, iPhone, 
 
 The Command Line Tools enable UNIX-style development via Terminal by installing command line developer tools, as well as macOS SDK frameworks and headers. Many useful tools are included, such as the Apple LLVM compiler, linker, and Make. If you use Xcode, these tools are also embedded within the Xcode IDE.
 
+## xcodebuild
+
+## xcrun
+
+## xctrace
+
 
