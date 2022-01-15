@@ -3,11 +3,11 @@
 # Android
 
 - Build Tool / Bundler (CLI): Gradle Wrapper
-- Dev Tool UI: Android Studio
+- Dev Tool (UI): Android Studio
 
 # iOS
-- Build Tool Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
-- Dev Tool UI: Xcode
+- Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
+- Dev Tool (UI): Xcode
 
 # Automation tool
 
