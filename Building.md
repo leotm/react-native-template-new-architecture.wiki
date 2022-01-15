@@ -15,10 +15,12 @@
 
 # CI workflow (yml)
 
-- GitHub Actions
-  - GA step / (Fastlane)
-- BitRise
-  - GA step / (Fastlane)
+- GitHub Actions / BitRise
+  - CI step / (Fastlane step)
+
+# Host
+
+- Remote / self
 
 ---
 
