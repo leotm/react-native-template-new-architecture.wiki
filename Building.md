@@ -6,7 +6,7 @@
 - Dev Tool UI: Android Studio
 
 # iOS
-- Build Tool CLI: [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
+- Build Tool Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
 - Dev Tool UI: Xcode
 
 # Automation tool
