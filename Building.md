@@ -3,7 +3,7 @@
 # Android
 
 - Build Tool / Bundler (CLI): Gradle Wrapper (via fastlane)
-- Dev Tool (UI): Android Studio [stable / Preview - RC, Canary]
+- Dev Tool (UI): Android Studio [stable / Preview - RC/Canary]
 
 # iOS
 
