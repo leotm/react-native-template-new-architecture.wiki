@@ -7,7 +7,7 @@
 
 # iOS
 - Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
-- Dev Tool (UI): Xcode
+- Dev Tool (UI): Xcode [stable / beta]
 
 # Automation tool
 
