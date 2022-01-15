@@ -21,6 +21,15 @@
 # CI workflow (yml)
 
 - GitHub Actions / BitRise
-  - CI step / (Fastlane step)
+  - Xcode - Build and Analyze
+  - iOS (build and test on sim)
+  - Java with Gradle (wrapper)
+  - Android CI (Gradle)
+  - fastlane
+  - Super Linter
+- BitRise
+  - CocoaPods / Cert/Profile install / Xcode Archive/Export
+  - Android Build
+  - fastlane
 - Host
   - Remote / self
