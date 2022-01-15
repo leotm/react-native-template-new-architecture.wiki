@@ -10,7 +10,7 @@
 - Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
 - Dev Tool (UI): Xcode [stable / beta]
 
-# JS bundler
+# JS bundle/sourcemap gen
 
 - Metro (via RN CLI) / Re.Pack
 
