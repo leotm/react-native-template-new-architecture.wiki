@@ -12,7 +12,7 @@
 
 # JS bundler
 
-- Metro (RN CLI) / Re.Pack (CLI)
+- Metro (via RN CLI) / Re.Pack
 
 # Automation tool
 
