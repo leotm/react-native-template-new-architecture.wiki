@@ -10,6 +10,10 @@
 - Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
 - Dev Tool (UI): Xcode [stable / beta]
 
+# JS bundler
+
+- Metro / Re.Pack (CLI)
+
 # Automation tool
 
 - fastlane (CLI)
@@ -22,7 +26,3 @@
 # Host
 
 - Remote / self
-
-# JS bundler
-
-- Metro / Re.Pack (CLI)
