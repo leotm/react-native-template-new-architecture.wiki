@@ -22,7 +22,5 @@
 
 - GitHub Actions / BitRise
   - CI step / (Fastlane step)
-
-# Host
-
-- Remote / self
+- Host
+  - Remote / self
