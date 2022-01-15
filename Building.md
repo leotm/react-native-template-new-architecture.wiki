@@ -19,3 +19,10 @@
   - (Fastlane)
 - BitRise
   - (Fastlane)
+
+---
+
+# Development-only
+
+- Build Tool / Bundler (CLI): Metro / Re.Pack
+- Dev Tool (UI): Flipper / Reactotron
