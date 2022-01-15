@@ -2,7 +2,7 @@
 
 # Android
 
-- Build Tool CLI: Gradle Wrapper
+- Build Tool / Bundler (CLI): Gradle Wrapper
 - Dev Tool UI: Android Studio
 
 # iOS
