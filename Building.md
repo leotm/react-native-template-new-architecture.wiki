@@ -2,12 +2,12 @@
 
 # Android
 
-- Build Tool / Bundler (CLI): Gradle Wrapper (via Fastlane)
+- Build Tool / Bundler (CLI): Gradle Wrapper (via fastlane)
 - Dev Tool (UI): Android Studio [stable / Preview - RC, Canary]
 
 # iOS
 
-- Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
+- Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild) (via fastlane)
 - Dev Tool (UI): Xcode [stable / beta]
 
 # JS bundle/sourcemap gen
