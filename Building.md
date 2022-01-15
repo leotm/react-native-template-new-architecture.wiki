@@ -16,9 +16,9 @@
 # CI workflow (yml)
 
 - GitHub Actions
-  - (Fastlane)
+  - GA step / (Fastlane)
 - BitRise
-  - (Fastlane)
+  - GA step / (Fastlane)
 
 ---
 
