@@ -6,6 +6,7 @@
 - Dev Tool (UI): Android Studio [stable / Preview - RC, Canary]
 
 # iOS
+
 - Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild)
 - Dev Tool (UI): Xcode [stable / beta]
 
@@ -22,9 +23,6 @@
 
 - Remote / self
 
----
+# JS bundler
 
-# Development-only
-
-- Build Tool / Bundler (CLI): Metro / Re.Pack
-- Dev Tool (UI): Flipper / Reactotron
+- Metro / Re.Pack (CLI)
