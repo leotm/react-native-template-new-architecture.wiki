@@ -9,3 +9,9 @@ https://www.youtube.com/watch?v=Q_18-Y4RyNw&t=12790s
 # RevenueCat
 
 https://docs.revenuecat.com/docs/reactnative
+
+# Crypto
+
+## Ramp Network
+
+https://docs.ramp.network/mobile/react-native-sdk
