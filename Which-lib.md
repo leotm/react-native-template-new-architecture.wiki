@@ -1,6 +1,7 @@
 - RN SDK
 - Features
 - Team
+- Perf
 - Last updated
 - RN Demo? Last updated
 - Issues
