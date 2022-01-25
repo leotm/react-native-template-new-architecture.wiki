@@ -18,3 +18,9 @@ https://docs.ramp.network/mobile/react-native-sdk
 
 # Architecture
 
+- BE data
+- Google prices incl/excl tax
+- Apple price tiers matrix
+- One-time / Subscription
+- Receipt validation
+- Inc: Diagram generated from text
