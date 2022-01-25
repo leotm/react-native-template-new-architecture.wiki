@@ -1,3 +1,3 @@
-# 18
+# Blog
 
-https://reactjs.org/blog/2021/06/08/the-plan-for-react-18.html
+https://reactjs.org/blog
