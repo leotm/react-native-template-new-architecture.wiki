@@ -52,6 +52,10 @@ https://github.com/infinitered/ignite/tree/master/boilerplate
 
 </details>
 
-# Nx
+# Nx (super verbose)
 
 https://github.com/nrwl/nx-react-native
+
+# Storybook
+
+https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
