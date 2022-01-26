@@ -67,7 +67,7 @@ https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 https://github.com/nrwl/nx-react-native
 
 - Super verbose structure (each module own package.json/tsconfig/etc)
-- Typical simplified project
+- Typical simplified proj/repo
   - @rn-app-1
   - @rn-app-2
   - @rn-shared-ui
