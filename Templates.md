@@ -4,19 +4,19 @@
 
 https://github.com/leotm/react-native-template-typescript
 
-## Facebook
+## Facebook (js)
 
 https://github.com/facebook/react-native/tree/main/template
 
-## Facebook RNTester
+## Facebook RNTester (js)
 
 https://github.com/facebook/react-native/tree/main/packages/rn-tester
 
-## Community
+## Community (ts)
 
 https://github.com/react-native-community/react-native-template-typescript/tree/master/template
 
-# Ignite
+# Ignite (ts, cli)
 
 https://github.com/infinitered/ignite/tree/master/boilerplate
 
@@ -56,10 +56,14 @@ https://github.com/infinitered/ignite/tree/master/boilerplate
 
 </details>
 
-# Nx (super verbose)
-
-https://github.com/nrwl/nx-react-native
-
 # Storybook
 
 https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
+
+---
+
+# [Archived] Nx (ts, cli)
+
+https://github.com/nrwl/nx-react-native
+
+_Structure super verbose, but multiple RN apps sharing UI in 1 repo possible_
