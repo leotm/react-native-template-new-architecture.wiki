@@ -62,8 +62,12 @@ https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 
 ---
 
-# [Archived] Nx (ts, cli)
+# <s>Nx (ts, cli)</s>
 
 https://github.com/nrwl/nx-react-native
 
-_Structure super verbose, but multiple RN apps sharing UI in 1 repo possible_
+- Super verbose structure (each module own package.json/tsconfig/etc)
+- Typical simplified project
+  - @rn-app-1
+  - @rn-app-2
+  - @rn-shared-ui
