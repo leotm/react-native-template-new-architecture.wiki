@@ -56,7 +56,7 @@ https://github.com/infinitered/ignite/tree/master/boilerplate
 
 </details>
 
-# Storybook
+# Storybook (ts)
 
 https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 
