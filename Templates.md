@@ -1,6 +1,6 @@
 # Templates
 
-# Bleeding Edge Nightly (this)
+## Bleeding Edge Nightly (this)
 
 https://github.com/leotm/react-native-template-typescript
 
