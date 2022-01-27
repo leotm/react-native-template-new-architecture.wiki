@@ -4,6 +4,8 @@
 
 https://www.tabnine.com/code/javascript/modules/react-native
 
+https://changelog.com/podcast/472
+
 # Kite
 
 https://www.kite.com/javascript
