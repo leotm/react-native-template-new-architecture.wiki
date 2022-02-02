@@ -12,7 +12,7 @@
 # useState (RU)
 
 - component UI state, render initial state/props and changes
-- use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state
+- use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state or GraphQL client 
 
 ```tsx
 const Counter = ({ initialCount }) => {
