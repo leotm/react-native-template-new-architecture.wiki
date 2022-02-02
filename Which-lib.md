@@ -1,9 +1,0 @@
-- RN SDK
-- Features
-- Team
-- Perf
-- Last updated
-- RN Demo? Last updated
-- Issues
-- Downloads/stars/forks
-- if on reactnative.directory, score
