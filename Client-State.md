@@ -8,9 +8,15 @@
 - React lifecycle methods
 - Structure
 
+# useState
+
+- CRU
+- consider 1st a [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib
+
 # useReducer
 
-- complex logic, multiple sub-values, next state depends on prev one
+- CRUD
+- complex logic, multiple sub-values, nextState depends on prevState
 
 # Context
 
@@ -31,6 +37,11 @@ export const ContextA = createContext({}/string)
 import { ContextA } from App
 useContext(ContextA) // read/consume and sub
 ```
+
+# useReducer + Context
+
+- large component trees
+
 
 # Zustand
 
