@@ -54,7 +54,7 @@ const Counter = () => {
 - consider 1st
   - `{children}`
   - inversion of control (JSX props)
-- perf problem: extra consumer re-renders when provider's parent re-renders (comparing obj ref id using _Object.is_), unless Context.Provider value added from `useState`
+- re-renders all consumers when provider's parent re-renders (comparing {} ref id using _Object.is_), unless Context.Provider value added from `useState`
 
 ```tsx
 // App
