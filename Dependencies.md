@@ -1,6 +1,11 @@
-# Security dependabot alerts
+# [Security](https://github.com/leotm/react-native-template-typescript/security)
 
-False positives from build tools
+- [dependabot](https://github.com/leotm/react-native-template-typescript/security/dependabot)
+- false positives from build tools annoying
+
+# Update tool
+
+- [Renovate](https://github.com/leotm/react-native-template-typescript/wiki/Renovate)
 
 # Resolutions
 
