@@ -8,64 +8,84 @@
 - React lifecycle methods
 - Structure
 
-# useState
+# useState (RU)
 
-- CRU
-- consider 1st a [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib
+- component UI state, render initial state/props and changes
+- use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state
 
-# useReducer
+```tsx
+const Counter = ({ initialCount }) => {
+  const [count, setCount] = useState(initialCount)
+  return (
+    <>
+      Count: {count}
+      <Button onPress={() => setCount(initialCount)}>Reset</button>
+      <Button onPress={() => setCount(prevCount => prevCount - 1)}>-</button>
+      <Button onPress={() => setCount(prevCount => prevCount + 1)}>+</button>
+    </>
+  )
+}
+```
+
+# useReducer (CRUD)
 
 - CRUD
 - complex logic, multiple sub-values, nextState depends on prevState
 
 ```tsx
-const init = {count: 0}
+const initialState = { count: 0 }
 
 const reducer = (state, action) => {
   switch (action.type) {
     case 'increment':
-      return {count: state.count + 1}
+      return { count: state.count + 1 }
     case 'decrement':
-      return {count: state.count - 1}
+      return { count: state.count - 1 }
     default:
       throw new Error()
   }
 }
 
 const Counter = () => {
-  const [state, dispatch] = useReducer(reducer, init)
+  const [state, dispatch] = useReducer(reducer, initialState)
   return (
     <>
-      Count: {state.count}
-      <button onClick={() => dispatch({type: 'decrement'})}>-</button>
-      <button onClick={() => dispatch({type: 'increment'})}>+</button>
+      Count: { state.count }
+      <button onClick={() => dispatch({ type: 'decrement' })}>-</button>
+      <button onClick={() => dispatch({ type: 'increment' })}>+</button>
     </>
   )
 }
 ```
 
-# Context
+# Context (deep RU)
 
-- some data, needs sharing, to many components, at various nesting levels
-- only for compound components (e.g. List > Item)
-- sub to re-render changes
-- ignores _shouldComponentUpdate_
-- e.g. user, theme, locale
-- consider 1st
-  - `{children}`
-  - inversion of control (JSX props)
-- re-renders all consumers when provider's parent re-renders (comparing {} ref id using _Object.is_), unless Context.Provider value added from `useState`
+- some data changes rarely (e.g. user, theme, locale) needs sharing to many shallow/deeply nested components
+- subscribe to re-render changes (ignoring _shouldComponentUpdate_)
+- consider 1st `{children}` and inversion of control (JSX props)
+- all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into small contexts of compound components (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
 
 ```tsx
-// App
-export const ContextA = createContext({}/string)
-<ContextA.Provider>...<App>...
-// Component
-import { ContextA } from App
-useContext(ContextA) // read/consume and sub
+
+const ContextA = createContext({ something: 'initValue' })
+
+export const Root = () =>
+  <ContextA.Provider value={{ something: 'newValue' }}>
+    <App />
+  </ContextA.Provider>
+
+const DeepChild = () => {
+  const { something } = useContext(ContextA) // subscribe to consume (read)
+  return (
+    <Text>
+      { something }
+    </Text>
+  )
+}
+
 ```
 
-# useReducer + Context
+# useReducer + Context (CRUD + deep)
 
 - large component trees
 
