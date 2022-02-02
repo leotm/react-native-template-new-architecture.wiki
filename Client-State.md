@@ -178,3 +178,7 @@ https://redux-toolkit.js.org
 # Akita
 
 https://datorama.github.io/akita
+
+# XState/fsm
+
+https://github.com/statelyai/xstate/tree/main/packages/xstate-fsm
