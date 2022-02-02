@@ -18,6 +18,32 @@
 - CRUD
 - complex logic, multiple sub-values, nextState depends on prevState
 
+```tsx
+const init = {count: 0}
+
+const reducer = (state, action) => {
+  switch (action.type) {
+    case 'increment':
+      return {count: state.count + 1}
+    case 'decrement':
+      return {count: state.count - 1}
+    default:
+      throw new Error()
+  }
+}
+
+const Counter = () => {
+  const [state, dispatch] = useReducer(reducer, init)
+  return (
+    <>
+      Count: {state.count}
+      <button onClick={() => dispatch({type: 'decrement'})}>-</button>
+      <button onClick={() => dispatch({type: 'increment'})}>+</button>
+    </>
+  )
+}
+```
+
 # Context
 
 - some data, needs sharing, to many components, at various nesting levels
@@ -42,6 +68,26 @@ useContext(ContextA) // read/consume and sub
 
 - large component trees
 
+```tsx
+const TodosDispatch = createContext(null)
+
+const TodosApp = () => {
+  // `dispatch` unchanged between re-renders
+  const [todos, dispatch] = useReducer(todosReducer)
+  return (
+    <TodosDispatch.Provider value={dispatch}>
+      <DeepTree todos={todos} />
+    </TodosDispatch.Provider>
+  )
+}
+
+const DeepChild = (props) => {
+  const dispatch = useContext(TodosDispatch)
+  return (
+    <button onClick={dispatch({ type: 'add', text: 'hello' })}>Add todo</button>
+  )
+}
+```
 
 # Zustand
 
