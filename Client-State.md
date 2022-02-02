@@ -85,7 +85,7 @@ const DeepChild = () => {
 
 ```
 
-# useReducer + Context (CRUD + deep)
+# useReducer + Context (CRUD + deep RU)
 
 - large component trees
 
