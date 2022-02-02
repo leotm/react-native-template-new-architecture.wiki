@@ -47,6 +47,7 @@ const Counter = () => {
 # Context
 
 - some data, needs sharing, to many components, at various nesting levels
+- only for compound components (e.g. List > Item)
 - sub to re-render changes
 - ignores _shouldComponentUpdate_
 - e.g. user, theme, locale
