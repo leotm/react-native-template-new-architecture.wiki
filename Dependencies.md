@@ -13,11 +13,17 @@ False positives from build tools
   }
 ```
 
+- visible
+- many to one
+
 ## Yarn selective (yarn.lock)
 
 ```sh
 yarn set resolution immer@npm:1.10.0 ^9.0.6
 ```
+
+- strict 1 to 1
+- hidden from `package.json`
 
 # Which
 
