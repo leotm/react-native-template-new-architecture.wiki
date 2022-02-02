@@ -4,7 +4,7 @@ False positives from build tools
 
 # Resolutions
 
-## package.json resolution
+## package.json
 
 ```json
   "resolutions": {
@@ -13,7 +13,7 @@ False positives from build tools
   }
 ```
 
-## Yarn selective resolution (yarn.lock)
+## Yarn selective (yarn.lock)
 
 ```sh
 yarn set resolution immer@npm:1.10.0 ^9.0.6
