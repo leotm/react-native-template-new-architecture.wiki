@@ -2,13 +2,14 @@
 
 # Architecture
 
+- Pub-sub store(global-state)-components
+- Immutable React elements
 - Reactive / atomic / unidirectional (top-down) / bidirectional
 - Persistence
 - Mutability
-- Comparison algo's
-- Re-rendering nodes
-- Pub-sub store-components
-- React lifecycle methods
+- React DOM re-rendering/updating
+- Comparison/Reconciliation
+- React lifecycle methods affected
 - Structure
 
 # useState (RU)
