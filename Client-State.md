@@ -3,8 +3,10 @@
 # Architecture
 
 - Reactive / Atomic / Uni-Directional / Bi-Directional
-- Comparison algorithms
-- Re-rendering tree
+- Persistence
+- Mutability
+- Comparison algo's
+- Re-rendering nodes
 - Pub-sub store-components
 - React lifecycle methods
 - Structure
