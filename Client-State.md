@@ -2,7 +2,7 @@
 
 # Architecture
 
-- Reactive / Atomic / Uni-Directional / Bi-Directional
+- Reactive / atomic / unidirectional (top-down) / bidirectional
 - Persistence
 - Mutability
 - Comparison algo's
