@@ -16,8 +16,13 @@
 + Team
 + Project specs/size
 
-# useState (RU)
+# this.setState (13)
 
+- classy 🎩
+
+# useState (19) RU
+
+- RU (Read-Update)
 - component UI state, render initial state/props and changes
 - use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state or GraphQL client 
 
@@ -35,9 +40,8 @@ const Counter = ({ initialCount }) => {
 }
 ```
 
-# useReducer (CRUD)
+# useReducer (19) CRUD
 
-- CRUD
 - complex logic, multiple sub-values, nextState depends on prevState
 
 ```tsx
@@ -66,8 +70,9 @@ const Counter = () => {
 }
 ```
 
-# Context (18)
+# Context (18) deep RU
 
+- RU (Read-Update)
 - <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many deeply/shallow nested components</b>
 - subscribe to re-render changes (ignoring _shouldComponentUpdate_)
 - consider 1st `{children}` and inversion of control (JSX props)
