@@ -190,6 +190,7 @@ export default function App() {
 # Valtio
 
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
+- https://github.com/pmndrs/eslint-plugin-valtio
 
 # Akita
 
