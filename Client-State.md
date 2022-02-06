@@ -21,6 +21,8 @@
 - classy 🎩
 - goto [useState](https://github.com/leotm/react-native-template-typescript/wiki/Client-State/_edit#usestate-19-ru)
 
+# <s>Recompose (18)</s>
+
 # Context (18) deep RU
 
 - RU (Read-Update)
