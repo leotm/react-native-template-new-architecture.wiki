@@ -13,6 +13,9 @@
 - (React lifecycle methods skipped)
 - Structure
 
++ Team
++ Project size
+
 # useState (RU)
 
 - component UI state, render initial state/props and changes
