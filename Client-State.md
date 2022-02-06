@@ -3,7 +3,7 @@
 # Architecture
 
 - Pub-sub
-  - store (shared global state)
+  - store (shared/global state)
   - components (immutable React.element attribs/children)
 - Reactive / atomic / unidirectional (top-down) / bidirectional
 - State Persistence
@@ -65,7 +65,7 @@ const Counter = () => {
 
 # Context (deep RU)
 
-- some data changes rarely (e.g. user, theme, locale) needs sharing to many shallow/deeply nested components
+- <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many shallow/deeply nested components</b>
 - subscribe to re-render changes (ignoring _shouldComponentUpdate_)
 - consider 1st `{children}` and inversion of control (JSX props)
 - all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into small contexts of compound components (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
