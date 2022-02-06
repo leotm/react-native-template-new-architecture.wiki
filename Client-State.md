@@ -132,7 +132,7 @@ const DeepChild = (props) => {
 
 https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
 
-# Zustand
+# Zustand (19) CRUD
 
 ```tsx
 import React from 'react'
@@ -175,7 +175,7 @@ export default function App() {
 }
 ```
 
-# Jotai
+# Jotai (20)
 
 https://github.com/pmndrs/jotai
 
@@ -187,8 +187,9 @@ https://github.com/pmndrs/valtio
 
 https://datorama.github.io/akita
 
-# Recoil (experimental)
+# <s>Recoil</s> (20)
 
+- <b>experimental</b>
 - small app
 
 ---
