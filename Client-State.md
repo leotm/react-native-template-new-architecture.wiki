@@ -138,6 +138,8 @@ const DeepChild = (props) => {
 
 # Zustand (19) CRUD
 
+- https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
+
 ```tsx
 import React from 'react'
 import create from 'zustand'
