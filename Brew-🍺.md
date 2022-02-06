@@ -1,6 +1,6 @@
 ![Capture](https://media0.giphy.com/media/zrj0yPfw3kGTS/giphy.gif?cid=790b76110284837d0e9cf403a2c90bea5d59c50039fb95af&rid=giphy.gif&ct=g)
 
-# Allow alternate versions
+# Allow alternate casks
 
 ```sh
 brew tap homebrew/cask-versions
@@ -16,6 +16,15 @@ https://github.com/Homebrew/homebrew-cask-versions/tree/master/Casks
 # Remote
 brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/86a44a0a552c673a05f11018459c9f5faae3becc/Formula/python@2.rb
 # Local
+brew install leo/python2/python@2.7.17
+# or
 brew install /opt/homebrew/Library/Taps/<user>/homebrew-python2/Formula/python@2.7.17.rb
+# or
 brew install /usr/local/Homebrew/Library/Taps/<user>/homebrew-python2/Formula/python@2.7.17.rb
+```
+
+## Remove
+
+```sh
+brew untap <user>/python2
 ```
