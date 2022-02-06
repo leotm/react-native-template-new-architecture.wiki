@@ -1,5 +1,3 @@
-![Capture](https://i.imgur.com/GJr9SwK.gif)
-
 # Android Studio
 * https://androidstudio.googleblog.com
 * https://developer.android.com/studio/releases
