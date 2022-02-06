@@ -14,7 +14,7 @@
 - Structure
 
 + Team
-+ Project size
++ Project specs/size
 
 # useState (RU)
 
