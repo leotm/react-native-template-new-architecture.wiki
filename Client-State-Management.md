@@ -11,7 +11,7 @@
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
 - (React lifecycle methods skipped)
-- Structure
+- Code Structure
 
 + Team
 + Project specs/size
@@ -22,9 +22,9 @@
 
 # <s>Recompose (18)</s>
 
-# Context (18) deep RU
+# Context (18)
 
-- RU (Read-Update)
+- deep Read-Update's
 - <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many deeply/shallow nested components</b>
 - subscribe to re-render changes (ignoring _shouldComponentUpdate_)
 - consider 1st `{children}` and inversion of control (JSX props)
@@ -50,9 +50,9 @@ const DeepChild = () => {
 
 ```
 
-# useState (19) RU
+# useState (19)
 
-- RU (Read-Update)
+- Read-Update's
 - component UI state, render initial state/props and changes
 - use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state or GraphQL client 
 
@@ -70,7 +70,7 @@ const Counter = ({ initialCount }) => {
 }
 ```
 
-# useReducer (19) CRUD
+# useReducer (19)
 
 - complex logic, multiple sub-values, nextState depends on prevState
 
@@ -100,7 +100,7 @@ const Counter = () => {
 }
 ```
 
-# useReducer + Context (CRUD + deep RU)
+# useReducer + Context
 
 - large component trees
 
@@ -182,7 +182,7 @@ export default function App() {
 }
 ```
 
-# Jotai (20)
+# Jotai (20) Atoms (bottom-up)
 
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
@@ -197,7 +197,7 @@ export default function App() {
 - RxJS
 - OOP
 
-# <s>Recoil</s> (20)
+# <s>Recoil</s> (20) Atoms (bottom-up)
 
 - <b>experimental</b>
 - small app
