@@ -66,9 +66,9 @@ const Counter = () => {
 }
 ```
 
-# Context (deep RU)
+# Context (18)
 
-- <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many shallow/deeply nested components</b>
+- <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many deeply/shallow nested components</b>
 - subscribe to re-render changes (ignoring _shouldComponentUpdate_)
 - consider 1st `{children}` and inversion of control (JSX props)
 - all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into small contexts of compound components (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
@@ -118,6 +118,15 @@ const DeepChild = (props) => {
 }
 ```
 
+# Redux (15) - RTK
+
+- low boilerplate
+- 
+
+# MobX (16) - MST
+
+https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
+
 # Zustand
 
 ```tsx
@@ -159,7 +168,6 @@ export default function App() {
     </>
   )
 }
-
 ```
 
 # Jotai
@@ -170,21 +178,13 @@ https://github.com/pmndrs/jotai
 
 https://github.com/pmndrs/valtio
 
-# MST (MobX)
-
-https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
-
-# Recoil
-
-https://github.com/pmndrs/valtio
-
-# RTK (Redux)
-
-https://redux-toolkit.js.org
-
 # Akita
 
 https://datorama.github.io/akita
+
+# Recoil (experimental)
+
+- small app
 
 ---
 
