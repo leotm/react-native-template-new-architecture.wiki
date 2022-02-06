@@ -136,7 +136,7 @@ const DeepChild = (props) => {
 - RxJS
 - https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
 
-# Zustand (19) CRUD
+# Zustand (19)
 
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
