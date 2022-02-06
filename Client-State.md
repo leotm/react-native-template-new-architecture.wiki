@@ -16,7 +16,7 @@
 + Team
 + Project specs/size
 
-# this.setState (13)
+# this.setState (13) RU
 
 - classy 🎩
 - goto [useState](https://github.com/leotm/react-native-template-typescript/wiki/Client-State/_edit#usestate-19-ru)
