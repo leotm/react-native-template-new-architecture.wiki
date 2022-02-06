@@ -21,6 +21,17 @@
 - Read-Update's
 - classy 🎩
 
+# Redux (15) - RTK
+
+- low boilerplate
+- redux-observable
+  - RxJS
+
+# MobX (16) - MST
+
+- RxJS
+- https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
+
 # <s>Recompose (18)</s>
 
 # Context (18)
@@ -125,17 +136,6 @@ const DeepChild = (props) => {
   )
 }
 ```
-
-# Redux (15) - RTK
-
-- low boilerplate
-- redux-observable
-  - RxJS
-
-# MobX (16) - MST
-
-- RxJS
-- https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
 
 # Zustand (19)
 
