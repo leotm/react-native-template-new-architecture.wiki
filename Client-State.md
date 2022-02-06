@@ -130,7 +130,8 @@ const DeepChild = (props) => {
 
 # MobX (16) - MST
 
-https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
+- RxJS
+- https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
 
 # Zustand (19) CRUD
 
