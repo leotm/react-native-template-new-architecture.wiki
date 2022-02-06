@@ -10,7 +10,7 @@
 - State Mutability
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
-- (React lifecycle methods affected)
+- (React lifecycle methods skipped)
 - Structure
 
 # useState (RU)
