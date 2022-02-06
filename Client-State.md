@@ -192,6 +192,8 @@ https://datorama.github.io/akita
 - <b>experimental</b>
 - small app
 
+# useSelectedContext (21)
+
 ---
 
 # XState/fsm
