@@ -183,7 +183,7 @@ export default function App() {
 }
 ```
 
-# Jotai (20) Atoms (bottom-up)
+# Jotai (20) atoms (bottom-up)
 
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
@@ -198,7 +198,7 @@ export default function App() {
 - RxJS
 - OOP
 
-# <s>Recoil</s> (20) Atoms (bottom-up)
+# <s>Recoil</s> (20) atoms (bottom-up)
 
 - <b>experimental</b>
 - small app
