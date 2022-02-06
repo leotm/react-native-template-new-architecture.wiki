@@ -12,8 +12,8 @@ https://nozbe.github.io/WatermelonDB
 
 # Realm
 
-https://docs.mongodb.com/realm/tutorial/react-native
-https://docs.mongodb.com/realm/sdk/react-native/
+- https://docs.mongodb.com/realm/tutorial/react-native
+- https://docs.mongodb.com/realm/sdk/react-native
 
 # PouchDB
 
