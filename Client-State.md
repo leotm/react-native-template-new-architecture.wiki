@@ -138,6 +138,7 @@ const DeepChild = (props) => {
 
 # Zustand (19) CRUD
 
+- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 
 ```tsx
@@ -183,11 +184,12 @@ export default function App() {
 
 # Jotai (20)
 
-https://github.com/pmndrs/jotai
+- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
+- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
 
 # Valtio
 
-https://github.com/pmndrs/valtio
+- https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 
 # Akita
 
@@ -197,6 +199,7 @@ https://datorama.github.io/akita
 
 - <b>experimental</b>
 - small app
+- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
 
 # useSelectedContext (21)
 
