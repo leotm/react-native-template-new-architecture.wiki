@@ -4,10 +4,10 @@
 
 - Pub-sub
   - store (shared global state)
-  - components (immutable React.element's)
+  - components (immutable React.element attribs/children)
 - Reactive / atomic / unidirectional (top-down) / bidirectional
-- Persistence
-- Mutability
+- State Persistence
+- State Mutability
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
 - (React lifecycle methods affected)
