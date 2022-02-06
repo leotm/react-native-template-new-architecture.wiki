@@ -127,7 +127,6 @@ const DeepChild = (props) => {
 # Redux (15) - RTK
 
 - low boilerplate
-- 
 
 # MobX (16) - MST
 
