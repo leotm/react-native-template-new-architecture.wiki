@@ -194,7 +194,8 @@ export default function App() {
 
 # Akita
 
-https://datorama.github.io/akita
+- RxJS
+- OOP
 
 # <s>Recoil</s> (20)
 
