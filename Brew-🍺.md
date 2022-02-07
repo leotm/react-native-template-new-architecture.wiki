@@ -13,6 +13,8 @@ https://github.com/Homebrew/homebrew-cask-versions/tree/master/Casks
 # Custom
 
 ```sh
+# Extract
+
 # Remote
 brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/86a44a0a552c673a05f11018459c9f5faae3becc/Formula/python@2.rb
 # Local
