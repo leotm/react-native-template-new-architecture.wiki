@@ -4,6 +4,8 @@
 
 [📚 The New Architecture Playbook
 ](https://github.com/facebook/react-native-website/pull/2879)
+- new NativeModule system TurboModule
+- new Renderer Fabric
 
 _TODO: More detailed/extended diagram textgenned - integrate with draw.io incl. VS Code Insiders plugin?_
 
