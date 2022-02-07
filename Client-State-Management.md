@@ -5,7 +5,7 @@
 - Pub-sub
   - store (shared/global state)
   - components (immutable React.element attribs/children)
-- Reactive / atomic (bottom-up) / unidirectional (1 obj, top-down) / bidirectional
+- Reactive / top-down / bottom-up (atoms) / bidirectional
 - State Persistence
 - State Mutability
 - Memoising / React DOM re-rendering/updating
