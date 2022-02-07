@@ -25,7 +25,7 @@
 
 - predictable/restrictive state mutations
 - global store obj
-- [immutable](https://redux.js.org/faq/immutable-data) state (emit actions)
+- [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
 - low boilerplate (RTK)
 - redux-observable
   - RxJS
