@@ -21,16 +21,16 @@
 - Read-Update's
 - classy 🎩
 
-# Redux (15)
+# Redux (15) top-down
 
-- predictable/restrictive state mutations
 - global store obj
+- predictable (restrictive) state mutations
 - [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
 - low boilerplate (RTK 18)
 - redux-observable
   - RxJS
 
-# MobX (16) - MST
+# MobX (16) bidirectional
 
 - RxJS
 - https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
@@ -140,7 +140,7 @@ const DeepChild = (props) => {
 }
 ```
 
-# Zustand (19) top-down (1 obj)
+# Zustand (19) top-down
 
 - store/update outside React
 - immutable state
@@ -198,7 +198,7 @@ export default function App() {
 - code splitting
 - https://jotai.org/docs/basics/comparison
 
-# Valtio
+# Valtio (21) bidirectional
 
 - mutable state
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
