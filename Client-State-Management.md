@@ -204,9 +204,13 @@ export default function App() {
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 - https://github.com/pmndrs/eslint-plugin-valtio
 
-# Akita
+# Effector (18)
 
-- RxJS
+- Reactive
+
+# Akita (18)
+
+- Reactive / RxJS
 - OOP
 
 # <s>Recoil</s> (20) bottom-up (atoms)
