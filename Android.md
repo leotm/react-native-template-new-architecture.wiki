@@ -1,5 +1,7 @@
 # Source
-* https://source.android.com
+- https://source.android.com
+- https://android-review.googlesource.com
+- https://ci.android.com/builds/branches/aosp-master/grid
 
 # Android Studio
 * https://androidstudio.googleblog.com
