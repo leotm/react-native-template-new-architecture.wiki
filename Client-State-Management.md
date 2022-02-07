@@ -140,6 +140,7 @@ const DeepChild = (props) => {
 # Zustand (19) top-down (1 obj)
 
 - store/update outside React
+- immutable state
 - Redux devtools
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
@@ -196,6 +197,7 @@ export default function App() {
 
 # Valtio
 
+- mutable state
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 - https://github.com/pmndrs/eslint-plugin-valtio
 
