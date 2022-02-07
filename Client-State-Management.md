@@ -21,12 +21,12 @@
 - Read-Update's
 - classy 🎩
 
-# Redux (15), RTK (18)
+# Redux (15)
 
 - predictable/restrictive state mutations
 - global store obj
 - [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
-- low boilerplate (RTK)
+- low boilerplate (RTK 18)
 - redux-observable
   - RxJS
 
