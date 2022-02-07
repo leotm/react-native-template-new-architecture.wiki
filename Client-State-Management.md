@@ -139,7 +139,8 @@ const DeepChild = (props) => {
 
 # Zustand (19) top-down (1 obj)
 
-- store outside React
+- store/update outside React
+- Redux devtools
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 
@@ -186,10 +187,11 @@ export default function App() {
 
 # Jotai (20) bottom-up (atomic)
 
-- React Context alternative
+- useState+useContext alternative
 - state is within React component tree
 - if like Zustand
 - if wanna try to create new lib
+- code splitting
 - https://jotai.org/docs/basics/comparison
 
 # Valtio
@@ -205,8 +207,8 @@ export default function App() {
 # <s>Recoil</s> (20) bottom-up (atomic)
 
 - <b>experimental</b>
-- small app
-- heavily requires state serialization (storing state in storage, server, or URL)
+- full featured for big apps
+- for apps heavily requiring state serialization (storing state in storage, server, or URL)
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
 
 # useSelectedContext (21)
