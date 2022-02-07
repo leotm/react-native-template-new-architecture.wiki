@@ -186,7 +186,7 @@ export default function App() {
 }
 ```
 
-# Jotai (20) bottom-up (atomic)
+# Jotai (20) bottom-up (atoms)
 
 - useState+useContext alternative
 - state is within React component tree
@@ -206,7 +206,7 @@ export default function App() {
 - RxJS
 - OOP
 
-# <s>Recoil</s> (20) bottom-up (atomic)
+# <s>Recoil</s> (20) bottom-up (atoms)
 
 - <b>experimental</b>
 - full featured for big apps
