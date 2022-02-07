@@ -21,7 +21,7 @@
 - Read-Update's
 - classy 🎩
 
-# Redux (15) - RTK (18)
+# Redux (15), RTK (18)
 
 - predictable/restrictive state mutations
 - global store obj
