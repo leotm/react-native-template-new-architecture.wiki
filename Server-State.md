@@ -2,7 +2,8 @@
 
 ## React Query
 
-https://react-query.tanstack.com/react-native
+- https://react-query.tanstack.com/react-native
+- https://react-query.tanstack.com/comparison
 
 ## SWR
 
@@ -14,6 +15,4 @@ https://redux-toolkit.js.org/rtk-query/overview
 
 ---
 
-## GraphQL only
-
-https://github.com/leotm/react-native-template-typescript/wiki/GraphQL
+[GraphQL](https://github.com/leotm/react-native-template-typescript/wiki/GraphQL)
