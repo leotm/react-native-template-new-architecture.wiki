@@ -186,9 +186,10 @@ export default function App() {
 
 # Jotai (20) bottom-up (atomic)
 
+- React Context alternative
 - state is within React component tree
-- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
-- https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
+- if you like Zustand
+- https://jotai.org/docs/basics/comparison
 
 # Valtio
 
