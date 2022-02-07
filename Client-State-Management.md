@@ -137,7 +137,7 @@ const DeepChild = (props) => {
 }
 ```
 
-# Zustand (19)
+# Zustand (19) top-down (1 obj)
 
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
@@ -183,7 +183,7 @@ export default function App() {
 }
 ```
 
-# Jotai (20) atoms (bottom-up)
+# Jotai (20) bottom-up (atomic)
 
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
@@ -198,7 +198,7 @@ export default function App() {
 - RxJS
 - OOP
 
-# <s>Recoil</s> (20) atoms (bottom-up)
+# <s>Recoil</s> (20) bottom-up (atomic)
 
 - <b>experimental</b>
 - small app
