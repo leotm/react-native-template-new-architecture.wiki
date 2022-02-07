@@ -189,10 +189,10 @@ export default function App() {
 }
 ```
 
-# Jotai (20) bottom-up (atoms)
+# Jotai (20) bottom-up
 
-- useState+useContext alternative
-- state is within React component tree
+- atomic
+- within React, useState+useContext alternative
 - if like Zustand
 - if wanna try to create new lib
 - code splitting
@@ -213,8 +213,9 @@ export default function App() {
 - Reactive / RxJS
 - OOP
 
-# <s>Recoil</s> (20) bottom-up (atoms)
+# Recoil (20) bottom-up
 
+- atomic
 - <b>experimental</b>
 - full featured for big apps
 - for apps heavily requiring state serialization (storing state in storage, server, or URL)
