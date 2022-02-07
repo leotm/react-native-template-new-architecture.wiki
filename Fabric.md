@@ -1,7 +1,5 @@
 [📚 The New Architecture Playbook
 ](https://github.com/facebook/react-native-website/pull/2879)
-- new NativeModule system TurboModule
-- new Renderer Fabric
 
 ---
 
