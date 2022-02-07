@@ -1,3 +1,7 @@
+# Render, Commit, and Mount
+
+https://reactnative.dev/docs/next/render-pipeline
+
 # React Native Fabric (UI-Layer Re-architecture)
 
 https://github.com/react-native-community/discussions-and-proposals/issues/4
