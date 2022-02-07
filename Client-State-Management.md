@@ -23,7 +23,10 @@
 
 # Redux (15) - RTK
 
-- low boilerplate
+- predictable/restrictive state mutations
+- global store obj
+- [immutable](https://redux.js.org/faq/immutable-data) state (emit actions)
+- low boilerplate (RTK)
 - redux-observable
   - RxJS
 
