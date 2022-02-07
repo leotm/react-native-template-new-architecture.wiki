@@ -1,3 +1,10 @@
+[📚 The New Architecture Playbook
+](https://github.com/facebook/react-native-website/pull/2879)
+- new NativeModule system TurboModule
+- new Renderer Fabric
+
+---
+
 # Render, Commit, and Mount
 
 https://reactnative.dev/docs/next/render-pipeline
