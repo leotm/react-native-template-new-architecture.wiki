@@ -188,7 +188,8 @@ export default function App() {
 
 - React Context alternative
 - state is within React component tree
-- if you like Zustand
+- if like Zustand
+- if wanna try to create new lib
 - https://jotai.org/docs/basics/comparison
 
 # Valtio
