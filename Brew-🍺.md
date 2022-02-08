@@ -1,6 +1,6 @@
 ![Capture](https://media0.giphy.com/media/zrj0yPfw3kGTS/giphy.gif?cid=790b76110284837d0e9cf403a2c90bea5d59c50039fb95af&rid=giphy.gif&ct=g)
 
-_Most formulae need a compiler, a few need a full Xcode install_
+_Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-typescript/wiki/Apple-%E2%9A%A0%EF%B8%8F-Beta's-%E2%9A%A0%EF%B8%8F#xcode-beta) install_
 
 # Allow alternate casks
 
