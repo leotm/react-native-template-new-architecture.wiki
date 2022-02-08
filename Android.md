@@ -24,3 +24,8 @@
 # NDK
 * https://developer.android.com/ndk/downloads
 * https://developer.android.com/ndk/downloads#beta-downloads
+
+# Emu's
+- https://dl.google.com/android/repository/emulator-darwin_aarch64-XXXXXXX.zip
+- e.g. https://dl.google.com/android/repository/emulator-darwin_aarch64-8129060.zip
+- installs to `/Users/<user>/Library/Android/sdk/emulator`
