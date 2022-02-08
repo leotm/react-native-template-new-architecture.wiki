@@ -1,4 +1,4 @@
-# Setup
+# New machine
 
 _Default apple verification via safari with auto fingerprint bugged_
 * brew
@@ -8,7 +8,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * brave-browser-nightly
 * open -a 'Brave Browser Nightly'
 * verify apple
-* [Xcode beta](https://github.com/leotm/react-native-template-typescript/wiki/Apple-Beta's#xcode-beta)
+* [Xcode beta](https://github.com/leotm/react-native-template-typescript/wiki/Apple-Beta's#xcode-beta) (_most Homebrew formulae need a compiler, a few need a full Xcode install_)
 * macOS Public Beta Access Utility Profile
 * macOS Monterey beta (11.71 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
