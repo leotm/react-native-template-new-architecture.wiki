@@ -17,7 +17,3 @@ https://blog.pragmaticengineer.com
 # This Week In React
 
 https://www.getrevue.co/profile/thisweekinreact
-
-# Level Up Coding
-
-https://levelup.gitconnected.com
