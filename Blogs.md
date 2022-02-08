@@ -17,3 +17,7 @@ https://blog.pragmaticengineer.com
 # This Week In React
 
 https://www.getrevue.co/profile/thisweekinreact
+
+# Signal V. Noise
+
+https://m.signalvnoise.com
