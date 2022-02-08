@@ -18,10 +18,6 @@ https://blog.pragmaticengineer.com
 
 https://www.getrevue.co/profile/thisweekinreact
 
-# Better Programming
-
-https://betterprogramming.pub/archive
-
 # Level Up Coding
 
 https://levelup.gitconnected.com
