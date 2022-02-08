@@ -21,6 +21,6 @@ https://beta.apple.com/sp/betaprogram/guide#macos
 - https://developer.apple.com/download/all/?q=xcode%2013
 - https://xcodereleases.com
 
-# Beware: bugz
+# Beware of bugz
 
 ![asdf](https://user-images.githubusercontent.com/1881059/152799680-1dbb2232-e8cf-4898-87ec-664c29119174.png)
