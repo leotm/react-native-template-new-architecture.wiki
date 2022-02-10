@@ -3,11 +3,11 @@
 # Architecture
 
 - Pub-sub
-  - store (shared/global state)
+  - store (shared/global)
   - components (immutable React.element attribs/children)
 - Reactive / unidirectional (top-down, bottom-up) / bidirectional
-- State Persistence
-- State Mutability
+- Persistence
+- Mutability
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
 - (React lifecycle methods skipped)
