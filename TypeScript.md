@@ -2,10 +2,6 @@
 
 https://devblogs.microsoft.com/typescript
 
-# Strict
-
-https://www.typescriptlang.org/tsconfig#strict _implications (;_
-
 # Design Goals
 
 https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
@@ -17,4 +13,6 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 # TSConfig
 
-https://www.typescriptlang.org/tsconfig
+## Strict
+
+https://www.typescriptlang.org/tsconfig#strict _implications (;_
