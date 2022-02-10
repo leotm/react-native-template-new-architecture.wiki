@@ -2,19 +2,9 @@
 
 https://devblogs.microsoft.com/typescript
 
-# 4.5
+# Strict
 
-https://devblogs.microsoft.com/typescript/announcing-typescript-4-5
-
-# 4.4
-
-https://devblogs.microsoft.com/typescript/announcing-typescript-4-4
-
-_https://github.com/microsoft/TypeScript/pull/44730_
-
-# 4.3
-
-https://devblogs.microsoft.com/typescript/announcing-typescript-4-3
+https://www.typescriptlang.org/tsconfig#strict _implications (;_
 
 # Design Goals
 
