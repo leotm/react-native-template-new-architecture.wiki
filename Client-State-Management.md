@@ -10,7 +10,7 @@
 - Mutability
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
-- (React lifecycle methods skipped)
+- (Skipped) React lifecycle
 - Code Structure
 
 + Team
