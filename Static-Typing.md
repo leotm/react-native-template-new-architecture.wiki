@@ -3,7 +3,7 @@
 - by Microsoft
 - comprehensive features
 
-# Flow (FB)
+# Flow
 
 - by Facebook
 - minimal features
