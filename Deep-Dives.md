@@ -22,10 +22,6 @@ https://docs.renovatebot.com/dependency-pinning
 
 https://twitter.com/dan_abramov/status/1470613731071696896
 
-# RFC: createElement changes and surrounding deprecations #107
-
-https://github.com/reactjs/rfcs/pull/107
-
 # eslint react-hooks/exhaustive-deps
 
 https://github.com/facebook/react/issues/14920
