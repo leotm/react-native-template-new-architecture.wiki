@@ -8,6 +8,10 @@ https://github.com/react-native-community/discussions-and-proposals/pulls
 
 https://github.com/reactjs/rfcs/pulls
 
+## createElement changes and surrounding deprecations
+
+https://github.com/reactjs/rfcs/pull/107
+
 ---
 
 # default Module imports
