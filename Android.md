@@ -33,3 +33,16 @@
 ## ⚠️ _Beware of bugz_ ⚠️
 
 <img width="873" alt="Screenshot 2022-02-11 at 17 07 41" src="https://user-images.githubusercontent.com/1881059/153636489-c9fa3a81-7170-459a-b94d-aff81444be12.png">
+
+```sh
+!bootstrap.error.message.internal.error.please.refer.to.0!https://code.google.com/p/android/issues!
+
+java.lang.IllegalAccessError: class com.intellij.idea.StartupUtil (in unnamed module @0x11a5a6ea) cannot access class sun.awt.AWTAutoShutdown (in module java.desktop) because module java.desktop does not export sun.awt to unnamed module @0x11a5a6ea
+    at com.intellij.idea.StartupUtil.start(StartupUtil.java:301)
+    at com.intellij.idea.Main.bootstrap(Main.java:140)
+    at com.intellij.idea.Main.main(Main.java:83)
+
+-----
+!bootstrap.error.message.jre.details!16.0.1+9 x86_64 (AdoptOpenJDK)
+/Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home!
+```
