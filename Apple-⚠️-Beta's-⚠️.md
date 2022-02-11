@@ -12,15 +12,15 @@ https://beta.apple.com/sp/download/1013338
 
 https://beta.apple.com/sp/betaprogram/guide#ios
 
-# macOS beta
-
-https://beta.apple.com/sp/betaprogram/guide#macos
-
 # XCode beta
 
 - https://developer.apple.com/download/all/?q=xcode%2013
 - https://xcodereleases.com
 
-# ⚠️ _Beware of bugz_ ⚠️
+# macOS beta
+
+https://beta.apple.com/sp/betaprogram/guide#macos
+
+## ⚠️ _Beware of bugz_ ⚠️
 
 ![asdf](https://user-images.githubusercontent.com/1881059/152799680-1dbb2232-e8cf-4898-87ec-664c29119174.png)
