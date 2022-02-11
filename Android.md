@@ -46,3 +46,45 @@ java.lang.IllegalAccessError: class com.intellij.idea.StartupUtil (in unnamed mo
 !bootstrap.error.message.jre.details!16.0.1+9 x86_64 (AdoptOpenJDK)
 /Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home!
 ```
+
+```
+Internal error. Please refer to https://code.google.com/p/android/issues
+
+com.intellij.ide.plugins.StartupAbortedException: UI initialization failed
+    at com.intellij.idea.StartupUtil.lambda$start$15(StartupUtil.java:268)
+    at java.base/java.util.concurrent.CompletableFuture.uniExceptionally(CompletableFuture.java:986)
+    at java.base/java.util.concurrent.CompletableFuture$UniExceptionally.tryFire(CompletableFuture.java:970)
+    at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:506)
+    at java.base/java.util.concurrent.CompletableFuture.postFire(CompletableFuture.java:610)
+    at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:791)
+    at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:478)
+    at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:316)
+    at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:770)
+    at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:721)
+    at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:715)
+    at java.base/java.security.AccessController.doPrivileged(AccessController.java:391)
+    at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:85)
+    at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:740)
+    at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+    at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+    at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+    at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+    at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+    at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+Caused by: java.util.concurrent.CompletionException: java.lang.IllegalAccessException: symbolic reference class is not accessible: class com.apple.laf.AquaLookAndFeel, from class com.intellij.ide.ui.laf.darcula.DarculaLaf (unnamed module @6ae7f2a3)
+    at com.intellij.idea.StartupUtil.lambda$scheduleInitUi$22(StartupUtil.java:464)
+    at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:783)
+    ... 14 more
+Caused by: java.lang.IllegalAccessException: symbolic reference class is not accessible: class com.apple.laf.AquaLookAndFeel, from class com.intellij.ide.ui.laf.darcula.DarculaLaf (unnamed module @6ae7f2a3)
+    at java.base/java.lang.invoke.MemberName.makeAccessException(MemberName.java:957)
+    at java.base/java.lang.invoke.MethodHandles$Lookup.checkSymbolicClass(MethodHandles.java:3675)
+    at java.base/java.lang.invoke.MethodHandles$Lookup.resolveOrFail(MethodHandles.java:3647)
+    at java.base/java.lang.invoke.MethodHandles$Lookup.findConstructor(MethodHandles.java:2757)
+    at com.intellij.ide.ui.laf.darcula.DarculaLaf.createBaseLaF(DarculaLaf.java:345)
+    at com.intellij.idea.StartupUtil.lambda$scheduleInitUi$22(StartupUtil.java:458)
+    ... 15 more
+
+-----
+Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
+/Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home
+```
