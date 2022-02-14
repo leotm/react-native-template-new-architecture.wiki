@@ -60,6 +60,10 @@ https://github.com/infinitered/ignite/tree/master/boilerplate
 
 https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 
+# JHipster (ejs, cli)
+
+https://github.com/jhipster/generator-jhipster-react-native
+
 ---
 
 # <s>Nx (ts, cli)</s>
