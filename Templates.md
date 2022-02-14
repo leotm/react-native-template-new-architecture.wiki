@@ -71,3 +71,7 @@ https://github.com/nrwl/nx-react-native
   - @rn-app-1
   - @rn-app-2
   - @rn-shared-ui
+
+# <s>Polaris (js)</s>
+
+https://github.com/nearform/polaris
