@@ -27,8 +27,16 @@
 - installs to `/Users/<user>/Library/Android/sdk/emulator`
 
 # Android Studio
+
 * https://androidstudio.googleblog.com
 * https://developer.android.com/studio/releases
+
+## Logs
+
+
+```sh
+/Users/<user>/Library/Logs/Google
+```
 
 ## ⚠️ _Beware of bugz_ ⚠️
 
