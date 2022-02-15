@@ -223,6 +223,8 @@ export default function App() {
 
 # useSelectedContext (21)
 
+https://github.com/dai-shi/use-context-selector
+
 ---
 
 # XState/fsm
