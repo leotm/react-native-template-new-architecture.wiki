@@ -3,9 +3,9 @@
 
 ---
 
-# Render, Commit, and Mount
+# Architecture
 
-https://reactnative.dev/docs/next/render-pipeline
+https://reactnative.dev/docs/next/fabric-renderer
 
 # React Native Fabric (UI-Layer Re-architecture)
 
