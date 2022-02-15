@@ -88,3 +88,5 @@ Caused by: java.lang.IllegalAccessException: symbolic reference class is not acc
 Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
 /Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home
 ```
+
+_Solution here was updating [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
