@@ -64,6 +64,10 @@ https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 
 https://github.com/jhipster/generator-jhipster-react-native
 
+# Expo Mega Demo
+
+https://github.com/barthap/expo-mega-demo
+
 ---
 
 # <s>Nx (ts, cli)</s>
