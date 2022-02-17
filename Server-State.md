@@ -1,4 +1,4 @@
-_Promise, REST, GraphQL_
+_React + Promise/REST/GraphQL_
 
 # useEffect (Feb19)
 
@@ -12,6 +12,10 @@ https://github.com/vercel/swr
 
 - https://react-query.tanstack.com/react-native
 - https://react-query.tanstack.com/comparison
+
+---
+
+Redux + Promise/REST/GraphQL
 
 # RTK Query
 
