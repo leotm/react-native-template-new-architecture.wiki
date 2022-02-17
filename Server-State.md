@@ -1,15 +1,17 @@
 # Promise, REST, GraphQL
 
-## useEffect + fetch/Axios
+## useEffect (Feb19)
 
-## React Query
+- with fetch/Axios
+
+## SWR (Nov19)
+
+https://github.com/vercel/swr
+
+## React Query (May20)
 
 - https://react-query.tanstack.com/react-native
 - https://react-query.tanstack.com/comparison
-
-## SWR
-
-https://github.com/vercel/swr
 
 ## RTK Query
 
