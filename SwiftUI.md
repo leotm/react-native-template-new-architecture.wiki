@@ -1,3 +1,3 @@
-# Lecture 1: Getting started with SwiftUI
+# CS193P Spring 2021
 
-# Lecture 2: Learning more about SwiftUI
+https://www.youtube.com/watch?v=bqu6BquVi2M&list=PLpGHT1n4-mAsxuRxVPv7kj4-dQYoC3VVu
