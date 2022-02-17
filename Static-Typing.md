@@ -1,11 +1,11 @@
 # [TypeScript](https://github.com/leotm/react-native-template-typescript/wiki/TypeScript)
 
-- by Microsoft
+- Microsoft
 - comprehensive features
 
 # Flow
 
-- by Facebook
+- Facebook
 - minimal features
 
 ---
