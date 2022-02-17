@@ -18,7 +18,7 @@ _aka client/UI state_
 + Team
 + Project specs/size
 
-# <s>this.setState (13)</s>
+# this.setState (13)
 
 - Read-Update's
 - classy 🎩
