@@ -45,6 +45,15 @@
 - consider 1st `{children}` and inversion of control (JSX props)
 - all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into small contexts of compound components (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
 
+# Effector (18)
+
+- Reactive
+
+# Akita (18)
+
+- Reactive / RxJS
+- OOP
+
 ```tsx
 
 const ContextA = createContext({ something: 'initValue' })
@@ -115,7 +124,7 @@ const Counter = () => {
 }
 ```
 
-# useReducer + Context
+# useReducer + Context (19)
 
 - large component trees
 
@@ -198,21 +207,6 @@ export default function App() {
 - code splitting
 - https://jotai.org/docs/basics/comparison
 
-# Valtio (21) bidirectional
-
-- mutable state
-- https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
-- https://github.com/pmndrs/eslint-plugin-valtio
-
-# Effector (18)
-
-- Reactive
-
-# Akita (18)
-
-- Reactive / RxJS
-- OOP
-
 # Recoil (20) bottom-up
 
 - atomic
@@ -220,6 +214,12 @@ export default function App() {
 - full featured for big apps
 - for apps heavily requiring state serialization (storing state in storage, server, or URL)
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
+
+# Valtio (21) bidirectional
+
+- mutable state
+- https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
+- https://github.com/pmndrs/eslint-plugin-valtio
 
 # useSelectedContext (21)
 
