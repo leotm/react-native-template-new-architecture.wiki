@@ -6,7 +6,9 @@ https://formidable.com/open-source/urql/docs/graphcache/offline/#react-native
 
 https://artsy.github.io/blog/2019/04/10/omakase-relay
 
-# Apollo (React, Kotlin, iOS)
+# Apollo
+
+_React, Kotlin, iOS_
 
 ## React Native
 
