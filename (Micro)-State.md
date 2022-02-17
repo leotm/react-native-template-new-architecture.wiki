@@ -18,6 +18,10 @@ _aka client/UI state_
 + Team
 + Project specs/size
 
+> TODO: CLI options to codegen boilerplate chosen lib based on Qs
+
+_And so it begins..._
+
 # this.setState (13)
 
 - Read-Update's
