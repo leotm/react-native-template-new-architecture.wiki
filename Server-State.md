@@ -6,7 +6,7 @@ _React + Promise/REST/GraphQL_
 
 # SWR (Nov19)
 
-https://github.com/vercel/swr
+- with fetch/Axios
 
 # React Query (May20)
 
