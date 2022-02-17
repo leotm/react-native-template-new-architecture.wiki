@@ -227,9 +227,8 @@ https://github.com/dai-shi/use-context-selector
 
 ---
 
-# XState/fsm
+# XState/fsm (19)
 
 https://github.com/statelyai/xstate/tree/main/packages/xstate-fsm
 
-# Enums
-
+# Enums (15)
