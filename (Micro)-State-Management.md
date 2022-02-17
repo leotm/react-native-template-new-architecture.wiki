@@ -33,7 +33,7 @@
 # MobX (16) bidirectional
 
 - RxJS
-- https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md
+- [Why MobX-State-Tree?](https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md#why-mobx-state-tree)
 
 # <s>Recompose (18)</s>
 
