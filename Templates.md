@@ -8,6 +8,10 @@ https://github.com/leotm/react-native-template-typescript
 
 https://github.com/facebook/react-native/tree/main/template
 
+## Community (ts)
+
+https://github.com/react-native-community/react-native-template-typescript/tree/master/template
+
 # Testers
 
 ## Facebook RNTester (js)
@@ -17,10 +21,6 @@ https://github.com/facebook/react-native/tree/main/packages/rn-tester
 ## Re.Pack
 
 https://github.com/callstack/repack/tree/main/packages/TesterApp
-
-## Community (ts)
-
-https://github.com/react-native-community/react-native-template-typescript/tree/master/template
 
 # Ignite (ts, cli)
 
