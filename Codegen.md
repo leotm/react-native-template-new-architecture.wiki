@@ -1,3 +1,3 @@
-# Yellicode
+# Yellicode (ts)
 
 https://www.yellicode.com
