@@ -12,6 +12,10 @@ https://github.com/facebook/react-native/tree/main/template
 
 https://github.com/react-native-community/react-native-template-typescript/tree/master/template
 
+## Artsy (ts, nav, relay)
+
+https://github.com/artsy/react-native-starter
+
 # Testers
 
 ## Facebook RNTester (js)
