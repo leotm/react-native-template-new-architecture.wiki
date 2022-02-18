@@ -18,7 +18,7 @@ https://github.com/react-native-community/react-native-template-typescript/tree/
 
 https://github.com/facebook/react-native/tree/main/packages/rn-tester
 
-## Re.Pack
+## Re.Pack (js)
 
 https://github.com/callstack/repack/tree/main/packages/TesterApp
 
