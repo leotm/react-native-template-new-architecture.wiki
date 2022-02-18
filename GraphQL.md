@@ -1,8 +1,8 @@
 # Relay (March15)
 
-- Feb15 intro: https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html
+- Feb15 [Introducing Relay and GraphQL](https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html)
 - Use cases
-  - https://artsy.github.io/blog/2019/04/10/omakase-relay
+  - March19 [Artsy](https://artsy.github.io/blog/2019/04/10/omakase-relay)
 
 # Apollo (Sept15)
 
