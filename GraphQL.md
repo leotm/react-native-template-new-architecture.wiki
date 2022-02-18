@@ -15,7 +15,8 @@ https://www.apollographql.com/docs/federation/v2
 
 # URQL (Feb19)
 
-https://formidable.com/open-source/urql/docs/graphcache/offline/#react-native
+- https://formidable.com/open-source/urql/docs/comparison
+- https://formidable.com/open-source/urql/docs/graphcache/offline/#react-native
 
 ---
 
