@@ -1,3 +1,7 @@
+# Architecture
+
+- [Vs REST](https://www.howtographql.com/basics/1-graphql-is-the-better-rest)
+
 # Relay (March15)
 
 - Feb15 [Introducing Relay and GraphQL](https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html)
