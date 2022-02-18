@@ -22,6 +22,8 @@ https://www.apollographql.com/docs/federation/v2
 
 # URQL (Feb19)
 
+> The highly customizable and versatile GraphQL client for React, Svelte, Vue, or plain JavaScript, with which you add on features like normalized caching as you grow
+
 - https://formidable.com/open-source/urql/docs/comparison
 - https://formidable.com/open-source/urql/docs/graphcache/offline/#react-native
 
