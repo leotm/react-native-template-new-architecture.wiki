@@ -1,14 +1,13 @@
-# Relay (Aug15)
+# Relay (March15)
 
-https://artsy.github.io/blog/2019/04/10/omakase-relay
+- Feb15 intro: https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html
+- Use cases
+  - https://artsy.github.io/blog/2019/04/10/omakase-relay
 
-# Apollo (Sept15, June18)
+# Apollo (Sept15)
 
-_React, Kotlin, iOS_
-
-## React Native
-
-https://www.apollographql.com/docs/react/integrations/react-native
+- Stable since June18
+- React / [RN](https://www.apollographql.com/docs/react/integrations/react-native), Kotlin, iOS
 
 ## Apollo Federation 2 alpha
 
