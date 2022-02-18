@@ -11,6 +11,8 @@
 
 # Apollo (Sept15)
 
+> comprehensive state management library for JavaScript that enables you to manage both local and remote data with GraphQL. Use it to fetch, cache, and modify application data, all while automatically updating your UI
+
 - Stable since June18
 - React / [RN](https://www.apollographql.com/docs/react/integrations/react-native), Kotlin, iOS
 
