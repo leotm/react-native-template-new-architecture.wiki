@@ -8,9 +8,15 @@ https://github.com/leotm/react-native-template-typescript
 
 https://github.com/facebook/react-native/tree/main/template
 
+# Testers
+
 ## Facebook RNTester (js)
 
 https://github.com/facebook/react-native/tree/main/packages/rn-tester
+
+## Re.Pack
+
+https://github.com/callstack/repack/tree/main/packages/TesterApp
 
 ## Community (ts)
 
