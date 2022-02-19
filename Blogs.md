@@ -1,7 +1,7 @@
 # Official
 
-Native: https://reactnative.dev/blog
-JS: https://reactjs.org/blog
+- Native: https://reactnative.dev/blog
+- JS: https://reactjs.org/blog
 
 # {callstack}
 
