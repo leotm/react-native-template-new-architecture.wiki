@@ -1,6 +1,9 @@
 # Local testing
 
-https://github.com/nektos/act
+```sh
+brew install --cask docker
+brew install act
+```
 
 # Secrets
 
