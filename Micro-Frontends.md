@@ -10,6 +10,6 @@ _Old docs:_
 
 > the low-level primitives that tools like Lerna can (and do!) use. They will never try to support the high-level feature that Lerna offers, but by implementing the core logic of the resolution and linking steps inside Yarn itself we hope to enable new usages and improve performance
 
-# Webpack - Module Federation (
+# Webpack - Module Federation (Mar20)
 
 [Motivation](https://webpack.js.org/concepts/module-federation)
