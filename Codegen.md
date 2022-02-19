@@ -8,6 +8,6 @@
 
 https://www.yellicode.com
 
-# GlueGun
+# GlueGun (ts)
 
 https://github.com/infinitered/gluegun
