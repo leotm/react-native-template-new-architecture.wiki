@@ -3,22 +3,11 @@
 - Native: https://reactnative.dev/blog
 - JS: https://reactjs.org/blog
 
-# {callstack}
+# More
 
-https://callstack.com/blog
+- https://callstack.com/blog
+- https://blog.logrocket.com
+- https://www.getrevue.co/profile/thisweekinreact
+- https://m.signalvnoise.com
+- https://blog.pragmaticengineer.com
 
-# LogRocket
-
-https://blog.logrocket.com
-
-# The Pragmatic Engineer
-
-https://blog.pragmaticengineer.com
-
-# This Week In React
-
-https://www.getrevue.co/profile/thisweekinreact
-
-# Signal V. Noise
-
-https://m.signalvnoise.com
