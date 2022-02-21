@@ -15,16 +15,19 @@ _React + Promise/REST/GraphQL_
 
 # useEffect (Feb19)
 
-- with fetch/Axios
-
 # SWR (Nov19)
 
-- with fetch/Axios
+# React Concurrent Mode and Suspense (Nov19) _Experimental_
+
+- [Building Great User Experiences with Concurrent Mode and Suspense](https://reactjs.org/blog/2019/11/06/building-great-user-experiences-with-concurrent-mode-and-suspense.html)
+- 
 
 # React Query (May20)
 
 - https://react-query.tanstack.com/react-native
 - https://react-query.tanstack.com/comparison
+
+# Nov
 
 ---
 
