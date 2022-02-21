@@ -2,7 +2,7 @@ _React + Promise/REST/GraphQL_
 
 # Architecture
 
-- fetch (e.g. fetch/axios)
+- still fetch with e.g. fetch/Axios/Relay
 - pagination
 - `loading: boolean`
 - onError `(error: Error) => { // handle }`
