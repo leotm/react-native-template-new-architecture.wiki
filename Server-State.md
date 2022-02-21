@@ -2,8 +2,12 @@ _React + Promise/REST/GraphQL_
 
 # Architecture
 
-- fetched: boolean
-- 
+- abstract FC side effect (still fetch/axios)
+- skip extra FC state
+  - loading: boolean
+  - error: (Error) => { // handle }
+  - success: (data<T>): T[]
+- poll
 
 # useEffect (Feb19)
 
