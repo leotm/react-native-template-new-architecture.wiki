@@ -4,10 +4,9 @@ _React + Promise/REST/GraphQL_
 
 - caching, garbage collection
 - abstract FC side effect (still calling fetch/axios)
-- skip extra FC state
-  - `loading: boolean`
-  - onError `(error: Error) => { // handle }`
-  - onSuccess `(data<T>): T[] => { // render data }`
+- `loading: boolean`
+- onError `(error: Error) => { // handle }`
+- onSuccess `(data<T>): T[] => { // render data }`
 - polling (refetching)
 - pagination
 - API style
