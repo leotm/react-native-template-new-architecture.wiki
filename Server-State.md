@@ -7,7 +7,7 @@ _React + Promise/REST/GraphQL_
 - `loading: boolean`
 - onError `(error: Error) => { // handle }`
 - onSuccess `(data<T>): T[] => { // render data }`
-- caching, garbage collection
+- live/offline caching, garbage collection
 - refetching
 - polling
 - API style declarative/on-use
