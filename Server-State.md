@@ -2,11 +2,12 @@ _React + Promise/REST/GraphQL_
 
 # Architecture
 
-- abstract FC side effect (still fetch/axios)
+- abstract FC side effect
+  - still calling fetch/axios
 - skip extra FC state
-  - loading: boolean
-  - error: (Error) => { // handle }
-  - success: (data<T>): T[]
+  - `loading: boolean`
+  - `error: (Error) => { // handle }`
+  - `success: (data<T>): T[] => { // render data }`
 - poll
 
 # useEffect (Feb19)
