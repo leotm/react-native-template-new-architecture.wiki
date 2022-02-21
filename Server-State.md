@@ -6,9 +6,9 @@ _React + Promise/REST/GraphQL_
   - still calling fetch/axios
 - skip extra FC state
   - `loading: boolean`
-  - `error: (Error) => { // handle }`
-  - `success: (data<T>): T[] => { // render data }`
-- poll
+  - onError `(error: Error) => { // handle }`
+  - onSuccess `(data<T>): T[] => { // render data }`
+- polling (refetching)
 
 # useEffect (Feb19)
 
