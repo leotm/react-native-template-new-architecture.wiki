@@ -8,7 +8,8 @@ _React + Promise/REST/GraphQL_
 - onError `(error: Error) => { // handle }`
 - onSuccess `(data<T>): T[] => { // render data }`
 - caching, garbage collection
-- polling (refetching)
+- refetching
+- polling
 - API style declarative/on-use
 
 # useEffect (Feb19)
