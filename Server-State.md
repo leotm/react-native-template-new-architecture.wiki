@@ -1,5 +1,10 @@
 _React + Promise/REST/GraphQL_
 
+# Architecture
+
+- fetched: boolean
+- 
+
 # useEffect (Feb19)
 
 - with fetch/Axios
@@ -19,7 +24,7 @@ Redux + Promise/REST/GraphQL
 
 # RTK Query
 
-https://redux-toolkit.js.org/rtk-query/overview
+https://redux-toolkit.js.org/rtk-query/comparison
 
 ---
 
