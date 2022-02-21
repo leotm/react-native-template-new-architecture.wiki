@@ -4,7 +4,7 @@
 - ts-node
 - deno
 
-# GlueGun (ts)
+# GlueGun (ts, cli)
 
 https://github.com/infinitered/gluegun
 
