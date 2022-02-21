@@ -2,13 +2,17 @@ _React + Promise/REST/GraphQL_
 
 # Architecture
 
-- abstract FC side effect
-  - still calling fetch/axios
+- caching, garbage collection
+- abstract FC side effect (still calling fetch/axios)
 - skip extra FC state
   - `loading: boolean`
   - onError `(error: Error) => { // handle }`
   - onSuccess `(data<T>): T[] => { // render data }`
 - polling (refetching)
+- pagination
+- API style
+  - declerative
+  - on-use
 
 # useEffect (Feb19)
 
