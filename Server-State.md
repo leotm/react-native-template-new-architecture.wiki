@@ -28,8 +28,8 @@ _React + Promise/REST/GraphQL_
 
 # React Query (May20)
 
-- https://react-query.tanstack.com/react-native
-- https://react-query.tanstack.com/comparison
+- [React Native](https://react-query.tanstack.com/react-native)
+- [Comparison | React Query vs SWR vs Apollo vs RTK Query](https://react-query.tanstack.com/comparison)
 
 # Nov
 
