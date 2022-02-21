@@ -31,8 +31,6 @@ _React + Promise/REST/GraphQL_
 - [React Native](https://react-query.tanstack.com/react-native)
 - [Comparison | React Query vs SWR vs Apollo vs RTK Query](https://react-query.tanstack.com/comparison)
 
-# Nov
-
 ---
 
 _Redux + Promise/REST/GraphQL_
