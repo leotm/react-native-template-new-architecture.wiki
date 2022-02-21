@@ -39,7 +39,7 @@ Redux + Promise/REST/GraphQL
 
 # RTK Query
 
-https://redux-toolkit.js.org/rtk-query/comparison
+- [Comparison with Other Tools](https://redux-toolkit.js.org/rtk-query/comparison)
 
 ---
 
