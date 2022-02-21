@@ -16,16 +16,14 @@ https://docs.expo.dev/workflow/expo-cli
 
 https://github.com/infinitered/ignite
 
-# Nx
-
-## Repo
-
-https://github.com/nrwl/nx-react-native
-
-## Blog
-
-https://blog.nrwl.io
-
 # Dooboo
 
 https://github.com/dooboolab/dooboo-cli
+
+---
+
+# Nx
+
+<s>https://github.com/nrwl/nx-react-native</s>
+
+https://blog.nrwl.io
