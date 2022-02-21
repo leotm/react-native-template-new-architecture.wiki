@@ -35,7 +35,7 @@ _React + Promise/REST/GraphQL_
 
 ---
 
-Redux + Promise/REST/GraphQL
+_Redux + Promise/REST/GraphQL_
 
 # RTK Query
 
