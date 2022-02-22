@@ -12,7 +12,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * macOS Public Beta Access Utility Profile
 * macOS Monterey beta (11.71 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
-* adoptopenjdk (17)
+* [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
 * android-platform-tools
 * android-file-transfer, adb devices, Allow USB debugging (auth)
