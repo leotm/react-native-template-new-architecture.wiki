@@ -4,7 +4,7 @@
 
 > ...provides support for displaying basic notifications to users with minimal integration
 
-> ...you can send data payloads (via a msg) to a device for a specific application; each msg can transfer a payload of up to 4KB to a client
+> ...can send data payloads (via a msg) to a device for a specific application; each msg can transfer a payload of up to 4KB to a client
 
 > ...also provides features to build basic notifications from the Firebase console, versatile message targeting, client-to-client communication and web notifications support
 
