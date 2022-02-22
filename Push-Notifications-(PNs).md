@@ -1,6 +1,6 @@
 # Firebase Cloud Messaging (FCM)
 
-_React Native Firebase_
+https://github.com/invertase/react-native-firebase
 
 > ...provides support for displaying basic notifications to users with minimal integration required
 
