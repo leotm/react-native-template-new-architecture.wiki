@@ -20,7 +20,7 @@ https://github.com/invertase/react-native-firebase
 
 # Notifee
 
-> ...bringing local notification support to Android/iOS
+> ...bringing local notification support
 
 > ...local notifications lib, doesn't integrate with any 3rd party messaging services. This provides developers greater flexibility on how notifications are managed and integrated w new and existing apps
 
