@@ -13,7 +13,7 @@ _React + Promise/REST/GraphQL_
 - API style declarative/on-use
 - _React Suspense (experimental) support_
 
-### Example
+# Example
 
 ```ts
 interface Product {
