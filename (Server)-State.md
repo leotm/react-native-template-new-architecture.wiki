@@ -13,12 +13,52 @@ _React + Promise/REST/GraphQL_
 - API style declarative/on-use
 - _React Suspense (experimental) support_
 
+### Example
+
+```ts
+interface Product {
+  // ...
+}
+
+const getProducts = async () => {
+  const res = await fetch('http://localhost:1337/products')
+  const json: Product[] = await res.json()
+  return json
+}
+```
+
 # useEffect (Feb19)
+
+```tsx
+const [products, setProducts] = useState<Product[]>([])
+
+useEffect(() => {
+  const doEffect = async () => {
+    setProducts(await getProducts())
+  }
+  doEffect()
+}, [])
+```
 
 # SWR (Nov19)
 
-- https://swr.vercel.app/docs/advanced/react-native
-- 
+https://swr.vercel.app/docs/advanced/react-native
+
+```tsx
+// SWRConfig global context broken with React Native
+const SwrApp = (
+  <SWRConfig>
+    <App />
+  </SWRConfig>
+)
+```
+
+```tsx
+// But useSWR fine with React Native
+const { data, error } = useSWR('key', getData)
+```
+
+Add React Native + React Navigation compatibility: [@nandorojo/swr-react-native](https://github.com/nandorojo/swr-react-native)
 
 # React Concurrent Mode and Suspense (Nov19) _Experimental_
 
