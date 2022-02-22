@@ -11,7 +11,7 @@ _React + Promise/REST/GraphQL_
 - refetching
 - polling
 - API style declarative/on-use
-- React Suspense (experimental) support
+- _React Suspense (experimental) support_
 
 # useEffect (Feb19)
 
