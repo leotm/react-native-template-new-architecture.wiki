@@ -1,6 +1,6 @@
 # Firebase Cloud Messaging (FCM)
 
->  ...support for displaying basic notifications to users with minimal integration required
+> ...provides support for displaying basic notifications to users with minimal integration required
 
 > ...more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
 
