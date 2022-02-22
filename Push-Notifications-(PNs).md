@@ -10,7 +10,8 @@
 
 > ...for more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
 
-https://github.com/invertase/react-native-firebase
+- https://rnfirebase.io/messaging/usage
+- https://github.com/invertase/react-native-firebase
 
 > ...a collection of official [RN modules](https://github.com/invertase/react-native-firebase#firebase-modules) connecting you to Firebase services
 
