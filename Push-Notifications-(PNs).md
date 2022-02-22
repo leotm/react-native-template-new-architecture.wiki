@@ -14,7 +14,7 @@
 
 # Notifee
 
-> Notifee is a library for React Native, bringing local notification support to both Android & iOS applications.
+> ...bringing local notification support to Android/iOS
 
 > Notifee is a local notifications library and does not integrate with any 3rd party messaging services. This provides developers greater flexibility on how notifications are managed and integrated with new and existing applications.
 
