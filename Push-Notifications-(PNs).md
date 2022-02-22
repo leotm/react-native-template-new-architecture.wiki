@@ -22,7 +22,9 @@ https://github.com/invertase/react-native-firebase
 
 > ...bringing local notification support
 
-> ...doesn't integrate with any 3rd party messaging services. This provides developers greater flexibility on how notifications are managed and integrated w new and existing apps
+> ...doesn't integrate with any 3rd party messaging services
+
+> ...gives devs greater flexibility on how notifications are managed and integrated w new and existing apps
 
 > ...successor to the notifications module in React Native Firebase v5. The entire library has been reworked from the ground up focusing on new features, testing, documentation and device compatibility
 
