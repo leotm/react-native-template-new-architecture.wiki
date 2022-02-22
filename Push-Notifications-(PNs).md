@@ -14,7 +14,7 @@ https://github.com/invertase/react-native-firebase
 
 > ...also ensured the release is compatible with some of the popular tooling in the RN community, like autolinking & TS
 
-> ...v6 also brings support for previously unsupported modules like Firebase ML
+> ...v6 also brings support for previously unsupported modules, like Firebase ML
 
 # OneSignal
 
