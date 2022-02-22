@@ -14,7 +14,7 @@ https://github.com/invertase/react-native-firebase
 
 > ...a collection of official [RN modules](https://github.com/invertase/react-native-firebase#firebase-modules) connecting you to Firebase services
 
-> ...v6 has been re-created from the ground up, with a heavy focus on testing, docs & ft compatibility with the Firebase SDKs
+> ...v6 been re-created from the ground up, with a heavy focus on testing, docs & ft compatibility with the Firebase SDKs
 
 > ...also been working closely with the Firebase team to ensure all module APIs have been approved before being released
 
