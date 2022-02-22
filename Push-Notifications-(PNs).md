@@ -1,8 +1,10 @@
 # Firebase Cloud Messaging (FCM)
 
-But for [Advanced Local Notifications](https://rnfirebase.io/messaging/notifications#advanced-local-notifications)
+[Advanced Local Notifications](https://rnfirebase.io/messaging/notifications#advanced-local-notifications)
 
->  ...provides support for displaying basic notifications to users with minimal integration required. If however you require more advanced notifications we recommend using our separate local notifications package 'Notifee'
+>  ...provides support for displaying basic notifications to users with minimal integration required
+
+> ...more advanced notifications, we recommend using our separate local notifications package 'Notifee'
 
 # OneSignal
 
