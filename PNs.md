@@ -1,9 +1,8 @@
 # Architecture
 
-# OneSignal
+# OneSignal (RN)
 
-- https://documentation.onesignal.com/docs/react-native-sdk-setup
-- https://github.com/OneSignal/react-native-onesignal
+https://documentation.onesignal.com/docs/react-native-sdk-setup
 
 ## Example (ts, classes)
 
