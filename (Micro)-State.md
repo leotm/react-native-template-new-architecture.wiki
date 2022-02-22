@@ -2,6 +2,8 @@
 
 _aka client/UI state_
 
+[Will this React global state work in concurrent rendering?](https://github.com/dai-shi/will-this-react-global-state-work-in-concurrent-rendering)
+
 # Architecture
 
 - Pub-sub
