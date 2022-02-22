@@ -2,7 +2,7 @@
 
 > ...provides support for displaying basic notifications to users with minimal integration required
 
-> ...more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
+> ...for more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
 
 https://github.com/invertase/react-native-firebase
 
