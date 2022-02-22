@@ -1,5 +1,7 @@
 # Architecture
 
+_TODO_
+
 # OneSignal
 
 https://documentation.onesignal.com/docs/react-native-sdk-setup
