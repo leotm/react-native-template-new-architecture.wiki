@@ -55,7 +55,7 @@ const SwrApp = (
 
 ```tsx
 // But useSWR fine with React Native
-const { data, error } = useSWR('key', getData)
+const { data, error } = useSWR('app_products', getProducts)
 ```
 
 Add React Native + React Navigation compatibility: [@nandorojo/swr-react-native](https://github.com/nandorojo/swr-react-native)
