@@ -2,7 +2,7 @@
 
 > ...a messaging solution that lets you reliably send messages for free
 
-> ...provides support for displaying basic notifications to users with minimal integration required
+> ...provides support for displaying basic notifications to users with minimal integration
 
 > ...for more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
 
