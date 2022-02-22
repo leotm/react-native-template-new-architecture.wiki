@@ -6,7 +6,9 @@
 
 # OneSignal
 
-> ...originally built OneSignal because we were a game studio and we were finding other push notification and in-app messaging products to be very limited, unreliable, lacking good SDKs, or expensive. Our aim is to offer a better free service than Firebase and to also have paid features for companies that need things like deeper analytics, integrations with third-party systems, and so on. I'm obviously biased, but I think we're at the point that OneSignal is a clear better choice, and we're continuing to improve each week
+> ...originally built OneSignal because we were a game studio and we were finding other push notification and in-app messaging products to be very limited, unreliable, lacking good SDKs, or expensive
+
+> ...aim to offer a better free service than Firebase and to also have paid features for companies that need things like deeper analytics, integrations with third-party systems, etc
 
 - https://onesignal.com/blog/firebase-vs-onesignal
 - https://documentation.onesignal.com/docs/react-native-sdk-setup
