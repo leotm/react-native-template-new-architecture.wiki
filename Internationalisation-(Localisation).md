@@ -12,7 +12,7 @@ https://lokalise.com
 
 # [GitHub Student Developer Pack](https://education.github.com/pack)
 
-## POEditor (no RN support)
+_POEditor no RN support_
 
 ## Crowdin
 
