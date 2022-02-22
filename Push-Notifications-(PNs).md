@@ -1,10 +1,12 @@
 # Firebase Cloud Messaging (FCM)
 
-https://github.com/invertase/react-native-firebase
-
 > ...provides support for displaying basic notifications to users with minimal integration required
 
 > ...more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
+
+https://github.com/invertase/react-native-firebase
+
+> a collection of official [React Native modules](https://github.com/invertase/react-native-firebase#firebase-modules) connecting you to Firebase services
 
 # OneSignal
 
