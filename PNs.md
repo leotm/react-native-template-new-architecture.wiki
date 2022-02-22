@@ -1,6 +1,6 @@
 # Architecture
 
-# OneSignal (RN)
+# OneSignal
 
 https://documentation.onesignal.com/docs/react-native-sdk-setup
 
