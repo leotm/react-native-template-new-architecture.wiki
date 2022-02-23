@@ -13,7 +13,7 @@
 - Dart
 - no VM (prod)
 - Dart<->native bridge
-- UI: canvas
+- UI: canvas (component updates have no effect)
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
 
