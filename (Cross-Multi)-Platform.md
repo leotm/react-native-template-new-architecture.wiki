@@ -1,6 +1,6 @@
 # React Native (RN)
 
-- js
+- js/ts
 - js VM (debug: V8, prod: JSC)
 - js<->native bridge, soon JSI
 - js-only (logic) updates pos (CodePush)
