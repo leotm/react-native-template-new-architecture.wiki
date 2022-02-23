@@ -14,4 +14,4 @@
 
 - no VM
 - business logic, no UI
-- works w the native platform ecosystems (SwiftUI / Jetpack Compose)
+- works w the native platform eco (SwiftUI / Jetpack Compose)
