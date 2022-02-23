@@ -107,7 +107,11 @@ Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
 
 <img width="304" alt="Screenshot 2022-02-23 at 11 53 40" src="https://user-images.githubusercontent.com/1881059/155314486-6c03e6c9-a360-4d17-ad94-bac28c1ab706.png">
 
-_Solution here was updating [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
+_Issue here was incompatible [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
+
+<img width="816" alt="Screenshot 2022-02-23 at 13 07 26" src="https://user-images.githubusercontent.com/1881059/155325370-ea464d9f-32ed-4cad-a017-fc8228d188b0.png">
+
+_Issue here was corrupted Android SDK, re-install_
 
 ## Emu
 
