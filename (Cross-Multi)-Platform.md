@@ -17,3 +17,5 @@
 - keep native UI
   - works w the native platform eco
   - SwiftUI / Jetpack Compose
+- no intermediate layer
+  - no interop bottlenecks
