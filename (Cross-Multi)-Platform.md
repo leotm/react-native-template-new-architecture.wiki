@@ -2,6 +2,7 @@
 
 - VM
 - js
+- bridge -> JSI
 
 # Flutter
 
