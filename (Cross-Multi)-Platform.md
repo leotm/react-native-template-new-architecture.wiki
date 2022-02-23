@@ -12,7 +12,7 @@
 
 # Kotlin Multiplatform Mobile (KMM)
 
-- no VM
+- no VM, write native ez
 - business logic, no UI
 - keep native UI
   - works w the native platform eco
