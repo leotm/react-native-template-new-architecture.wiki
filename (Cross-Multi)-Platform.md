@@ -1,13 +1,15 @@
 # React Native (RN)
 
-- VM
+- js VM (debug: V8, prod: JSC)
 - js
-- bridge -> JSI
+- js<->native bridge, soon JSI
+- js-only updates
 
 # Flutter
 
 - no VM
 - Dart
+- js<->native bridge, soon JSI
 - UI: canvas (Material Design)
 
 # Kotlin Multiplatform Mobile (KMM)
