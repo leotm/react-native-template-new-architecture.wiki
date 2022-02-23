@@ -42,8 +42,6 @@
 
 ## Android Studio
 
-### Bootup
-
 <img width="873" alt="Screenshot 2022-02-11 at 17 07 41" src="https://user-images.githubusercontent.com/1881059/153636489-c9fa3a81-7170-459a-b94d-aff81444be12.png">
 
 ```sh
@@ -101,13 +99,11 @@ Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
 /Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home
 ```
 
-_Solution here was updating [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
-
-### Initial render
-
 <img width="720" alt="Screenshot 2022-02-23 at 11 50 36" src="https://user-images.githubusercontent.com/1881059/155314061-7a0db61e-fd22-4941-9b43-935f57cd7d4a.png">
 
-_Temporary, fine after re-sizing window and update_
+<img width="304" alt="Screenshot 2022-02-23 at 11 53 40" src="https://user-images.githubusercontent.com/1881059/155314486-6c03e6c9-a360-4d17-ad94-bac28c1ab706.png">
+
+_Solution here was updating [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
 
 ## Emu
 
