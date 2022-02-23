@@ -6,6 +6,7 @@
 
 # Flutter
 
+- no VM
 - Dart
 - canvas (Material Design)
 
