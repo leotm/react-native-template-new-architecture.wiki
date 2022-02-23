@@ -3,7 +3,7 @@
 - js
 - js VM (debug: V8, prod: JSC)
 - js<->native bridge, soon JSI
-- js-only updates
+- js-only updates pos (CodePush)
 
 # Flutter
 
