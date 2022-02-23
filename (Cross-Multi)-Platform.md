@@ -6,6 +6,7 @@
 # Flutter
 
 - Dart
+- canvas
 
 # Kotlin Multiplatform Mobile (KMM)
 
