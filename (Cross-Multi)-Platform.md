@@ -15,7 +15,7 @@
 - no VM, write native ez
 - business logic, no UI
 - keep native UI
-  - works w the native platform eco
+  - no eco, works w native platform eco's
   - SwiftUI / Jetpack Compose
 - no intermediate layer
   - no interop bottlenecks
