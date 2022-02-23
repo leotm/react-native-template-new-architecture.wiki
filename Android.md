@@ -38,7 +38,9 @@
 /Users/<user>/Library/Logs/Google
 ```
 
-## _Beware of bugz_ ⚠️
+# _Beware of bugz_ ⚠️
+
+## Android Studio
 
 <img width="873" alt="Screenshot 2022-02-11 at 17 07 41" src="https://user-images.githubusercontent.com/1881059/153636489-c9fa3a81-7170-459a-b94d-aff81444be12.png">
 
@@ -98,3 +100,9 @@ Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
 ```
 
 _Solution here was updating [JDK](https://github.com/leotm/react-native-template-typescript/wiki/JDK)_
+
+# Emu
+
+<img width="742" alt="Screenshot 2022-02-15 at 10 58 29" src="https://user-images.githubusercontent.com/1881059/155312461-beb10fe2-0e4f-4125-af96-3461639475e8.png">
+
+<img width="478" alt="Screenshot 2022-02-23 at 11 38 45" src="https://user-images.githubusercontent.com/1881059/155312458-2780c7c2-90a8-4293-baef-2f732cb42d35.png">
