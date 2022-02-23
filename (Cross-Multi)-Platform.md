@@ -1,6 +1,6 @@
 # React Native (RN)
 
-https://reactnative.dev
+- VM
 
 # Flutter
 
@@ -8,4 +8,4 @@ https://flutter.dev
 
 # Kotlin Multiplatform Mobile (KMM)
 
-https://kotlinlang.org/lp/mobile
+- no VM
