@@ -53,6 +53,12 @@ const SwrApp = (
 )
 ```
 
+<details>
+
+![Simulator Screen Shot - iPhone 13 - 2022-02-21 at 22 41 00](https://user-images.githubusercontent.com/1881059/155326486-f9156768-7a64-4f1f-acb7-ec6aaf2ee460.png)
+
+</details>
+
 ```tsx
 // But useSWR fine with React Native
 const { data, error } = useSWR('app_products', getProducts)
