@@ -12,3 +12,4 @@
 # Kotlin Multiplatform Mobile (KMM)
 
 - no VM
+- business logic
