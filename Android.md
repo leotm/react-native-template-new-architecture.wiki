@@ -31,6 +31,8 @@
 * https://androidstudio.googleblog.com
 * https://developer.android.com/studio/releases
 
+<img width="680" alt="Screenshot 2022-02-23 at 11 57 46" src="https://user-images.githubusercontent.com/1881059/155315064-ef415f15-4735-49a4-9c5d-a9bdeef32a1f.png">
+
 ## Logs
 
 
