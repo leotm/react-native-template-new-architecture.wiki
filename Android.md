@@ -99,9 +99,9 @@ Your JRE: 16.0.1+9 x86_64 (AdoptOpenJDK)
 /Library/Java/JavaVirtualMachines/adoptopenjdk-16.jdk/Contents/Home
 ```
 
-<img width="1440" alt="Screenshot 2022-02-15 at 11 11 00" src="https://user-images.githubusercontent.com/1881059/155314727-fa9db4bb-45c2-46c7-b62e-a11fbced34c8.png">
-
 <img width="720" alt="Screenshot 2022-02-23 at 11 50 36" src="https://user-images.githubusercontent.com/1881059/155314061-7a0db61e-fd22-4941-9b43-935f57cd7d4a.png">
+
+<img width="1440" alt="Screenshot 2022-02-15 at 11 11 00" src="https://user-images.githubusercontent.com/1881059/155314727-fa9db4bb-45c2-46c7-b62e-a11fbced34c8.png">
 
 <img width="304" alt="Screenshot 2022-02-23 at 11 53 40" src="https://user-images.githubusercontent.com/1881059/155314486-6c03e6c9-a360-4d17-ad94-bac28c1ab706.png">
 
