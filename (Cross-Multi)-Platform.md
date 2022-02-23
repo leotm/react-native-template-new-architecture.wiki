@@ -8,9 +8,10 @@
 
 - no VM
 - Dart
-- canvas (Material Design)
+- UI: canvas (Material Design)
 
 # Kotlin Multiplatform Mobile (KMM)
 
 - no VM
-- business logic
+- business logic, no UI
+- works w the native platform ecosystems (SwiftUI / Jetpack Compose)
