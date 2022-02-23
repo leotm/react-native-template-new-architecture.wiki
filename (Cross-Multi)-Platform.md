@@ -7,7 +7,7 @@
 
 # Flutter
 
-- no VM
+- no VM (prod)
 - Dart
 - js<->native bridge, soon JSI
 - UI: canvas (Material Design)
