@@ -4,7 +4,7 @@
 - js VM (debug: V8, prod: JSC)
 - js<->native bridge (soon JSI)
 - js-only (logic) updates pos (CodePush)
-- UI (soon Fabric)
+- UI: js (soon Fabric)
   - native Android/iOS
   - RN Paper (Material Design Android/iOS)
 
@@ -13,7 +13,7 @@
 - Dart
 - no VM (prod)
 - Dart<->native bridge
-- UI: draw on canvas
+- UI: canvas
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
 
