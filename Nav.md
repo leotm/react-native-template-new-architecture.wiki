@@ -26,7 +26,7 @@ https://github.com/react-navigation/react-navigation/tree/main/example
 
 # React Native Navigation
 
-https://wix.github.io/react-native-navigation
+> If you're integrating React Native into an app that already manages navigation natively, or looking for an alternative to React Navigation, the following library provides native navigation on both platforms: [react-native-navigation](https://github.com/wix/react-native-navigation)
 
 # React Nonav
 
