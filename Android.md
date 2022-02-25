@@ -29,8 +29,8 @@
 
 # Emu's
 
-- https://dl.google.com/android/repository/emulator-darwin_aarch64-XXXXXXX.zip
-- e.g. https://dl.google.com/android/repository/emulator-darwin_aarch64-8129060.zip
+- <s>e.g. https://dl.google.com/android/repository/emulator-darwin_aarch64-8129060.zip</s>
+- e.g. https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-31_r09.zip
 - installs to `/Users/<user>/Library/Android/sdk/emulator`
 
 # Android Studio
