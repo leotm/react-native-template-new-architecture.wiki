@@ -2,6 +2,10 @@
 
 _Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-typescript/wiki/Apple-%E2%9A%A0%EF%B8%8F-Beta's-%E2%9A%A0%EF%B8%8F#xcode-beta) install_
 
+# Blog
+
+https://brew.sh/blog
+
 # Allow alternate casks
 
 ```sh
