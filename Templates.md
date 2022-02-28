@@ -78,6 +78,12 @@ https://github.com/jhipster/generator-jhipster-react-native
 
 https://github.com/barthap/expo-mega-demo
 
+# Detox
+
+- https://github.com/wix/Detox/tree/master/examples/demo-react-native
+- https://github.com/wix/Detox/tree/master/examples/demo-react-native-jest
+- https://github.com/wix/Detox/tree/master/examples/demo-react-native-detox-instruments
+
 ---
 
 # <s>Nx (ts, cli)</s>
