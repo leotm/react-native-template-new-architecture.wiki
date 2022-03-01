@@ -33,8 +33,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 _TODO: NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs_
 
-_TODO: Add screens_
-
 ---
 
 # Erasing
