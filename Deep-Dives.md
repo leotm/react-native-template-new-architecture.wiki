@@ -22,7 +22,7 @@ https://esdiscuss.org/topic/moduleimport
 
 https://docs.renovatebot.com/dependency-pinning
 
-# a hundred things i learned working on the react team 
+# 100 learned working on the react team (dec21)
 
 https://twitter.com/dan_abramov/status/1470613731071696896
 
