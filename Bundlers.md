@@ -2,7 +2,7 @@
 
 https://github.com/callstack/repack
 
-_https://github.com/leotm/react-native-template-typescript/wiki/Micro-Frontends#webpack---module-federation-mar20_
+[Planned Webpack 5 Module Federation support](https://github.com/callstack/repack#planned-features)
 
 # swcpack
 
