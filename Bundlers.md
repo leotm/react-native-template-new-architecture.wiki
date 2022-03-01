@@ -1,8 +1,8 @@
-# Metro (Apr18)
+# Metro (apr18)
 
 https://github.com/facebook/metro
 
-# Re.Pack (Mar21)
+# Re.Pack (mar21)
 
 https://re-pack.netlify.app
 https://github.com/callstack/repack
