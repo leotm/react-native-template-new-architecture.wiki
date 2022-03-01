@@ -11,5 +11,7 @@ https://github.com/callstack/repack
 
 # swcpack
 
+> This feature is still under construction.
+
 https://swc.rs/docs/usage/bundling
 
