@@ -1,3 +1,7 @@
+# Metro (Apr18)
+
+https://github.com/facebook/metro
+
 # Re.Pack (Mar21)
 
 https://re-pack.netlify.app
@@ -9,6 +13,3 @@ https://github.com/callstack/repack
 
 https://swc.rs/docs/usage/bundling
 
-# Metro
-
-https://github.com/facebook/metro
