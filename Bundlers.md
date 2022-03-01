@@ -1,6 +1,8 @@
 # Re.Pack
 
 https://re-pack.netlify.app
+https://github.com/callstack/repack
+- [Code splitting (experimental)](https://re-pack.netlify.app/docs/code-splitting/concepts)
 - [Planned Webpack 5 Module Federation support](https://github.com/callstack/repack#planned-features)
 
 # swcpack
