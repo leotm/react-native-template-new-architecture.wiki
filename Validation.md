@@ -1,7 +1,7 @@
-# Yup (June16)
+# Yup (jun16)
 
 https://github.com/jquense/yup
 
-# Mandle (Nov17)
+# Mandle (nov17)
 
 https://github.com/harrygr/mandle
