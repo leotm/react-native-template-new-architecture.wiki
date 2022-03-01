@@ -57,7 +57,7 @@ android/build/
 android/local.properties
 ```
 
-# _Beware of bugz_ ⚠️
+# _Beware bugz_ ⚠️
 
 ## Android Studio
 
