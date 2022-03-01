@@ -18,7 +18,7 @@ https://github.com/reactjs/rfcs/pull/107
 
 https://esdiscuss.org/topic/moduleimport
 
-# #pinning
+# #pinning (jan18)
 
 https://docs.renovatebot.com/dependency-pinning
 
