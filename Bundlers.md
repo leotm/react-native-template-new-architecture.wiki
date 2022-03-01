@@ -1,6 +1,6 @@
 # Re.Pack
 
-https://github.com/callstack/repack
+https://re-pack.netlify.app
 - [Planned Webpack 5 Module Federation support](https://github.com/callstack/repack#planned-features)
 
 # swcpack
