@@ -14,7 +14,7 @@ https://github.com/reactjs/rfcs/pull/107
 
 ---
 
-# default Module imports
+# default Module imports (jun14)
 
 https://esdiscuss.org/topic/moduleimport
 
