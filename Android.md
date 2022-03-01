@@ -47,6 +47,16 @@
 /Users/<user>/Library/Logs/Google
 ```
 
+## Codegen
+
+```
+android/.gradle/
+android/.idea/
+android/app/build/
+android/build/
+android/local.properties
+```
+
 # _Beware of bugz_ ⚠️
 
 ## Android Studio
