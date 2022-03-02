@@ -11,7 +11,7 @@ https://github.com/reactjs/rfcs/pulls
 
 ---
 
-# Mobile Native Foundation’s discussions
+# Mobile Native Foundation discussions
 
 https://github.com/MobileNativeFoundation/discussions/discussions
 
