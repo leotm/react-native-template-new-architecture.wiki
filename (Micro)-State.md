@@ -38,6 +38,22 @@ _And so it begins..._
 - redux-observable
   - RxJS
 
+[How well does Redux “scale” in terms of performance and architecture?​](https://redux.js.org/faq/performance#how-well-does-redux-scale-in-terms-of-performance-and-architecture)
+
+> While there's no single definitive answer to this, most of the time this should not be a concern in either case.
+
+> In fact, React Redux in particular is heavily optimized to cut down on unnecessary re-renders
+
+> Redux may not be as efficient out of the box when compared to other libraries. For maximum rendering performance in a React application, state should be stored in a normalized shape, many individual components should be connected to the store instead of just a few, and connected list components should pass item IDs to their connected child list items (allowing the list items to look up their own data by ID). This minimizes the overall amount of rendering to be done. Use of memoized selector functions is also an important performance consideration.
+
+> for scale, we have ~500 action types, ~400 reducer cases, ~150 components, 5 middlewares, ~200 actions, ~2300 tests
+
+[Do I have to deep-clone my state in a reducer? Isn't copying my state going to be slow?](https://redux.js.org/faq/performance#do-i-have-to-deep-clone-my-state-in-a-reducer-isnt-copying-my-state-going-to-be-slow)
+
+[How can I reduce the number of store update events?](https://redux.js.org/faq/performance#how-can-i-reduce-the-number-of-store-update-events)
+
+
+
 # MobX (16) bidirectional
 
 - RxJS
