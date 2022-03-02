@@ -51,7 +51,23 @@ _And so it begins..._
 
 [How can I reduce the number of store update events?](https://redux.js.org/faq/performance#how-can-i-reduce-the-number-of-store-update-events)
 
+> `batch` public API is available to help minimize the number of React re-renders when dispatching actions outside of React event handlers. It wraps React's unstable_batchedUpdate() API, allows any React updates in an event loop tick to be batched together into a single render pass. React already uses this internally for its own event handler callbacks. This API is actually part of the renderer packages like ReactDOM and React Native, not the React core itself
 
+> Since React-Redux needs to work in both ReactDOM and React Native environments, we've taken care of importing this API from the correct renderer at build time for our own use
+
+```
+import { batch } from 'react-redux'
+
+function myThunk() {
+  return (dispatch, getState) => {
+    // should only result in one combined re-render, not two
+    batch(() => {
+      dispatch(increment())
+      dispatch(increment())
+    })
+  }
+}
+```
 
 # MobX (16) bidirectional
 
