@@ -1,8 +1,3 @@
-[📚 The New Architecture Playbook
-](https://github.com/facebook/react-native-website/pull/2879)
-
----
-
 # Architecture
 
 https://reactnative.dev/docs/next/fabric-renderer
