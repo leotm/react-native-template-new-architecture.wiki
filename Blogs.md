@@ -10,4 +10,5 @@
 - https://www.getrevue.co/profile/thisweekinreact
 - https://m.signalvnoise.com
 - https://blog.pragmaticengineer.com
+- https://javascript.plainenglish.io
 
