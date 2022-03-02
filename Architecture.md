@@ -2,10 +2,7 @@
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
-[📚 The New Architecture Playbook
-](https://github.com/facebook/react-native-website/pull/2879)
-- new NativeModule system TurboModule
-- new Renderer [Fabric](https://github.com/leotm/react-native-template-typescript/wiki/Fabric)
+https://github.com/reactwg/react-native-new-architecture
 
 # JS (browser)
 
