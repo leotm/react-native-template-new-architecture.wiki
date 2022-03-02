@@ -2,7 +2,7 @@
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
-https://github.com/reactwg/react-native-new-architecture
+[React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 
 # JS (browser)
 
