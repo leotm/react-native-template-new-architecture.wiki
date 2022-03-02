@@ -11,6 +11,12 @@ https://github.com/reactjs/rfcs/pulls
 
 ---
 
+# Mobile Native Foundation’s discussions
+
+https://github.com/MobileNativeFoundation/discussions/discussions
+
+---
+
 # Progression frameworks
 
 https://www.progression.fyi
