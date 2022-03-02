@@ -1,3 +1,7 @@
+# Native vs Cross-Platform
+
+https://github.com/MobileNativeFoundation/discussions/discussions/43
+
 # React Native (RN)
 
 - js/ts
