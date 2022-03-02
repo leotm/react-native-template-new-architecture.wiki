@@ -41,7 +41,7 @@ _And so it begins..._
 [How well does Redux “scale” in terms of performance and architecture?​](https://redux.js.org/faq/performance#how-well-does-redux-scale-in-terms-of-performance-and-architecture)
 
 - while no single answer, most of the time shouldn't be a concern
-- heavily optimised to cut down on unnecessary re-renders
+- heavily optimised to cut down unnecessary re-renders
 
 > Redux may not be as efficient out of the box when compared to other libraries. For maximum rendering performance in a React application, state should be stored in a normalized shape, many individual components should be connected to the store instead of just a few, and connected list components should pass item IDs to their connected child list items (allowing the list items to look up their own data by ID). This minimizes the overall amount of rendering to be done. Use of memoized selector functions is also an important performance consideration.
 
