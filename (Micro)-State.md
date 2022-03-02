@@ -42,8 +42,13 @@ _And so it begins..._
 
 - while no single answer, most of the time shouldn't be a concern
 - heavily optimised to cut down unnecessary re-renders
-
-> Redux may not be as efficient out of the box when compared to other libraries. For maximum rendering performance in a React application, state should be stored in a normalized shape, many individual components should be connected to the store instead of just a few, and connected list components should pass item IDs to their connected child list items (allowing the list items to look up their own data by ID). This minimizes the overall amount of rendering to be done. Use of memoized selector functions is also an important performance consideration.
+- not as efficient OOTB compared to other libs
+- for max rendering perf in a React
+  - state should be stored normalised
+  - many individual components should be connected to the store instead of just a few
+  - connected list components should pass item IDs to their connected child list items (allowing the list items to look up their own data by ID)
+- this minimises overall rendering needed
+- memoised selector fn's also an important perf consideration
 
 > for scale, we have ~500 action types, ~400 reducer cases, ~150 components, 5 middlewares, ~200 actions, ~2300 tests
 
