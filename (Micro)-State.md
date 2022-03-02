@@ -44,7 +44,7 @@ _And so it begins..._
 - heavily optimised to cut down unnecessary re-renders
 - not as efficient OOTB compared to other libs
 - for max rendering perf in a React
-  - state should be stored normalised
+  - store state normalised
   - many individual components should be connected to the store instead of just a few
   - connected list components should pass item IDs to their connected child list items (allowing the list items to look up their own data by ID)
 - this minimises overall rendering needed
