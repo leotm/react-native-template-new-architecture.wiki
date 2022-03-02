@@ -7,10 +7,7 @@ https://github.com/react-native-community/discussions-and-proposals/pulls
 # React RFCs
 
 https://github.com/reactjs/rfcs/pulls
-
-## createElement changes and surrounding deprecations
-
-https://github.com/reactjs/rfcs/pull/107
+- https://github.com/reactjs/rfcs/pull/107
 
 ---
 
