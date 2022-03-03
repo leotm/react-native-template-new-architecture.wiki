@@ -63,6 +63,16 @@ android/local.properties
 
 # _Beware bugz_ ⚠️
 
+## Building
+
+```sh
+INSTALL_FAILED_INSUFFICIENT_STORAGE
+# Try again
+# Manually delete app
+# Wipe device
+# Try again (hope)
+```
+
 ## Android Studio
 
 <img width="873" alt="Screenshot 2022-02-11 at 17 07 41" src="https://user-images.githubusercontent.com/1881059/153636489-c9fa3a81-7170-459a-b94d-aff81444be12.png">
