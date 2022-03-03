@@ -70,7 +70,7 @@ INSTALL_FAILED_INSUFFICIENT_STORAGE
 # Try again
 # Manually delete app
 # Wipe device
-# Try again (pray 🙏)
+# Try again (hope and 🙏)
 ```
 
 ## Android Studio
