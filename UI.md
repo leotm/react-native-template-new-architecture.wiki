@@ -9,3 +9,7 @@ https://github.com/storybookjs/react-native
 - React Native Paper
 - React Native Elements
 - NativeBase
+
+---
+
+[_Styling_](https://github.com/leotm/react-native-template-typescript/wiki/Styling)
