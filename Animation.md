@@ -2,7 +2,7 @@
 
 https://github.com/software-mansion/react-native-reanimated
 
-> ...[Animated](https://reactnative.dev/docs/animations)... reimplemented
+> ...[Animated](https://reactnative.dev/docs/animations) reimplemented
 
 # Lottie
 
