@@ -12,4 +12,5 @@ https://github.com/storybookjs/react-native
 
 ---
 
-[_Styling_](https://github.com/leotm/react-native-template-typescript/wiki/Styling)
+- [_Styling_](https://github.com/leotm/react-native-template-typescript/wiki/Styling)
+- [_Animation_](https://github.com/leotm/react-native-template-typescript/wiki/Animation)
