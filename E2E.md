@@ -2,8 +2,8 @@
 
 https://github.com/wix/Detox
 
-> Gray box e2e testing/automation framework for mobile apps
+> Gray box e2e testing/automation framework for mobile
 
 # Appium
 
-> 📱 Automation for iOS/Android/Windows Apps.
+> Automation for iOS/Android/Windows
