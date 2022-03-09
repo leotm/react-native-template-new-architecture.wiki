@@ -4,7 +4,6 @@ https://github.com/storybookjs/react-native
 
 ---
 
-NativeBase
-React Native Paper
-React Native Elements
-
+- React Native Paper
+- React Native Elements
+- NativeBase
