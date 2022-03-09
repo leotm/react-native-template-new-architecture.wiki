@@ -4,7 +4,7 @@ https://github.com/storybookjs/react-native
 
 > 📓 The UI component explorer. Develop, document, & test...!
 
-# Upgrading v5 to v6
+## Upgrading v5 to v6
 
 _https://github.com/storybookjs/react-native/blob/next-6.0/v6README.md_
 
