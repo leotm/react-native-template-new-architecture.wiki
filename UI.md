@@ -14,7 +14,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 - React Native Elements
 - NativeBase
 
-- https://github.com/oblador/react-native-vector-icons
++ https://github.com/oblador/react-native-vector-icons
 
 - https://github.com/akveo/react-native-ui-kitten
 - https://github.com/shoutem/ui
