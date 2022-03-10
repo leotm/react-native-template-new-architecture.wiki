@@ -22,7 +22,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 # Icons
 
-## Vector Icons
+## RN Vector Icons
 
 https://github.com/oblador/react-native-vector-icons
 
@@ -36,9 +36,9 @@ _Pro includes more formats/styles_
 
 ## Skia
 
-https://shopify.github.io/react-native-skia
+https://github.com/Shopify/react-native-skia
 
-> high perf 2d graphics using [Skia](https://skia.org)
+> high perf 2D/RN graphics using [Skia](https://skia.org)
 
 
 
