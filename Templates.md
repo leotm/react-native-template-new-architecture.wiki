@@ -4,7 +4,7 @@
 
 https://github.com/leotm/react-native-template-typescript
 
-> meta territory
+> meta territory ♾️
 
 ## Facebook (js)
 
