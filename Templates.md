@@ -24,7 +24,7 @@ https://github.com/artsy/react-native-starter
 
 # Testers
 
-## Facebook RNTester (js)
+## Facebook RNTester (js, `ENV['USE_FRAMEWORKS']`)
 
 https://github.com/facebook/react-native/tree/main/packages/rn-tester
 
