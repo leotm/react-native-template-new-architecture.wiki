@@ -34,11 +34,17 @@ _Pro includes more formats/styles_
 
 # Graphics
 
-## Skia
+## RN Skia
 
 https://github.com/Shopify/react-native-skia
 
 > high perf 2D/RN graphics using [Skia](https://skia.org)
+
+## RN Skia
+
+https://github.com/react-native-skia/react-native-skia
+
+> X platform RN solution to draw graphics based on [Skia](https://skia.org)
 
 # UI Kits
 
