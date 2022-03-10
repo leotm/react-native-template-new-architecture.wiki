@@ -1,3 +1,7 @@
+# Mr Robot
+
+[@renovate-bot](https://github.com/renovatebot)
+
 # Config
 
 - https://docs.renovatebot.com/presets-config
