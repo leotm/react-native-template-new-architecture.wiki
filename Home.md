@@ -1,6 +1,6 @@
 Welcome to the Mobile (React Native) git gud Wiki
 
-_Curation of feature/dependency decisions, paving the way for tomorrow_ 🛣️
+_Curation of architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
 
 _Soon to be aggregated/automated to avoid daily deprecation_
 
