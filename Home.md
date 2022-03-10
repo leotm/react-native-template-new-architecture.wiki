@@ -1,5 +1,7 @@
 Welcome to the Mobile (React Native) git gud Wiki
 
+_Curation of feature/dependency decisions, paving the way for tomorrow_ 🛣️
+
 ![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)
 
 ![20220310140049_1](https://user-images.githubusercontent.com/1881059/157677995-c0bcc5f0-25af-4411-8925-6c6fac053e82.jpg)
