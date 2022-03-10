@@ -4,9 +4,15 @@
 
 https://github.com/leotm/react-native-template-typescript
 
+> meta territory
+
 ## Facebook (js)
 
 https://github.com/facebook/react-native/tree/main/template
+
+### Flipper (js)
+
+https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample
 
 ## Community (ts)
 
