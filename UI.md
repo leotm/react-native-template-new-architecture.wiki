@@ -22,7 +22,11 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 # Icons
 
+## Vector Icons
+
 https://github.com/oblador/react-native-vector-icons
+
+> customizable icons w image source and full styling support
 
 ## Font Awesome Free/Pro
 
