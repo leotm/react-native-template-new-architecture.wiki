@@ -12,7 +12,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 ---
 
-# UI Lib
+# UI Libs
 
 ## React Native Paper
 
