@@ -14,9 +14,9 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 # UI Libs
 
-## React Native Paper
+## RN Paper
 
-## React Native Elements
+## RN Elements
 
 ## NativeBase
 
@@ -58,7 +58,7 @@ https://github.com/shoutem/ui
 
 https://github.com/wix/react-native-ui-lib
 
-> UI Components Library for React Native
+> UI Components Library for RN
 
 ---
 
