@@ -1,6 +1,6 @@
-# Mr Robot
+# [Mr Robot](https://github.com/renovatebot)
 
-[@renovate-bot](https://github.com/renovatebot)
+![Capture](https://media.giphy.com/media/WiM5K1e9MtEic/giphy.gif)
 
 # Config
 
