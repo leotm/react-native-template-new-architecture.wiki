@@ -20,7 +20,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 ## NativeBase
 
-# UI Icons
+# Icons
 
 ## https://github.com/oblador/react-native-vector-icons
 
@@ -28,7 +28,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 _Pro includes more formats/styles_
 
-# UI Graphics
+# Graphics
 
 ## Skia
 
