@@ -40,14 +40,25 @@ https://github.com/Shopify/react-native-skia
 
 > high perf 2D/RN graphics using [Skia](https://skia.org)
 
+# UI Kits
 
+## UI Kitten
 
+https://github.com/akveo/react-native-ui-kitten
 
+> 💥 React Native UI Library based on Eva Design System 🌚✨Dark Mode
 
+## Shoutem UI
 
-- https://github.com/akveo/react-native-ui-kitten
-- https://github.com/shoutem/ui
-- https://github.com/wix/react-native-ui-lib
+https://github.com/shoutem/ui
+
+> Customizable set of components for RN apps
+
+## RN UI Lib (Wix)
+
+https://github.com/wix/react-native-ui-lib
+
+> UI Components Library for React Native
 
 ---
 
