@@ -1,5 +1,6 @@
 + _Redux - inspired by [re-frame](https://github.com/day8/re-frame)_
 + _JSX - inspired by [hiccup](https://github.com/weavejester/hiccup)_
++ _more_
 
 ---
 
