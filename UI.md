@@ -48,7 +48,7 @@ https://github.com/shoutem/ui
 
 ## RN UI Lib (Wix)
 
-> UI Components Library for RN
+> UI Toolset & Components lib for RN
 
 https://github.com/wix/react-native-ui-lib
 
