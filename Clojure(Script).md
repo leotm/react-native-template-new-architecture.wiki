@@ -4,9 +4,9 @@
 
 ---
 
-- https://cljsrn.org
-- https://www.juxt.pro/blog/clojurescript-native-apps-2021
-
+- [ClojureScript + React Native](https://cljsrn.org)
+- [Writing Mobile apps in ClojureScript](https://www.juxt.pro/blog/clojurescript-native-apps-2021)
+  - [React Native London | March 2022 | ClojureScript & React Navigation](https://www.youtube.com/watch?v=mNq5RUc0sF4&t=1972s)
 ---
 
 - functional
