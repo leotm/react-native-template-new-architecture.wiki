@@ -15,3 +15,7 @@ https://web.archive.org/web/20061004031130/http://wiki.alu.org/The_Road_To_Lisp_
 # The Nature of Lisp
 
 https://www.defmacro.org/ramblings/lisp.html
+
+--- 
+
+- _[Clojure(Script)](https://github.com/leotm/react-native-template-typescript/wiki/Clojure(Script))_
