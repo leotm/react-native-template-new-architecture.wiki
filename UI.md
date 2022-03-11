@@ -34,9 +34,9 @@ https://github.com/callstack/react-native-paper
 
 # UI Kits
 
-## UI Kitten
+## _UI Kitten_
 
-> RN UI lib based on Eva Design System w Dark Mode
+> RN UI lib based on [Eva Design System](https://eva.design) w Dark Mode
 
 https://github.com/akveo/react-native-ui-kitten
 
@@ -52,7 +52,7 @@ https://github.com/shoutem/ui
 
 https://github.com/wix/react-native-ui-lib
 
-## Ant Design Mobile RN
+## _Ant Design Mobile RN_
 
 > [Ant Design](https://github.com/ant-design/ant-design) for React Native
 
