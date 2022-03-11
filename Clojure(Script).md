@@ -23,7 +23,7 @@
   - ez change raw js data structures w/o deps, but they help
   - cljs: import js, use exports; 
   - js: use cljs vars
-
+- slow changes
 
 > more pragmatic than Haskell for RN
 
