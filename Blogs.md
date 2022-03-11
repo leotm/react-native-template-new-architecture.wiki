@@ -1,14 +1,10 @@
-# Official
++ https://reactnative.dev/blog
++ https://reactjs.org/blog
 
-- Native: https://reactnative.dev/blog
-- JS: https://reactjs.org/blog
-
-# More
-
-- https://callstack.com/blog
-- https://blog.logrocket.com
-- https://www.getrevue.co/profile/thisweekinreact
+- https://seths.blog
 - https://m.signalvnoise.com
-- https://blog.pragmaticengineer.com
 - https://javascript.plainenglish.io
-
+- https://callstack.com/blog
+- https://www.getrevue.co/profile/thisweekinreact
+- https://blog.pragmaticengineer.com
+- https://blog.logrocket.com
