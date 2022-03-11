@@ -1,5 +1,3 @@
-Welcome to the Mobile (React Native) git gud Wiki
-
 _Curation of cross-platform architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
