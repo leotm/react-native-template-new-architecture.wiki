@@ -1,10 +1,28 @@
++ Redux - inspired by [re-frame](https://github.com/day8/re-frame)
++ JSX - inspired by [hiccup](https://github.com/weavejester/hiccup)
+
 - functional
 - dynamic
+  - REPL driven dev?
+  - change code w/o re-compiling
+  - powerful debugging/inspection
 - hosted
-- well designed
+  - run on host platform
+  - runtimes: JVM, JS VMs (google clojure compiler, V8, etc), CLR (windows)
+  - SCI interpreter
+  - libs: Lua, Julia, etc
+- design
+  - small core
 - [Lisp](https://github.com/leotm/react-native-template-typescript/wiki/Lisp)
 - immutable
   - still can mutate
+- interop
+  - ez change raw js data structures w/o deps, but they help
+  - cljs: import js, use exports; 
+  - js: use cljs vars
+
+
+> more pragmatic than Haskell for RN
 
 + https://learnxinyminutes.com/docs/clojure
 + https://learnxinyminutes.com/docs/clojure-macros
