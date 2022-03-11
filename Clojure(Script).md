@@ -16,7 +16,7 @@
   - libs: Lua, Julia, etc
 - design
   - small core
-- a [Lisp](https://github.com/leotm/react-native-template-typescript/wiki/Lisp)
+- [Lisp](https://github.com/leotm/react-native-template-typescript/wiki/Lisp)
 - immutable
   - still can mutate
 - interop
