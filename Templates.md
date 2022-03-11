@@ -18,6 +18,18 @@ https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExa
 
 https://github.com/react-native-community/react-native-template-typescript/tree/master/template
 
+## TheCodingMachine RN boilerplate (ts)
+
+> RN template for building solid apps
+
+https://github.com/thecodingmachine/react-native-boilerplate
+
+## RN Template (ts)
+
+> RN TS starter-kit/template (Redux Thunk + RN Nav v7)
+
+https://github.com/AmitM30/react-native-typescript-boilerplate
+
 ## Artsy (ts, nav, relay)
 
 https://github.com/artsy/react-native-starter
