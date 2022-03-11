@@ -16,7 +16,15 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 ## RN Paper
 
+> Material Design for RN
+
+https://github.com/callstack/react-native-paper
+
 ## RN Elements
+
+https://github.com/react-native-elements/react-native-elements
+
+> RN UI Toolkit
 
 ## NativeBase
 
@@ -44,7 +52,7 @@ https://github.com/Shopify/react-native-skia
 
 https://github.com/react-native-skia/react-native-skia
 
-> X platform RN solution to draw graphics based on [Skia](https://skia.org)
+> RN solution to draw graphics based on [Skia](https://skia.org)
 
 # UI Kits
 
