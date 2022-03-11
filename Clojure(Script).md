@@ -9,9 +9,16 @@
   - [React Native London | March 2022 | ClojureScript & React Navigation](https://www.youtube.com/watch?v=mNq5RUc0sF4&t=1972s)
 ---
 
+- why
+  - complex logic
+  - REPL workflow
+  - Clojure on BE (e.g. bank JVM)
+- why not
+  - extra tooling/build-step
+  - gotta mess w tools
 - functional
 - dynamic
-  - REPL driven dev?
+  - REPL driven dev
   - change code w/o re-compiling
   - powerful debugging/inspection
 - hosted
