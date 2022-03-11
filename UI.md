@@ -14,19 +14,49 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 # UI Libs
 
+## RN Elements
+
+> RN UI Toolkit
+
+https://github.com/react-native-elements/react-native-elements
+
+## NativeBase
+
+> Mobile-1st, accessible components for RN & Web to build consistent UI
+
+https://github.com/GeekyAnts/NativeBase
+
 ## RN Paper
 
 > Material Design for RN
 
 https://github.com/callstack/react-native-paper
 
-## RN Elements
+# UI Kits
 
-https://github.com/react-native-elements/react-native-elements
+## UI Kitten
 
-> RN UI Toolkit
+> RN UI lib based on Eva Design System w Dark Mode
 
-## NativeBase
+https://github.com/akveo/react-native-ui-kitten
+
+## Shoutem UI
+
+> Customizable set of components for RN apps
+
+https://github.com/shoutem/ui
+
+## RN UI Lib (Wix)
+
+> UI Components Library for RN
+
+https://github.com/wix/react-native-ui-lib
+
+## Ant Design Mobile RN
+
+> [Ant Design](https://github.com/ant-design/ant-design) for React Native
+
+https://github.com/ant-design/ant-design-mobile-rn
 
 # Icons
 
@@ -53,32 +83,6 @@ https://github.com/Shopify/react-native-skia
 https://github.com/react-native-skia/react-native-skia
 
 > RN solution to draw graphics based on [Skia](https://skia.org)
-
-# UI Kits
-
-## UI Kitten
-
-https://github.com/akveo/react-native-ui-kitten
-
-> 💥 React Native UI Library based on Eva Design System 🌚✨Dark Mode
-
-## Shoutem UI
-
-https://github.com/shoutem/ui
-
-> Customizable set of components for RN apps
-
-## RN UI Lib (Wix)
-
-https://github.com/wix/react-native-ui-lib
-
-> UI Components Library for RN
-
-## Ant Design Mobile RN
-
-https://github.com/ant-design/ant-design-mobile-rn
-
-> [Ant Design](https://github.com/ant-design/ant-design) for React Native
 
 ---
 
