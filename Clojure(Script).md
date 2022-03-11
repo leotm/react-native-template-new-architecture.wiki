@@ -1,6 +1,11 @@
-+ _Redux - inspired by [re-frame](https://github.com/day8/re-frame)_
++ _Redux - [inspired by](https://github.com/day8/re-frame/issues/137#issuecomment-163848310) [re-frame](https://github.com/day8/re-frame)_
 + _JSX - inspired by [hiccup](https://github.com/weavejester/hiccup)_
 + _more_
+
+---
+
+- https://cljsrn.org
+- 
 
 ---
 
