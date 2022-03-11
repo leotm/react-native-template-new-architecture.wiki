@@ -1,10 +1,10 @@
-# FBT
-
-https://github.com/facebook/fbt/tree/rn-demo-app
-
 # react-i18next
 
 https://github.com/i18next/react-i18next/tree/master/example/react-native
+
+# FBT
+
+https://github.com/facebook/fbt/tree/rn-demo-app
 
 # lokalise (premuim)
 
