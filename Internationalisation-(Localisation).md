@@ -10,6 +10,8 @@ https://github.com/facebook/fbt/tree/rn-demo-app
 
 https://lokalise.com
 
+---
+
 # [GitHub Student Developer Pack](https://education.github.com/pack)
 
 _POEditor no RN support_
