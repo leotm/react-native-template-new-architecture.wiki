@@ -13,6 +13,7 @@
   - complex logic
   - REPL workflow
   - Clojure on BE (e.g. bank JVM)
+  - break from JS
 - why not
   - extra tooling/build-step
   - gotta mess w tools
