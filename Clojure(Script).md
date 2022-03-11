@@ -1,5 +1,7 @@
-+ Redux - inspired by [re-frame](https://github.com/day8/re-frame)
-+ JSX - inspired by [hiccup](https://github.com/weavejester/hiccup)
++ _Redux - inspired by [re-frame](https://github.com/day8/re-frame)_
++ _JSX - inspired by [hiccup](https://github.com/weavejester/hiccup)_
+
+---
 
 - functional
 - dynamic
