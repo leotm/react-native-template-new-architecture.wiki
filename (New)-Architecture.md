@@ -9,6 +9,10 @@
 - [Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)
 + [How JSI powers the most advanced Camera library (VisionCamera Frame Processing)](https://youtu.be/bT4VL8t2JBM)
 + [The New React Native: Bringing the Fabric renderer to the Facebook app](https://www.youtube.com/watch?v=xKOkILSLs0Q&t=3985s)
+- [CodeGen Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/92)
+- [JSI (JavaScript Interface) & JSC (JavaScript Core) Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/91)
+- [TurboModules (NativeModules Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/40)
+  - [Turbo Modules + Developer Scenarios](https://github.com/react-native-community/discussions-and-proposals/issues/195)
 - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
