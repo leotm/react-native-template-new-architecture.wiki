@@ -63,15 +63,22 @@ android/local.properties
 
 # _Beware bugz_ ⚠️
 
-## Building
+## Android app:install
 
 ```sh
-INSTALL_FAILED_INSUFFICIENT_STORAGE
-# Try again
-# Manually delete app
-# Wipe device
-# Try again (hope and 🙏)
+Execution failed for task ':app:installDebug'
+> java.util.concurrent.ExecutionException: com.android.builder.testing.api.DeviceException: com.android.ddmlib.InstallException: INSTALL_FAILED_INSUFFICIENT_STORAGE
 ```
+
+Wipe/reset (`-wipe-data`) emu data (user data image copied from initdata)
+
+```sh
+Execution failed for task ':app:installDebug'
+> java.util.concurrent.ExecutionException: com.android.builder.testing.api.DeviceException: com.android.ddmlib.InstallException: Unknown failure: Exception occurred while executing 'install':
+  android.os.ParcelableException: java.io.IOException: Requested internal only, but not enough space
+```
+
+Restart emu
 
 ## Android Studio
 
