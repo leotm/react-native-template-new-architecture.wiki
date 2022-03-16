@@ -8,6 +8,7 @@
 - [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 - [How JSI powers the most advanced Camera library (VisionCamera Frame Processing)](https://youtu.be/bT4VL8t2JBM)
 - [The New React Native: Bringing the Fabric renderer to the Facebook app](https://www.youtube.com/watch?v=xKOkILSLs0Q&t=3985s)
+- <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
 # JS (browser)
 
