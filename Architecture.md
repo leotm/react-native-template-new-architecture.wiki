@@ -2,12 +2,13 @@
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
++ [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 - [An update on the New Architecture Rollout](https://reactnative.dev/blog/2022/03/15/an-update-on-the-new-architecture-rollout)
 - [Adopting the New Architecture](https://reactnative.dev/docs/next/new-architecture-intro)
 - [Architecture Overview](https://reactnative.dev/architecture/overview)
-- [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
-- [How JSI powers the most advanced Camera library (VisionCamera Frame Processing)](https://youtu.be/bT4VL8t2JBM)
-- [The New React Native: Bringing the Fabric renderer to the Facebook app](https://www.youtube.com/watch?v=xKOkILSLs0Q&t=3985s)
+- [Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)
++ [How JSI powers the most advanced Camera library (VisionCamera Frame Processing)](https://youtu.be/bT4VL8t2JBM)
++ [The New React Native: Bringing the Fabric renderer to the Facebook app](https://www.youtube.com/watch?v=xKOkILSLs0Q&t=3985s)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
 # JS (browser)
