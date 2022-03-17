@@ -28,6 +28,10 @@ _https://developer.android.com/reference/android/os/Build.VERSION_CODES_
 
 # NDK
 
+> ...a toolset that lets you implement parts of your app in native code, using languages like C and C++
+
+> For certain types of apps, this can help you reuse code libraries written in those languages
+
 * https://developer.android.com/ndk/downloads
 * https://developer.android.com/ndk/downloads#beta-downloads
 
