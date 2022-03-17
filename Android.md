@@ -22,6 +22,10 @@ _https://developer.android.com/reference/android/os/Build.VERSION_CODES_
 
 # AGP
 
+> The Android Studio build system is based on Gradle, and the Android Gradle plugin adds several features that are specific to building Android apps
+
+> Altho the Android plugin is typically updated in lock-step with Android Studio, the plugin (and the rest of the Gradle system) can run independent of Android Studio and be updated separately
+
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
 * https://android.googlesource.com/platform/tools/base/+log
