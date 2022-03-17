@@ -6,6 +6,14 @@ https://github.com/i18next/react-i18next/tree/master/example/react-native
 
 https://github.com/facebook/fbt/tree/rn-demo-app
 
+# react-native-i18n
+
+https://github.com/AlexanderZaytsev/react-native-i18n
+
+# react-native-localize
+
+https://github.com/zoontek/react-native-localize
+
 # lokalise (premuim)
 
 https://lokalise.com
