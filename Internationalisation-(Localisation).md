@@ -1,7 +1,3 @@
-_Pseudolocalisation: testing internationalisation aka testing another (a pseudo) language_
-
----
-
 # react-i18next
 
 https://github.com/i18next/react-i18next/tree/master/example/react-native
@@ -32,3 +28,6 @@ https://help.phrase.com/help/react-native-sdk-installation-instructions
 
 https://developers.transifex.com/docs/react-native-sdk
 
+---
+
+_Pseudolocalisation: testing internationalisation aka testing another (a pseudo) language_
