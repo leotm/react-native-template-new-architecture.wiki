@@ -1,3 +1,5 @@
+_Pseudolocalisation: testing internationalisation aka testing another (a pseudo) language_
+
 # react-i18next
 
 https://github.com/i18next/react-i18next/tree/master/example/react-native
