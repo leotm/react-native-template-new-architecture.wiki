@@ -1,6 +1,6 @@
 # RN New arch
 
-![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
+![medium.com/@Kelset/the-react-native-re-architecture-ab7219850d4f](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
 + [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 * [An update on the New Architecture Rollout](https://reactnative.dev/blog/2022/03/15/an-update-on-the-new-architecture-rollout)
