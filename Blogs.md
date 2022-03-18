@@ -10,7 +10,6 @@
 - https://callstack.com/blog
 - https://www.getrevue.co/profile/thisweekinreact
 - https://blog.pragmaticengineer.com
-- https://blog.logrocket.com
 
 # Podcasts
 
