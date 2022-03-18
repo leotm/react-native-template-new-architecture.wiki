@@ -1,8 +1,5 @@
 # Blogs
 
-+ https://reactnative.dev/blog
-+ https://reactjs.org/blog
-
 - https://seths.blog
 
 + https://m.signalvnoise.com/category/greatest-hits
