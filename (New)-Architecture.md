@@ -1,4 +1,4 @@
-# RN Old->New
+# RN New arch
 
 ![JS (browser)](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
@@ -18,6 +18,11 @@
     - [Turbo Modules + Developer Scenarios](https://github.com/react-native-community/discussions-and-proposals/issues/195)
   - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
+
+# RN old arch
+
+- [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
+- Android Native Components (Android/iOS/Direct Manipulation)
 
 # JS (browser)
 
