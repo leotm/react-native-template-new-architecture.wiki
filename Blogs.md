@@ -3,8 +3,7 @@
 - https://seths.blog
 
 + https://m.signalvnoise.com/category/greatest-hits
-+ https://world.hey.com/dhh
-+ https://world.hey.com/jason
++ https://world.hey.com/dhh, https://world.hey.com/jason
 
 * https://reactnativenewsletter.com/past-issues
 * https://callstack.com/blog
