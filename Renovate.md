@@ -24,7 +24,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "dependencyDashboardApproval": <boolean>
 ```
 
-# Request or contribute PR
+# Request or contribute
 
 ```json
 "automerge": "debounce{{arg0}}"
