@@ -17,3 +17,9 @@ https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescr
 > Master Issue
 
 https://github.com/leotm/react-native-template-typescript/issues/71
+
+# Snippets
+
+```json
+"dependencyDashboardApproval": <boolean>
+```
