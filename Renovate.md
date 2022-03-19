@@ -4,6 +4,8 @@
 
 # Config
 
+[renovate.json](https://github.com/leotm/react-native-template-typescript/blob/master/renovate.json)
+
 - https://docs.renovatebot.com/presets-config
 - https://docs.renovatebot.com/presets-default
   - https://docs.renovatebot.com/configuration-options
@@ -21,8 +23,10 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 # Snippets
 
 ```json
-"description": "Do these things",
+"description": "Do this or these things",
+"matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies"],
 "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "rollback"],
+"groupName": "some monorepo",
 "enabled": false,
 "automerge": false,
 "dependencyDashboardApproval": true,
