@@ -23,3 +23,14 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 ```json
 "dependencyDashboardApproval": <boolean>
 ```
+
+# Request or contribute PR
+
+```json
+"automerge": "debounce{{arg0}}"
+"prCreation": "debounce{{arg0}}"
+```
+
+- Where {{arg0}} is in e.g. seconds
+- _A way to modify/add a delay, to ensure monorepos created/merged together in 1_
+- _Seems to already work for [renovate monorepo presets](https://docs.renovatebot.com/presets-monorepo/)_
