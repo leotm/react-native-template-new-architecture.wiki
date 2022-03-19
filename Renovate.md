@@ -23,10 +23,10 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 ```json
 "description": "Do these things",
 "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "rollback"],
-"enabled": false
-"automerge": false
-"dependencyDashboardApproval": true
-"assignees": ["foo.bar", "mr.robot"]
+"enabled": false,
+"automerge": false,
+"dependencyDashboardApproval": true,
+"assignees": ["foo.bar", "mr.robot"],
 ```
 
 # Request or contribute
