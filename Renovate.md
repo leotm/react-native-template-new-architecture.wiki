@@ -27,8 +27,8 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 # Request or contribute
 
 ```json
-"automerge": "debounce{{arg0}}"
 "prCreation": "debounce{{arg0}}"
+"automerge": "debounce{{arg0}}"
 ```
 
 - Where {{arg0}} is in e.g. seconds
