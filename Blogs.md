@@ -6,9 +6,11 @@
 + https://world.hey.com/dhh
 + https://world.hey.com/jason
 
+* https://reactnativenewsletter.com/past-issues
+* https://callstack.com/blog
+* https://www.getrevue.co/profile/thisweekinreact
 
 - https://javascript.plainenglish.io
-- https://www.getrevue.co/profile/thisweekinreact
 - https://blog.pragmaticengineer.com
 
 # Podcasts
@@ -16,12 +18,11 @@
 - ReWork
 - ChangeLog
 - RNR
+- React Round Up
+- PodRocket
 
 # Confs
 
 - RN EU
 - App.js
 - ...
-
-- React Round Up
-- PodRocket
