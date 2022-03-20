@@ -1,6 +1,6 @@
 # Native vs Cross-Platform
 
-- https://github.com/MobileNativeFoundation/discussions/discussions/43
+- [github.com/MobileNativeFoundation discussion](https://github.com/MobileNativeFoundation/discussions/discussions/43)
 - [Flutter vs RN](https://shift.infinite.red/flutter-is-better-than-react-native-fed10c92a768)
 
 ---
