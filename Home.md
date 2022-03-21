@@ -4,9 +4,7 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
-[Simple Made Easy](https://youtu.be/LKtk3HCgTa8)
-
-![20220310140049_1](https://user-images.githubusercontent.com/1881059/157677995-c0bcc5f0-25af-4411-8925-6c6fac053e82.jpg)
+[![choose difficulty](https://user-images.githubusercontent.com/1881059/157677995-c0bcc5f0-25af-4411-8925-6c6fac053e82.jpg)](https://youtu.be/LKtk3HCgTa8)
 
 ![end of the beginning](https://scontent-lhr8-1.xx.fbcdn.net/v/t1.18169-9/18034195_1561461187229819_3944470466767183266_n.png?_nc_cat=100&ccb=1-5&_nc_sid=09cbfe&_nc_ohc=OMD9Ch0qs0MAX-02CKn&_nc_ht=scontent-lhr8-1.xx&oh=00_AT9g7ykPG4_Dyh_5tpi0HTFTEpEqcD-ZO8CbOdbmiPO7LA&oe=62327B17)
 
