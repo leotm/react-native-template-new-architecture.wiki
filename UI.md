@@ -90,3 +90,8 @@ https://github.com/react-native-skia/react-native-skia
 
 - [_Styling_](https://github.com/leotm/react-native-template-typescript/wiki/Styling)
 - [_Animation_](https://github.com/leotm/react-native-template-typescript/wiki/Animation)
+
+---
+
+- [Text] https://www.fastemoji.com
+- [PNG cliparts] https://www.hiclipart.com
