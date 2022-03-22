@@ -31,8 +31,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 * vpn
 * negative
 
-_TODO: NB [others'](https://amanhimself.dev/blog/setup-macbook-m1) diffs_
-
 ---
 
 # Erasing
