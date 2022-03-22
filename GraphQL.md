@@ -7,6 +7,7 @@
 > Originally for RN bits of fb app, adapted/improved by other fb/external teams
 
 - Feb15 [Introducing Relay and GraphQL](https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html)
+- Deb17 [fb f8app example](https://github.com/fbsamples/f8app)
 - Apr19 [Why does Artsy use Relay?](https://artsy.github.io/blog/2019/04/10/omakase-relay)
 
 # Apollo (Sept15)
