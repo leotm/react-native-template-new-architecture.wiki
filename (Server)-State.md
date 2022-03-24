@@ -75,6 +75,7 @@ Add React Native + React Navigation compatibility: [@nandorojo/swr-react-native]
 - [Concurrent UI Patterns (Experimental)](https://reactjs.org/docs/concurrent-mode-patterns.html)
 - [Adopting Concurrent Mode (Experimental)](https://reactjs.org/docs/concurrent-mode-adoption.html)
 - [Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)
++ [Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration)
 
 # React Query (May20)
 
