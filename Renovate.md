@@ -26,6 +26,8 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "description": "Do this or these things",
 ```
 
+[packageRules](https://docs.renovatebot.com/configuration-options/#packagerules)
+
 ```json
 "matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
 "matchLanguages": ["python"],
