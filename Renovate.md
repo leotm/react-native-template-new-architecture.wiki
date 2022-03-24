@@ -28,6 +28,17 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 
 ```json
 "matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
+"matchLanguages": ["python"],
+"matchBaseBranches": ["master"],
+"matchManagers": ["dockerfile"],
+"matchDatasources": ["orb"],
+"matchCurrentVersion": ">=1.0.0",
+"matchFiles": ["package.json"],
+"matchPackageNames": ["angular"],
+"matchPackagePatterns": ["^angular"],
+"matchPackagePrefixes": ["angular"],
+"matchPaths": ["+(package.json)"],
+"matchSourceUrlPrefixes": ["https://github.com/vuejs/vue", "https://github.com/renovatebot/"],
 "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "lockFileMaintenance", "rollback", "bump"],
 ```
 
