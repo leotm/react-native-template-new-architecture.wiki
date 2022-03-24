@@ -8,7 +8,7 @@
   * [More](https://reactnative.dev/blog)
 - New Architecture
   - [Intro](https://reactnative.dev/docs/next/new-architecture-intro)
-  - Library intro (then Enabling on Android/iOS)
+  - Native Modules/Library intro (then Enabling on Android/iOS)
   - <s>App intro (then Enabling TurboModule/Fabric on Android/iOS)</s>
 - Architecture
   - [Overview](https://reactnative.dev/architecture/overview)
