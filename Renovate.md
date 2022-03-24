@@ -29,7 +29,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 [packageRules](https://docs.renovatebot.com/configuration-options/#packagerules)
 
 ```json
-"matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
+"matchDepTypes": ["dependencies", "require", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
 "matchLanguages": ["python"],
 "matchBaseBranches": ["master"],
 "matchManagers": ["dockerfile"],
@@ -37,7 +37,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "matchCurrentVersion": ">=1.0.0",
 "matchFiles": ["package.json"],
 "matchPackageNames": ["angular"],
-"matchPackagePatterns": ["^angular"],
+"matchPackagePatterns": ["*", "^angular"],
 "matchPackagePrefixes": ["angular"],
 "matchPaths": ["+(package.json)"],
 "matchSourceUrlPrefixes": ["https://github.com/vuejs/vue", "https://github.com/renovatebot/"],
