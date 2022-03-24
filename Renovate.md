@@ -28,7 +28,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 
 ```json
 "matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
-"matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "rollback"],
+"matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "lockFileMaintenance", "rollback", "bump"],
 ```
 
 ```json
