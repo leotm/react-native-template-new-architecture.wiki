@@ -2,7 +2,7 @@
 
 _aka client/UI state_
 
-[React Concurrent Mode and Suspense (Nov19) Experimental](https://github.com/leotm/react-native-template-typescript/wiki/(Server)-State#react-concurrent-mode-and-suspense-nov19-experimental)
+[React Concurrent Mode and Suspense (Nov19) Experimental](https://github.com/leotm/react-native-template-typescript/wiki/Concurrent-Mode-and-Suspense#react-concurrent-mode-and-suspense-nov19-experimental)
 
 # Architecture
 
