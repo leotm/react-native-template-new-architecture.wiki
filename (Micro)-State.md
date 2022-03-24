@@ -2,7 +2,7 @@
 
 _aka client/UI state_
 
-[Will this React global state work in concurrent rendering?](https://github.com/dai-shi/will-this-react-global-state-work-in-concurrent-rendering)
+[React Concurrent Mode and Suspense (Nov19) Experimental](https://github.com/leotm/react-native-template-typescript/wiki/(Server)-State#react-concurrent-mode-and-suspense-nov19-experimental)
 
 # Architecture
 
