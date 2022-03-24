@@ -24,8 +24,14 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 
 ```json
 "description": "Do this or these things",
+```
+
+```json
 "matchDepTypes": ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies"],
 "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "rollback"],
+```
+
+```json
 "groupName": "some monorepo",
 "enabled": false,
 "automerge": false,
