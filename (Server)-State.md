@@ -68,6 +68,7 @@ Add React Native + React Navigation compatibility: [@nandorojo/swr-react-native]
 
 # React Concurrent Mode and Suspense (Nov19) _Experimental_
 
++ [https://github.com/reactwg/react-18/discussions/4](Introducing React 18)
 - [Building Great User Experiences with Concurrent Mode and Suspense](https://reactjs.org/blog/2019/11/06/building-great-user-experiences-with-concurrent-mode-and-suspense.html)
 - [Introducing Concurrent Mode (Experimental)](https://reactjs.org/docs/concurrent-mode-intro.html)
 - [Suspense for Data Fetching (Experimental)](https://reactjs.org/docs/concurrent-mode-suspense.html)
