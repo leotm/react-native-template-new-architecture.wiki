@@ -28,8 +28,6 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 
 [packageRules](https://docs.renovatebot.com/configuration-options/#packagerules)
 
-check args
-
 ```json
 "matchDepTypes": ["dependencies", "require?", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
 "matchLanguages": ["python"],
