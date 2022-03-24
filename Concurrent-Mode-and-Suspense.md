@@ -1,7 +1,3 @@
-_Nov19, Experimental_
-
-___
-
 # React Concurrent Mode and Suspense (Nov19) _Experimental_
 
 + [Introducing React 18](https://github.com/reactwg/react-18/discussions/4)
