@@ -38,7 +38,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "matchFiles": ["package.json"],
 "matchPackageNames": ["angular"],
 "matchPackagePatterns": ["*", "^angular"],
-"matchPackagePrefixes": ["angular"],
+"matchPackagePrefixes": ["@types/", "angular"],
 "matchPaths": ["+(package.json)"],
 "matchSourceUrlPrefixes": ["https://github.com/vuejs/vue", "https://github.com/renovatebot/"],
 "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "lockFileMaintenance", "rollback", "bump"],
