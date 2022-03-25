@@ -102,11 +102,10 @@ https://github.com/barthap/expo-mega-demo
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native-jest
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native-detox-instruments
 
----
+# Nx (ts, cli)
 
-# <s>Nx (ts, cli)</s>
-
-https://github.com/nrwl/nx-react-native
+https://github.com/nrwl/nx/tree/master/packages/react-native
+<s>https://github.com/nrwl/nx-react-native</s>
 
 - Super verbose structure (each module own package.json/tsconfig/etc)
 - Typical simplified proj/repo
@@ -115,5 +114,7 @@ https://github.com/nrwl/nx-react-native
   - @rn-shared-ui
 
 # <s>Polaris (js)</s>
+
+---
 
 https://github.com/nearform/polaris
