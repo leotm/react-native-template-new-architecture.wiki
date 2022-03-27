@@ -1,7 +1,7 @@
 - team first
 - product minded engineers
 - ownership/accountability
-- transparency / truth / [Willingness to look stupid](https://danluu.com/look-stupid)
+- transparency / truth / [willingness to look stupid](https://danluu.com/look-stupid)
 - consider perspectives
 - data-driven decisions
 - move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes
