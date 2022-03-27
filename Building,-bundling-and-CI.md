@@ -26,7 +26,9 @@
 
 # CI workflow (yml)
 
-- _[RN CircleCI](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)_
+Examples
+  - [React Native](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
+  - [RN Storybook](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
 - GitHub Actions / BitRise
   - Xcode - Build and Analyze
   - iOS (build and test on sim)
