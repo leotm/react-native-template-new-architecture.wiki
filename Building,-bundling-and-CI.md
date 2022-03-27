@@ -26,7 +26,7 @@
 
 # CI workflow (yml)
 
-Examples
+- Examples
   - [React Native](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
   - [RN Storybook](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
 - GitHub Actions / BitRise
