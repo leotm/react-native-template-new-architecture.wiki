@@ -1,9 +1,6 @@
 # Native vs Cross-Platform
 
-- [MobileNativeFoundation - discussion](https://github.com/MobileNativeFoundation/discussions/discussions/43)
-- [Infinite Red - Flutter vs RN](https://shift.infinite.red/flutter-is-better-than-react-native-fed10c92a768)
-
----
+- Less people, reduced org scaling problems
 
 # React Native (RN)
 
@@ -34,3 +31,9 @@
   - SwiftUI / Jetpack Compose
 - no intermediate layer
   - no interop bottlenecks
+
+---
+
+# More
+- [MobileNativeFoundation - discussion](https://github.com/MobileNativeFoundation/discussions/discussions/43)
+- [Infinite Red - Flutter vs RN](https://shift.infinite.red/flutter-is-better-than-react-native-fed10c92a768)
