@@ -46,4 +46,4 @@
 
 ---
 
-https://github.com/leotm/react-native-template-typescript/wiki/Testing
+- [Testing](https://github.com/leotm/react-native-template-typescript/wiki/Testing)
