@@ -2,6 +2,8 @@ _Curation of cross-platform architecture/feature/dependency decisions, paving th
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
 
+> If you want to be successful, you must respect one rule – Never lie to yourself
+
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
 > Life without pain has no meaning
