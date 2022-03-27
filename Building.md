@@ -13,7 +13,8 @@
 - Build Tool / Bundler (CLI)
   - [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild) (via CI/fastlane)
   - Buck
-- Dev Tool (UI): Xcode [stable / beta]
+- Dev Tool (UI)
+  - Xcode [stable / beta]
 
 # JS bundle/sourcemap
 
