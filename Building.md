@@ -1,5 +1,3 @@
-![Capture](https://media4.giphy.com/media/Plg469Oxmig6lowyVM/giphy.gif?cid=ecf05e47uul7s1wjgzc6s6w7zy894dfpp7xaoy8mw7s4bvbl&rid=giphy.gif&ct=g)
-
 # Android
 
 - Build Tool / Bundler (CLI)
@@ -29,6 +27,7 @@
 # CI workflow (yml)
 
 - GitHub Actions / BitRise
+  - _[RN CircleCI](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)_
   - Xcode - Build and Analyze
   - iOS (build and test on sim)
   - Java with Gradle (wrapper)
