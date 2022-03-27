@@ -33,4 +33,5 @@
   - Android Build
   - fastlane
 - Host
-  - Remote / self
+  - Remote
+  - Self
