@@ -23,3 +23,5 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 ⚠️
 
 ![EduHGojX0AEMxkn](https://user-images.githubusercontent.com/1881059/159165401-688cfff3-0afa-4963-a958-927f05ca8790.png)
+
+> It does not matter how slowly you go so long as you do not stop
