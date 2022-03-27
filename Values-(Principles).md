@@ -1,6 +1,6 @@
 - team first
 - product minded engineers
-- ownership/accountability
+- ownership / accountability
 - transparency / truth / [willingness to look stupid](https://danluu.com/look-stupid)
 - consider perspectives
 - data-driven decisions
