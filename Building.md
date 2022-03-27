@@ -15,7 +15,7 @@
 - Metro (via RN CLI)
 - Re.Pack (WebPack)
 
-# Android/iOS Automation
+# Android/iOS automation
 
 - fastlane (CLI)
 
