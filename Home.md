@@ -12,7 +12,7 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 > Life without pain has no meaning
 
-[![choose difficulty](https://user-images.githubusercontent.com/1881059/157677995-c0bcc5f0-25af-4411-8925-6c6fac053e82.jpg)](https://youtu.be/LKtk3HCgTa8)
+[![choose difficulty](https://user-images.githubusercontent.com/1881059/159564299-70d98608-6526-4437-ab51-6dc719d541e2.jpg)](https://youtu.be/LKtk3HCgTa8)
 
 > Change is never painful, only the resistance to change is painful
 
