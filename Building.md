@@ -12,7 +12,8 @@
 
 # JS bundle/sourcemap
 
-- Metro (via RN CLI) / Re.Pack
+- Metro (via RN CLI)
+- Re.Pack (WebPack)
 
 # Automation tool
 
