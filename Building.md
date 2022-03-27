@@ -24,6 +24,7 @@
 # Android/iOS automation
 
 - fastlane (CLI)
+  - [Write a Buck plugin](https://github.com/leotm/react-native-template-typescript/projects/8)
 
 # CI workflow (yml)
 
