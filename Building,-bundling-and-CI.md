@@ -43,3 +43,7 @@
 - Host
   - Remote
   - Self
+
+---
+
+https://github.com/leotm/react-native-template-typescript/wiki/Testing
