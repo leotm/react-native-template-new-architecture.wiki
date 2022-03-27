@@ -4,6 +4,8 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
+> Life without pain has no meaning
+
 [![choose difficulty](https://user-images.githubusercontent.com/1881059/157677995-c0bcc5f0-25af-4411-8925-6c6fac053e82.jpg)](https://youtu.be/LKtk3HCgTa8)
 
 ![the end](https://user-images.githubusercontent.com/1881059/140994548-7a9f088a-d169-4d95-83f3-89941ae267cb.PNG)
