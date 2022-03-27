@@ -6,6 +6,8 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 > If you want to be successful, you must respect one rule – Never lie to yourself
 
+> Knowing yourself is the beginning of all wisdom
+
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
 > Life without pain has no meaning
