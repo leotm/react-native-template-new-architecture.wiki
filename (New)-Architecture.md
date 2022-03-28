@@ -33,6 +33,12 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Android Native Components (Android/iOS/Direct Manipulation)
 
+# JS (browser)
+
+![JS (browser)](https://user-images.githubusercontent.com/1881059/138594266-e062c093-051e-47de-86eb-7bf8cbc9c5ab.png)
+
+---
+
 # Building for iOS Intel x86_64 Architecture
 
 _Slower with better compatibility_
@@ -58,8 +64,3 @@ rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
   - Build/Run
 
 [Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
-
-# JS (browser)
-
-![JS (browser)](https://user-images.githubusercontent.com/1881059/138594266-e062c093-051e-47de-86eb-7bf8cbc9c5ab.png)
-
