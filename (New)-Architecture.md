@@ -47,6 +47,15 @@ _Slower with better compatibility_
 rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
 ```
 
+```sh
+cd ios
+arch -x86_64 pod install
+..
+arch -x86_64 yarn ios
+```
+
+_Excluding arm64_
+
 ```diff
 # project.pbxproj
 # ...
@@ -58,9 +67,8 @@ rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
 # ...
 ```
 
-- Open [Xcode 13 w Rosetta](https://i.stack.imgur.com/jj508.png)
-  - Open workspace
-  - Clean Build Folder
-  - Build/Run
+_With Rosetta 2_
+
+Open [Xcode 13 using Rosetta](https://i.stack.imgur.com/jj508.png)
 
 [Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
