@@ -43,6 +43,10 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 
 _Slower with better compatibility_
 
+```sh
+rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
+```
+
 ```diff
 # project.pbxproj
 # ...
@@ -52,10 +56,6 @@ _Slower with better compatibility_
 - "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
 + "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
 # ...
-```
-
-```sh
-rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
 ```
 
 - Open [Xcode 13 w Rosetta](https://i.stack.imgur.com/jj508.png)
