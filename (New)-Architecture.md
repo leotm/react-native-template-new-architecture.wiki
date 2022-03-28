@@ -48,9 +48,13 @@ _Slower with better compatibility_
 # ...
 ```
 
+```sh
+rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
+```
+
 - Open [Xcode 13 w Rosetta](https://i.stack.imgur.com/jj508.png)
   - Open workspace
-  - Clean Build Folder, remove derived data
+  - Clean Build Folder
   - Build/Run
 
 [Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
