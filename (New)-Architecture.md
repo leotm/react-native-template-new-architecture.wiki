@@ -33,7 +33,7 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Android Native Components (Android/iOS/Direct Manipulation)
 
-# Building for iOS Intel x86 Architecture
+# Building for iOS Intel x86_64 Architecture
 
 _Slower with better compatibility_
 
