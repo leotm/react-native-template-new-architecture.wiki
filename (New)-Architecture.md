@@ -1,6 +1,6 @@
 _[Feature requests](https://react-native.canny.io/feature-requests)_
 
-# RN New arch
+# React Native - New Architecture
 
 ![medium.com/@Kelset/the-react-native-re-architecture-ab7219850d4f](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
@@ -28,10 +28,34 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
   - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
-# RN old arch
+# React Native - Old Architecture
 
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Android Native Components (Android/iOS/Direct Manipulation)
+
+# Building for iOS Intel x86 Architecture
+
+## x86_64
+
+_Slower with better compatibility_
+
+```diff
+# project.pbxproj
+# ...
+- "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
++ "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+# ...
+- "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
++ "EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+# ...
+```
+
+- Open [Xcode 13 w Rosetta](https://i.stack.imgur.com/jj508.png)
+  - Open workspace
+  - Clean Build Folder, remove derived data
+  - Build/Run
+
+[Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
 
 # JS (browser)
 
