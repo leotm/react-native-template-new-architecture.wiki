@@ -35,8 +35,6 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 
 # Building for iOS Intel x86 Architecture
 
-## x86_64
-
 _Slower with better compatibility_
 
 ```diff
