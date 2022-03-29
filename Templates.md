@@ -1,10 +1,4 @@
-# Templates
-
-## Bleeding Edge Nightly (this)
-
-https://github.com/leotm/react-native-template-typescript
-
-> meta territory ♾️
+# More
 
 ## Facebook (js)
 
