@@ -41,5 +41,6 @@
 
 - https://notifee.app/react-native/docs/integrations/fcm
 - https://notifee.app/react-native/docs/integrations/onesignal
+- https://github.com/invertase/notifee
 
 + Specific Android/iOS features
