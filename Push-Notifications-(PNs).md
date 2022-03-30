@@ -44,3 +44,11 @@
 - https://github.com/invertase/notifee
 
 + Specific Android/iOS features
+
+# RN Notifications
+
+> handle all the aspects of PNs, including remote/local notifications, interactive notifications, silent notifications, and more
+
+> all native iOS notifications features supported
+
+https://github.com/wix/react-native-notifications
