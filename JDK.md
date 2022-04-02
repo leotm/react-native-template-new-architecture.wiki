@@ -1,6 +1,6 @@
 # Any aarch64 JDK v11-18
 
-[Much faster](https://github.com/facebook/react-native-website/pull/3027#pullrequestreview-921498054)
+[Much faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930)
 
 ---
 
