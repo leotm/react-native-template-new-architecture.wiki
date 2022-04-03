@@ -2,6 +2,8 @@
 
 [Much faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930)
 
+<img width="1440" alt="Screenshot 2022-04-03 at 16 26 21" src="https://user-images.githubusercontent.com/1881059/161435388-88706904-6f8e-4108-b635-43c7b5f46c41.png">
+
 ---
 
 # Eclipse Temurin 11 (official)
