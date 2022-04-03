@@ -3,8 +3,7 @@
 _Default apple verification via safari with auto fingerprint bugged_
 * brew
 * iterm2
-* zsh, oh my zsh
-* setopt autocd
+* zsh, oh my zsh, setopt autocd
 * brave-browser-nightly
 * open -a 'Brave Browser Nightly'
 * verify apple
