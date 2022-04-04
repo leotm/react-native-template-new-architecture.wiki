@@ -2,6 +2,8 @@
 
 - Less people, reduced org scaling problems
 
+> Eventually - you will hire half somebody
+
 # React Native (RN)
 
 - js/ts
