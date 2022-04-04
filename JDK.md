@@ -6,7 +6,7 @@
 
 ---
 
-# Eclipse Temurin 11 32-bit (official, slower)
+# Eclipse Temurin 11 (official, 32-bit slower)
 
 https://adoptium.net
 
