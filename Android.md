@@ -16,6 +16,11 @@ _https://developer.android.com/reference/android/os/Build.VERSION_CODES_
 * https://docs.gradle.org/X.X-rc-X/release-notes.html
 * https://docs.gradle.org/nightly/release-notes.html
 
+
+```sh
+./gradlew wrapper --gradle-version=7.x --distribution-type=all
+```
+
 - https://gradle.com/training
 
 * https://github.com/gradle/gradle
