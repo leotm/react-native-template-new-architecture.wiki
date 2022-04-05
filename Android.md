@@ -168,8 +168,9 @@ _Issue here was corrupted Android SDK, re-install_
 
 ## Emu
 
+<details>
+<summary>Bugs</summary>
 <img width="742" alt="Screenshot 2022-02-15 at 10 58 29" src="https://user-images.githubusercontent.com/1881059/155312461-beb10fe2-0e4f-4125-af96-3461639475e8.png">
-
 <img width="478" alt="Screenshot 2022-02-23 at 11 38 45" src="https://user-images.githubusercontent.com/1881059/155312458-2780c7c2-90a8-4293-baef-2f732cb42d35.png">
-
 <img width="639" alt="Screenshot 2022-02-23 at 11 47 51" src="https://user-images.githubusercontent.com/1881059/155313732-8f07c950-fe58-441c-9ea6-11aa3c3d405d.png">
+</details>
