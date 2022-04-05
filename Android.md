@@ -60,13 +60,13 @@ _https://developer.android.com/reference/android/os/Build.VERSION_CODES_
  <img width="680" alt="Screenshot 2022-02-23 at 11 57 46" src="https://user-images.githubusercontent.com/1881059/155315064-ef415f15-4735-49a4-9c5d-a9bdeef32a1f.png">
 </details>
 
-## Logs
+# Logs
 
 ```sh
 /Users/<user>/Library/Logs/Google
 ```
 
-## Codegen
+# Codegen
 
 ```
 android/.gradle/
@@ -75,6 +75,32 @@ android/app/build/
 android/build/
 android/local.properties
 ```
+
+# JDK
+
+_https://news.ycombinator.com/item?id=28820601_
+
+## Any aarch64 JDK v11-18 (unofficial, ~x2 faster)
+
+[Much faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930)
+
+<details>
+<summary>Set</summary>
+<img width="1440" alt="Screenshot 2022-04-03 at 16 26 21" src="https://user-images.githubusercontent.com/1881059/161435388-88706904-6f8e-4108-b635-43c7b5f46c41.png">
+</details>
+
+## Eclipse Temurin 11 (official, 32-bit slower)
+
+https://adoptium.net
+
+<details>
+<summary>Set</summary>
+<img width="1440" alt="Screenshot 2022-02-15 at 12 39 40" src="https://user-images.githubusercontent.com/1881059/155326210-e4e7261e-2790-4233-b311-7c0020aa1d87.png">
+</details>
+
+## <s>AdoptOpenJDK 11 (official)</s>
+
+https://adoptopenjdk.net
 
 ---
 
