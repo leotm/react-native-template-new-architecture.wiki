@@ -76,6 +76,8 @@ android/build/
 android/local.properties
 ```
 
+---
+
 # _Beware bugz_ ⚠️
 
 ## Android app:install
