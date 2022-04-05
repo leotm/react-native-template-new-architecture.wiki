@@ -31,6 +31,7 @@ _https://developer.android.com/reference/android/os/Build.VERSION_CODES_
 
 > Altho the Android plugin is typically updated in lock-step with Android Studio, the plugin (and the rest of the Gradle system) can run independent of Android Studio and be updated separately
 
+* https://developer.android.com/studio/projects/install-ndk#default-ndk-per-agp
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
 * https://android.googlesource.com/platform/tools/base/+log
