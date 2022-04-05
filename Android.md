@@ -78,7 +78,7 @@ android/local.properties
 
 # JDK
 
-_https://news.ycombinator.com/item?id=28820601_
+_[Which version of JDK should I use? (whichjdk.com)](https://news.ycombinator.com/item?id=28820601)_
 
 ## Any aarch64 JDK v11-18 (unofficial, ~x2 faster)
 
