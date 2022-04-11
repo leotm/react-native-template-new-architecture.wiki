@@ -4,6 +4,8 @@ _Curation of cross-platform architecture/feature/dependency decisions, paving th
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
 
+> Truth is never as painful as discovering a lie
+
 > If you want to be successful, you must respect one rule – Never lie to yourself
 
 > Knowing yourself is the beginning of all wisdom
