@@ -33,7 +33,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "matchLanguages": ["python"],
 "matchBaseBranches": ["master"],
 "matchManagers": ["npm", "dockerfile"],
-"matchDatasources": ["maven", "orb"],
+"matchDatasources": ["npm", "rubygems", "maven", "orb"],
 "matchCurrentVersion": ">=1.0.0",
 "matchFiles": ["package.json"],
 "matchPackageNames": ["angular"],
