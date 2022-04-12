@@ -32,7 +32,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "matchDepTypes": ["dependencies", "require?", "devDependencies", "peerDependencies", "optionalDependencies", "engines", "volta", "packageManager"],
 "matchLanguages": ["python"],
 "matchBaseBranches": ["master"],
-"matchManagers": ["npm", "dockerfile"],
+"matchManagers": ["npm", "dockerfile", "bundler"],
 "matchDatasources": ["npm", "rubygems", "maven", "orb"],
 "matchCurrentVersion": ">=1.0.0",
 "matchFiles": ["package.json"],
