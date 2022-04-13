@@ -38,6 +38,8 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 
 ## (ios-deploy)
 
+## (pod-install)
+
 ---
 
 # Common bug
