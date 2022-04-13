@@ -1,3 +1,4 @@
+Metrics
 - release: adopt, crash-free sessions, handled/unhandled, issues
 - kno: device/sourcemaps/breadcrumbs
 - fps (2), ram (2), nested views (cached)
@@ -6,3 +7,10 @@
 - git/github issues(regressions)/pr's/commits
 - bc hillchart
 - analytics during payment, receipt info
+
+Tools
+- Debug menu > Perf Monitor
+- Chrome profiler > React DevTools > Flame graph
+- Flipper
+- iOS: Xcode > Instruments
+- Android: systrace
