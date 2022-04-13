@@ -31,6 +31,10 @@ _Hangs @_
 [CI/lint]   ✅  Success - Install with Yarn
 ```
 
+# Env Vars
+
+https://docs.github.com/en/actions/learn-github-actions/environment-variables
+
 # Secrets
 
 https://docs.github.com/en/actions/security-guides/encrypted-secrets#using-encrypted-secrets-in-a-workflow
