@@ -15,3 +15,4 @@ Tools
 - Flipper
 - iOS: Xcode > Instruments
 - Android: systrace
+  - Threads: UI, JS, Native Modules, Render
