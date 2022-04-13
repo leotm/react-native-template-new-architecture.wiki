@@ -9,7 +9,7 @@ Metrics
 - analytics during payment, receipt info
 
 Tools
-- App: `__DEV__` off, Release perf optimisations on
+- App: `__DEV__` off - Release perf optimisations on
 - Debug menu > Perf Monitor
 - Chrome profiler > React DevTools > Flame graph
 - Flipper
