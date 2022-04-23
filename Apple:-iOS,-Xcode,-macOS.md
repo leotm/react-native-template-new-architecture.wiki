@@ -12,6 +12,8 @@ https://beta.apple.com/sp/download/1013338
 
 https://beta.apple.com/sp/betaprogram/guide#macos
 
+_Restart to update slow_
+
 # iOS beta
 
 https://beta.apple.com/sp/betaprogram/guide#ios
