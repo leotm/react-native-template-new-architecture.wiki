@@ -1,6 +1,4 @@
-_Android 13 Tiramisu API 33_
-
-_https://developer.android.com/reference/android/os/Build.VERSION_CODES_
+_Android 13 Tiramisu API 33 ([levels](https://apilevels.com))_
 
 # Source
 
