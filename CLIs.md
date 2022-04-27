@@ -2,7 +2,7 @@
 
 # Coming soon
 
-[This template](https://github.com/leotm/react-native-template-typescript/projects/1#card-65643765) to e.g. choose which [Client State](https://github.com/leotm/react-native-template-typescript/wiki/Client-State) lib u want
+[1337 - CLI](https://github.com/leotm/react-native-template-new-architecture/projects/2) to e.g. choose which libs u want setup
 
 # Community
 
