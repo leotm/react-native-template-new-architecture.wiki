@@ -13,3 +13,9 @@
 - UI regressions (Reg Suit, Loki, Jest snapshots)
 - screens (Loki, Detox)
 - vids (Detox)
+- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
+
+---
+
+- https://reactnative.dev/docs/testing-overview
+- https://github.com/facebook/react-native/wiki/Tests
