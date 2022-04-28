@@ -1,0 +1,2 @@
+- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix)
+- [Testing](https://reactnative.dev/docs/testing-overview)
