@@ -22,14 +22,13 @@ use_frameworks!
 ```
 
 # [Newer, CocoaPods 0.36+, iOS 8+] (Cocoa Touch) Dynamic Frameworks
+- all Pods be compiled as dynamically-linked frameworks
 - Swift initially required dynamic linking to be used in iOS apps
 - Flipper will not work, disable in Podfile
-- all Pods be compiled as dynamically-linked frameworks
-Static Library data
-+ ...
-+ Hosted Dynamic Frameworks and Libraries
-+ Clang Module Map and Swift  Modules
-+ Info.plist
+- same as Static Library data, holds these and [more](https://blog.cocoapods.org/Pod-Authors-Guide-to-CocoaPods-Frameworks/#dynamic-frameworks-vs-static-libraries)
+  - Hosted Dynamic Frameworks and Libraries
+  - Clang Module Map and Swift  Modules
+  - Info.plist
 
 ```ruby
 use_frameworks! # DSL
