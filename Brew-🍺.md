@@ -14,7 +14,9 @@ brew tap homebrew/cask-versions
 
 # Casks
 
-https://github.com/Homebrew/homebrew-cask-versions/tree/master/Casks
+- https://formulae.brew.sh/cask
+  - https://github.com/Homebrew/homebrew-cask/tree/master/Casks
+- https://github.com/Homebrew/homebrew-cask-versions/tree/master/Casks
 
 # Custom
 
