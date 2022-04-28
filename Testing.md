@@ -20,4 +20,4 @@ New releases
 
 - [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix)
 
-https://reactnative.dev/docs/testing-overview
+[Testing](https://reactnative.dev/docs/testing-overview)
