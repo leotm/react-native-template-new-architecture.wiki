@@ -25,7 +25,6 @@ use_frameworks!
 - Swift initially required dynamic linking to be used in iOS apps
 - Flipper will not work, disable in Podfile
 - all Pods be compiled as dynamically-linked frameworks
-- RFC: https://github.com/CocoaPods/CocoaPods/issues/9099
 Static Library data
 + ...
 + Hosted Dynamic Frameworks and Libraries
