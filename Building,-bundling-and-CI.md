@@ -8,7 +8,7 @@
 - Apr08: Gradle - Groovy/Kotlin DSL
 - Nov09: Leiningen - Clojure
 - 2010: Ninja (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
-- May14: Sbt - Scala
+- May14: Sbt - Scala (needs Java)
 
 + Mar15: Blaze -> Bazel (Google) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS
 + Feb16: Please (not Windows) - not Maven, pip, or go build - not make - not Bazel, Buck or Pants
