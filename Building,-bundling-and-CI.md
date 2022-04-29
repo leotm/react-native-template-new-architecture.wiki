@@ -62,6 +62,9 @@ _adopted Starlark as BUILD file parser_
   - etc
 - CircleCI
   - TODO
+- AppCenter
+  - CodePush only
+  - Unreliable, Detox E2E not pos
 - Host
   - [Remote](https://github.com/actions/virtual-environments)
   - Self-hosted (M1 12.4-b2+)
