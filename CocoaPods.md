@@ -16,7 +16,7 @@
 ```ruby
 use_frameworks!
 # use_frameworks!(false)
-# Since CocoaPods 1.9 and Firebase 7, expanded use_frameworks! DSL
+# # Since CocoaPods 1.9 and Firebase 7, expanded use_frameworks! DSL
 # use_frameworks! :linkage => :static
 # use_frameworks!(:linkage => :static)
 ```
