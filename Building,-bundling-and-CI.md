@@ -29,7 +29,7 @@ _adopted Starlark as BUILD file parser_
 # iOS
 
 - IDE: Xcode [stable / beta]
-- Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild) (via CI/fastlane)
+- Build Tool / Bundler (CLI): `xcodebuild` (via CI/fastlane)
 
 # JS bundle/sourcemap
 
