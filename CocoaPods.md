@@ -6,7 +6,7 @@
 - 2016: https://blog.cocoapods.org/CocoaPods-1.0 (Frameworks support for CocoaPods)
 - 2018: https://blog.cocoapods.org/CocoaPods-1.4.0 (Static framework support and a new Swift version DSL)
 - 2018: https://blog.cocoapods.org/CocoaPods-1.5.0 (Swift Static Libraries)
-  - no longer restricted into specifying use_frameworks! in their Podfile in order to install pods that use Swift. Interop with Objective-C should just work. However, if your Swift pod depends on an Objective-C, pod you will need to enable "modular headers" (see below) for that Objective-C pod
+  - no longer restricted into specifying `use_frameworks!` in their Podfile in order to install pods that use Swift. Interop with Objective-C should just work. However, if your Swift pod depends on an Objective-C, pod you will need to enable "modular headers" (see below) for that Objective-C pod
 - 2020: https://medium.com/@joncardasis/swift-dynamic-frameworks-react-native-3d77c4972f32
 - https://firebase.google.com/docs/ios/link-firebase-static-dynamic
 
