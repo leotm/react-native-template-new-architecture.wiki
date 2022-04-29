@@ -61,7 +61,6 @@ _adopted Starlark as BUILD file parser_
   - fastlane
   - etc
 - CircleCI
-  - TODO
 - AppCenter
   - CodePush only
   - Unreliable, Detox E2E not pos
