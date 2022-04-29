@@ -12,7 +12,7 @@
 
 + Mar15: Blaze -> Bazel (Google) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS
 + Feb16: Please (not Windows) - not Maven, pip, or go build - not make - not Bazel, Buck or Pants
-+ Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute)
++ Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
 + Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Blaze
 
 _adopted Starlark as BUILD file parser_
