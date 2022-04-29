@@ -1,22 +1,40 @@
+# History
+- 1976: Make (Unix) - Makefiles 
+- 1999: Tomccat (Apache) - Java HTTP server
+- 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
+- Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
+- Jul04: Maven (Apache) - Java + C#/Ruby/Scala
+- 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
+- Apr08: Gradle - Groovy/Kotlin DSL
+- Nov09: Leiningen - Clojure
+- 2010: Ninja (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
+- May14: Sbt - Scala
+
++ Mar15: Blaze -> Bazel (Google) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS
++ Feb16: Please (not Windows) - not Maven, pip, or go build - not make - not Bazel, Buck or Pants
++ Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute)
++ Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Blaze
+
+_adopted Starlark as BUILD file parser_
+
+- Mar21: Re.Pack (Callstack) - Webpack for RN
+
++ Under construction: SWC Bundle - JS/TS
+
 # Android
 
-- Build Tool / Bundler (CLI)
-  - Gradle Wrapper (via CI/fastlane)
-  - Buck
-- Dev Tool (UI)
-  - Android Studio [Stable / Preview - RC/Canary]
+- IDE: Android Studio [Stable / Preview - RC/Canary]
+- Build Tool / Bundler (CLI): Gradle Wrapper
 
 # iOS
 
-- Build Tool / Bundler (CLI)
-  - [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild) (via CI/fastlane)
-  - Buck
-- Dev Tool (UI)
-  - Xcode [stable / beta]
+- IDE: Xcode [stable / beta]
+- Build Tool / Bundler (CLI): [xcodebuild](https://github.com/leotm/react-native-template-typescript/wiki/Xcode#xcodebuild) (via CI/fastlane)
 
 # JS bundle/sourcemap
 
 - Metro (via RN CLI)
+- Gradle (via RN CLI)
 - Re.Pack (WebPack)
 
 # Android/iOS automation
@@ -27,22 +45,24 @@
 # CI workflow (yml)
 
 - Examples
-  - [React Native](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
-  - [RN Storybook](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all)
-- GitHub Actions / BitRise
+  - [React Native](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all) CircleCI
+  - [RN Storybook]() CircleCI
+- GitHub Actions (yml)
   - Xcode - Build and Analyze
   - iOS (build and test on sim)
   - Java with Gradle (wrapper)
   - Android CI (Gradle)
   - fastlane
   - Super Linter
-- BitRise
+  - etc
+- BitRise (yml)
   - CocoaPods / Cert/Profile install / Xcode Archive/Export
   - Android Build
   - fastlane
+  - etc
 - Host
-  - Remote
-  - Self
+  - [Remote](https://github.com/actions/virtual-environments)
+  - Self-hosted (M1 12.4-b2+)
 
 ---
 
