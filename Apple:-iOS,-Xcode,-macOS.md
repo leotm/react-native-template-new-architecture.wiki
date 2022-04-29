@@ -44,6 +44,8 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 
 ---
 
-# Common bug
+# Common
 
 ![-50](https://user-images.githubusercontent.com/1881059/152799680-1dbb2232-e8cf-4898-87ec-664c29119174.png)
+
+"Your request could not be completed because of an error. Try again later." (VPN)
