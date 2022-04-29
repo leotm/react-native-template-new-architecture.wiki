@@ -56,7 +56,9 @@ _adopted Starlark as BUILD file parser_
   - Super Linter
   - etc
 - BitRise (yml)
-  - CocoaPods / Cert/Profile install / Xcode Archive/Export
+  - CocoaPods
+  - Cert/Profile install
+  - Xcode Archive/Export
   - Android Build
   - fastlane
   - etc
