@@ -64,7 +64,7 @@ _adopted Starlark as BUILD file parser_
 - AppCenter
   - CodePush only
   - Unreliable, Detox E2E not pos
-- Host
+- Host runner
   - [Remote](https://github.com/actions/virtual-environments)
   - Self-hosted (M1 12.4-b2+)
 
