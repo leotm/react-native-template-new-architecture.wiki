@@ -21,6 +21,12 @@ _adopted Starlark as BUILD file parser_
 
 + Under construction: SWC Bundle - JS/TS
 
+# JS bundle/sourcemap
+
+- Metro (via RN CLI)
+- Gradle (via RN CLI)
+- Re.Pack (WebPack)
+
 # Android
 
 - IDE: Android Studio [Stable / Preview - RC/Canary]
@@ -29,15 +35,9 @@ _adopted Starlark as BUILD file parser_
 # iOS
 
 - IDE: Xcode [stable / beta]
-- Build Tool / Bundler (CLI): `xcodebuild` (via CI/fastlane)
+- Build Tool / Bundler (CLI): `xcodebuild`
 
-# JS bundle/sourcemap
-
-- Metro (via RN CLI)
-- Gradle (via RN CLI)
-- Re.Pack (WebPack)
-
-# Android/iOS automation
+# Automate
 
 - fastlane (CLI)
   - [Contribute: Write a Buck plugin](https://github.com/leotm/react-native-template-typescript/projects/8)
@@ -54,7 +54,6 @@ _adopted Starlark as BUILD file parser_
   - Android CI (Gradle)
   - fastlane
   - Super Linter
-  - [Android Emu's](https://gist.github.com/mikehardy/f076172f3b28826898c55dc03fe202de)
   - etc
 - BitRise (yml)
   - CocoaPods / Cert/Profile install / Xcode Archive/Export
@@ -73,3 +72,4 @@ _adopted Starlark as BUILD file parser_
 ---
 
 - [Testing](https://github.com/leotm/react-native-template-typescript/wiki/Testing)
+- [Android Emu's](https://gist.github.com/mikehardy/f076172f3b28826898c55dc03fe202de)
