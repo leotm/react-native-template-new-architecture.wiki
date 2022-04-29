@@ -46,7 +46,7 @@ _adopted Starlark as BUILD file parser_
 
 - Examples
   - [React Native](https://app.circleci.com/pipelines/github/facebook/react-native?filter=all) CircleCI
-  - [RN Storybook]() CircleCI
+  - [RN Storybook](https://app.circleci.com/pipelines/github/storybookjs/react-native?filter=all) CircleCI
 - GitHub Actions (yml)
   - Xcode - Build and Analyze
   - iOS (build and test on sim)
