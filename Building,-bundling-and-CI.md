@@ -1,9 +1,9 @@
 # History
 + 1976: Make (Unix) - Makefiles 
-- 1999: Tomccat (Apache) - Java HTTP server
-- 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
-- Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
-- Jul04: Maven (Apache) - Java + C#/Ruby/Scala
+* 1999: Tomccat (Apache) - Java HTTP server
+* 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
+* Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
+* Jul04: Maven (Apache) - Java + C#/Ruby/Scala
 - 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
 - Apr08: Gradle - Groovy/Kotlin DSL
 - Nov09: Leiningen - Clojure
