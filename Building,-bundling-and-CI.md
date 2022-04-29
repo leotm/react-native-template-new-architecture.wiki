@@ -54,6 +54,7 @@ _adopted Starlark as BUILD file parser_
   - Android CI (Gradle)
   - fastlane
   - Super Linter
+  - [Android Emu's](https://gist.github.com/mikehardy/f076172f3b28826898c55dc03fe202de)
   - etc
 - BitRise (yml)
   - CocoaPods / Cert/Profile install / Xcode Archive/Export
