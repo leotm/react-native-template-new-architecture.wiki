@@ -6,10 +6,6 @@ _Android 13 Tiramisu API 33 ([levels](https://apilevels.com))_
 - https://android-review.googlesource.com
 - https://ci.android.com/builds/branches/aosp-master/grid
 
-# Build Tools
-
-e.g. https://dl.google.com/android/repository/build-tools_r33-rc3-macosx.zip
-
 # Gradle
 
 - https://newsletter.gradle.com
@@ -105,6 +101,12 @@ https://adoptium.net
 ## <s>AdoptOpenJDK 11 (official)</s>
 
 https://adoptopenjdk.net
+
+# Build Tools
+
+e.g.
+- https://dl.google.com/android/repository/build-tools_r33-rc3-macosx.zip to
+- `/Users/<user>/Library/Android/sdk/build-tools/33.0.0-rc3`
 
 ---
 
