@@ -6,6 +6,10 @@ _Android 13 Tiramisu API 33 ([levels](https://apilevels.com))_
 - https://android-review.googlesource.com
 - https://ci.android.com/builds/branches/aosp-master/grid
 
+# Build Tools
+
+e.g. https://dl.google.com/android/repository/build-tools_r33-rc3-macosx.zip
+
 # Gradle
 
 - https://newsletter.gradle.com
@@ -14,6 +18,7 @@ _Android 13 Tiramisu API 33 ([levels](https://apilevels.com))_
 * https://docs.gradle.org/X.X-rc-X/release-notes.html
 * https://docs.gradle.org/nightly/release-notes.html
 
+_~/.gradle/caches/*_
 
 ```sh
 ./gradlew wrapper --gradle-version=7.x --distribution-type=all
@@ -43,7 +48,7 @@ _Android 13 Tiramisu API 33 ([levels](https://apilevels.com))_
 * https://developer.android.com/ndk/downloads
 * https://developer.android.com/ndk/downloads#beta-downloads
 
-# Emu's
+# Emus
 
 - <s>e.g. https://dl.google.com/android/repository/emulator-darwin_aarch64-8129060.zip</s>
 - e.g. https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-31_r09.zip
