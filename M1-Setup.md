@@ -34,6 +34,6 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 - [What to do before you sell, give away, or trade in your Mac
 ](https://support.apple.com/en-us/HT201065)
-  - [8 Use Disk Utility to erase a Mac with Apple silicon]()
+  - [8 Use Disk Utility to erase a Mac with Apple silicon](https://support.apple.com/en-us/HT212030)
     - [Erase all content and settings on Mac
 ](https://support.apple.com/en-gb/HT212749)
