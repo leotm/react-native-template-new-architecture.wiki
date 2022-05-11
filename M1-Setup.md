@@ -19,14 +19,14 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 ###### Extra
 
+* vpn
 * flux
+* negative
 * rectangle
 * flipper
-* reactotron
 * vysor
 * github
-* vpn
-* negative
+* reactotron
 
 ---
 
