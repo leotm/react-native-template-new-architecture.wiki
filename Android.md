@@ -39,7 +39,8 @@ _~/.gradle/caches/*_
 
 - Nov 2007 - Android SDK
 - Oct 2008 - Google Play (service)
-- Oct 2010 - Google TV (OS)
+- Oct 2010 - <s>Google TV (OS)</s>
+- Mar 2014 - Wear/Watch (OS)
 - Jun 2014 - Android TV (OS)
 
 # NDK
