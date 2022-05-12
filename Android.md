@@ -110,9 +110,11 @@ e.g.
 
 ---
 
-# _Beware bugz_ ⚠️
+# _Common bugz_ ⚠️
 
 ## Android app:install
+
+<details>
 
 ```sh
 Execution failed for task ':app:installDebug'
@@ -120,6 +122,8 @@ Execution failed for task ':app:installDebug'
 ```
 
 Wipe/reset (`-wipe-data`) emu data (user data image copied from initdata)
+
+---
 
 ```sh
 Execution failed for task ':app:installDebug'
@@ -129,7 +133,11 @@ Execution failed for task ':app:installDebug'
 
 Restart emu
 
+</details>
+
 ## Android Studio
+
+<details>
 
 <img width="873" alt="Screenshot 2022-02-11 at 17 07 41" src="https://user-images.githubusercontent.com/1881059/153636489-c9fa3a81-7170-459a-b94d-aff81444be12.png">
 
@@ -199,6 +207,8 @@ _Issue here was incompatible [JDK](https://github.com/leotm/react-native-templat
 <img width="816" alt="Screenshot 2022-02-23 at 13 07 26" src="https://user-images.githubusercontent.com/1881059/155325370-ea464d9f-32ed-4cad-a017-fc8228d188b0.png">
 
 _Issue here was corrupted Android SDK, re-install_
+
+</details>
 
 ## Emu
 
