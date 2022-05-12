@@ -23,6 +23,8 @@
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
 
+> same design/UI for Android/iOS
+
 # Kotlin Multiplatform Mobile (KMM)
 
 - write native ez
@@ -33,6 +35,8 @@
   - SwiftUI / Jetpack Compose
 - no intermediate layer
   - no interop bottlenecks
+
+> lot of business logic and the design is easy to achieve
 
 ---
 
