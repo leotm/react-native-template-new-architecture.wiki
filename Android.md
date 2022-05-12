@@ -1,5 +1,13 @@
 _Android 13 Beta | SDK/API 33 ([levels](https://apilevels.com)) | Tiramisu | T_
 
+# SDK
+
+- Nov 2007 - Android SDK
+- Oct 2008 - Google Play (service)
+- Oct 2010 - <s>Google TV (OS)</s>
+- Mar 2014 - Wear/Watch (OS)
+- Jun 2014 - Android TV (OS)
+
 # Source
 
 - https://source.android.com
@@ -38,14 +46,6 @@ _~/.gradle/caches/*_
 * https://maven.google.com/web/index.html#com.android.tools.build:gradle
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
 * https://android.googlesource.com/platform/tools/base/+log
-
-# SDK
-
-- Nov 2007 - Android SDK
-- Oct 2008 - Google Play (service)
-- Oct 2010 - <s>Google TV (OS)</s>
-- Mar 2014 - Wear/Watch (OS)
-- Jun 2014 - Android TV (OS)
 
 # NDK
 
