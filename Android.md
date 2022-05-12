@@ -9,7 +9,8 @@ _Android 13 Beta | SDK/API 33 ([levels](https://apilevels.com)) | Tiramisu | T_
 # Gradle
 
 > ...open-source build automation tool focused on flexibility and performance...
-> ...Gradle build scripts are written using a Groovy or Kotlin DSL...
+
+> ...build scripts are written using a Groovy or Kotlin DSL...
 
 - https://newsletter.gradle.com
 
