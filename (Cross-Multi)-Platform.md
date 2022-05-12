@@ -36,7 +36,7 @@
 - no intermediate layer
   - no interop bottlenecks
 
-> lot of business logic and the design is easy to achieve
+> lots of business logic and the design is easy to achieve
 
 ---
 
