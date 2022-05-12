@@ -35,6 +35,13 @@ _~/.gradle/caches/*_
 * https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
 * https://android.googlesource.com/platform/tools/base/+log
 
+# SDK
+
+- Nov 2007 - Android SDK
+- Oct 2008 - Google Play (service)
+- Oct 2010 - Google TV (OS)
+- Jun 2014 - Android TV (OS)
+
 # NDK
 
 > ...a toolset that lets you implement parts of your app in native code, using languages like C and C++
