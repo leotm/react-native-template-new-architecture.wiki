@@ -6,7 +6,7 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 
 + [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 * [Blog](https://reactnative.dev/blog)
-- New Architecture
+- New Architecture ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
   - [Intro](https://reactnative.dev/docs/next/new-architecture-intro)
   - Native Modules/Library intro (then Enabling on Android/iOS)
 - Architecture
