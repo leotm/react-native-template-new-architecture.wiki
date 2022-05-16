@@ -9,7 +9,6 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 - New Architecture
   - [Intro](https://reactnative.dev/docs/next/new-architecture-intro)
   - Native Modules/Library intro (then Enabling on Android/iOS)
-  - <s>App intro (then Enabling TurboModule/Fabric on Android/iOS)</s>
 - Architecture
   - [Overview](https://reactnative.dev/architecture/overview)
   - Rendering...
