@@ -9,7 +9,6 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
 - [Blog](https://reactnative.dev/blog)
 - [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
 - [Architecture](https://reactnative.dev/architecture/overview)
-- _[Native modules](https://reactnative.dev/docs/native-modules-intro) / [Native UI Components](https://reactnative.dev/docs/native-components-android)_
 
 * _[Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)_
 
