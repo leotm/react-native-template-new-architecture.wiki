@@ -41,7 +41,7 @@ yarn set resolution immer@npm:1.10.0 ^9.0.6
 - Downloads / stars / forks
 - Template? Last updated
 - reactnative.directory? score
-- httpsopencollective.com/search?tag=react-native
+- [opencollective](https://opencollective.com/search?tag=react-native)
 
 # Visualise a lib
 
