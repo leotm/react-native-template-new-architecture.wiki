@@ -15,6 +15,7 @@
 # Podcasts
 
 - ReWork
+- The Developers’ Bakery
 - ChangeLog
 - RNR
 - React Round Up
