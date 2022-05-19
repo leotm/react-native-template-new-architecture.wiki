@@ -1,7 +1,8 @@
 # Rocket Chat
 
 https://github.com/RocketChat/Rocket.Chat.ReactNative
-- https://summerofcode.withgoogle.com/archive/2019/projects/6277152398376960
+
+https://summerofcode.withgoogle.com/archive/2021/organizations/6240940410273792
 
 # Stream Chat
 
@@ -9,8 +10,12 @@ https://github.com/RocketChat/Rocket.Chat.ReactNative
 
 https://github.com/GetStream/stream-chat-react-native
 
-# Crisp chat SDK
+---
 
-> RN bridge for Crisp Chat iOS and Android SDK
+# Jitsi Meet
 
-https://github.com/walterholohan/react-native-crisp-chat-sdk
+> RN wrapper for Jitsi Meet SDK
+
+https://github.com/skrafft/react-native-jitsi-meet
+
+https://summerofcode.withgoogle.com/programs/2022/organizations/jitsi
