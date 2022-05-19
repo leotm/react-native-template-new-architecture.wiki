@@ -88,7 +88,7 @@ function myThunk() {
 - <b>some data changes rarely (e.g. user/auth, theme, locale) needs sharing to many deeply/shallow nested components</b>
 - subscribe to re-render changes (ignoring _shouldComponentUpdate_)
 - consider 1st `{children}` and inversion of control (JSX props)
-- all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into small contexts of compound components (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
+- all consumers re-render 💥 (comparing {} ref id w _Object.is_), split into **small contexts of compound components** (e.g. List > Item), or React.memo / useMemo / react-tracked / lifting value to parent state
 
 # Effector (18)
 
