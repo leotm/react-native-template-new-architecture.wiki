@@ -18,8 +18,9 @@ _aka client/UI state_
 - (Skipped) React lifecycle
 - Code Structure
 
-+ Team
-+ Project specs/size
++ Library
+  + Team knowledge
+  + Project specs/size
 
 > TODO: CLI options to codegen boilerplate chosen lib based on Qs
 
