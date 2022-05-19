@@ -17,7 +17,7 @@
 - ReWork
 - The Developers’ Bakery
 - ChangeLog
-- RNR
+- React Native Radio
 - React Round Up
 - PodRocket
 
