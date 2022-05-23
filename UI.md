@@ -66,7 +66,7 @@ https://github.com/ant-design/ant-design-mobile-rn
 
 ## RN Vector Icons
 
-> customizable icons w image source and full styling support
+> Customizable icons w image source and full styling support
 
 https://github.com/oblador/react-native-vector-icons
 
@@ -78,15 +78,9 @@ _Pro includes more formats/styles_
 
 ## RN Skia
 
-> high perf 2D/RN graphics using [Skia](https://skia.org)
+> High perf 2D/RN graphics w [Skia](https://skia.org)
 
 https://github.com/Shopify/react-native-skia
-
-## RN Skia
-
-> RN solution to draw graphics based on [Skia](https://skia.org)
-
-https://github.com/react-native-skia/react-native-skia
 
 ---
 
