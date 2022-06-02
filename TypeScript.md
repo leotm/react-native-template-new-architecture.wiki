@@ -12,6 +12,10 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 https://www.typescriptlang.org/tsconfig#strict _implications (;_
 
+# DefinitelyTyped > React Native
+
+https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-native
+
 # Deep Dives
 
 - https://www.typescriptlang.org/docs/handbook/declaration-files/deep-dive.html
