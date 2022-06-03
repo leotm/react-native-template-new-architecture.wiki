@@ -2,6 +2,8 @@
 
 _Curation and history of cross-platform architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
 
+> The farther backward you can look, the farther forward you are likely to see
+
 > Never memorise something you can look up
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
