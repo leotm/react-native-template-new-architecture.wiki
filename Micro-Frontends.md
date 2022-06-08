@@ -22,6 +22,8 @@ _Old docs:_
 
 # Re.Pack - Module Federation 🚧
 
+[WIP](https://github.com/callstack/repack/projects/4#card-82606011)
+
 ---
 
 - [Move iOS and Android Specific Code to Their Own Packages](https://github.com/react-native-community/discussions-and-proposals/pull/49)
