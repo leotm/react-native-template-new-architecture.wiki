@@ -20,8 +20,6 @@ _Old docs:_
 
 > high-perf build system for JS/TS
 
-> make ship happen
-
-
+> reimagines build system techniques used by Facebook and Google to remove maintenance burden and overhead
 
 # Re.Pack - Module Federation 🚧
