@@ -24,4 +24,5 @@ _Old docs:_
 
 ---
 
-[Move iOS and Android Specific Code to Their Own Packages](https://github.com/react-native-community/discussions-and-proposals/pull/49)
+- [Move iOS and Android Specific Code to Their Own Packages](https://github.com/react-native-community/discussions-and-proposals/pull/49)
+- [RFC: React Native as a monorepo](https://github.com/react-native-community/discussions-and-proposals/pull/480)
