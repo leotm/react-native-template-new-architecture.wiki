@@ -21,3 +21,7 @@ _Old docs:_
 > monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
 
 # Re.Pack - Module Federation 🚧
+
+---
+
+[Move iOS and Android Specific Code to Their Own Packages](https://github.com/react-native-community/discussions-and-proposals/pull/49)
