@@ -18,8 +18,6 @@ _Old docs:_
 
 # Turborepo (Apr21)
 
-> high-perf build system for JS/TS
-
-> reimagines build system techniques used by Facebook/Google to remove maintenance burden and overhead
+> monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
 
 # Re.Pack - Module Federation 🚧
