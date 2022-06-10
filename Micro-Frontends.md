@@ -1,3 +1,7 @@
+# NPM packages (Jan10)
+
+> the package manager for JavaScript
+
 # Lerna (Jan16)
 
 > ...managing JS projects with multiple packages
