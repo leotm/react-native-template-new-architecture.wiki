@@ -1,4 +1,4 @@
-# NPM packages (Jan10)
+# NPM (Jan10)
 
 > the package manager for JavaScript
 
