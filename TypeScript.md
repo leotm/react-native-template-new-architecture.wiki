@@ -8,10 +8,6 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 # TSConfig
 
-## Strict
-
-https://www.typescriptlang.org/tsconfig#strict _implications (;_
-
 # DefinitelyTyped > React Native
 
 https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-native
