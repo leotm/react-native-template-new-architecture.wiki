@@ -5,7 +5,7 @@ Processes (single-threaded)
 - JS: logic -> render: React Elements (tree) -> React Shadow Nodes (C++) tree
 - Bg: calc (yoga) React Shadow Tree -> promote/mount to UI
 
-_C++ State update skip render_
+_C++ State update skip (React) renders_
 
 + [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 
