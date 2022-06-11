@@ -1,14 +1,17 @@
-_[Feature requests](https://react-native.canny.io/feature-requests)_
-
-# React Native - New Architecture
-
 ![medium.com/@Kelset/the-react-native-re-architecture-ab7219850d4f](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
+
+Processes (single-threaded)
+- UI (main): mount host (native) views
+- JS: logic -> render: React Elements (tree) -> React Shadow Nodes (C++) tree
+- Bg: calc (yoga) React Shadow Tree -> promote/mount to UI
+
+_C++ State update skip render_
 
 + [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 
 - [Blog](https://reactnative.dev/blog)
 - [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
-- [Architecture](https://reactnative.dev/architecture/overview)
+- New [Architecture](https://reactnative.dev/architecture/overview) (rendering w Fabric)
 
 * _[Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)_
 
@@ -24,10 +27,18 @@ _[Feature requests](https://react-native.canny.io/feature-requests)_
   - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
-# React Native - Old Architecture
+# Old
 
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Android Native Components (Android/iOS/Direct Manipulation)
+
+Processes
+- UI (main)
+- JS logic
+  - [bridge - slow]
+- Layout (bg/yoga/shadow thread)
+- RN modules (platform API) bridge
+- [RN render (Android L 5.0 to draw UI w OpenGL)]
 
 # JS (browser)
 
@@ -66,3 +77,7 @@ _Excluding arm64_
 Open [Xcode 13 using Rosetta](https://i.stack.imgur.com/jj508.png) or iTerm
 
 [Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
+
+---
+
+React Native > _[Feature requests](https://react-native.canny.io/feature-requests)_
