@@ -30,7 +30,7 @@ _C++ State update skip (React) renders_
 # Old 🌉
 
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
-- Android Native Components (Android/iOS/Direct Manipulation)
+- Native Components (Android/iOS/Direct Manipulation)
 
 Processes
 - UI (main) ... JS ... Bg ...
