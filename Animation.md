@@ -1,4 +1,4 @@
-# Reanimated
+# Reanimated (+ Fabric)
 
 https://github.com/software-mansion/react-native-reanimated
 
