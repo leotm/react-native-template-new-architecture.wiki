@@ -24,7 +24,7 @@ https://github.com/react-native-elements/react-native-elements
 
 https://summerofcode.withgoogle.com/archive/2021/organizations/4838168020385792
 
-_Only maintained recent Expo demo_
+_Only maintained Expo demo_
 
 ## NativeBase
 
