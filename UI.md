@@ -26,7 +26,7 @@ https://summerofcode.withgoogle.com/archive/2021/organizations/4838168020385792
 
 _Maintained Expo demo, old RN demos_
 
-_Most stars, most downloads_
+_Most stars_
 
 ## RN Paper
 
