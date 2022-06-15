@@ -95,6 +95,7 @@ _Pro includes more formats/styles_
 > High perf 2D/RN graphics w [Skia](https://skia.org)
 
 https://github.com/Shopify/react-native-skia
+https://github.com/Shopify/react-native-skia/issues/387
 
 ---
 
