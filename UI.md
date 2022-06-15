@@ -42,7 +42,7 @@ _Only Expo demo_
 
 # UI Kits
 
-# Gifted Chat
+# _Gifted Chat_
 
 > ... most complete chat UI for RN
 
