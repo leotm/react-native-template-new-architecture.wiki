@@ -42,7 +42,9 @@ _Only Expo demo_
 
 # UI Kits
 
-# Gifted Chat (IM only)
+# Gifted Chat
+
+> ... most complete chat UI for RN
 
 https://github.com/FaridSafi/react-native-gifted-chat
 
