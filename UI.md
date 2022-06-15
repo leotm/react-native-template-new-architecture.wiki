@@ -34,11 +34,15 @@ https://github.com/callstack/react-native-paper
 
 _Only Expo demo_
 
+_More downloads_
+
 ## NativeBase
 
 > Mobile-1st, accessible components for RN & Web to build consistent UI
 
 https://github.com/GeekyAnts/NativeBase
+
+_More stars_
 
 # UI Kits
 
