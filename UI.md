@@ -24,6 +24,8 @@ https://github.com/react-native-elements/react-native-elements
 
 https://summerofcode.withgoogle.com/archive/2021/organizations/4838168020385792
 
+_Only Expo demo_
+
 ## NativeBase
 
 > Mobile-1st, accessible components for RN & Web to build consistent UI
