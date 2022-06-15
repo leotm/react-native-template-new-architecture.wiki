@@ -14,8 +14,6 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 # UI Libs
 
-_[Roundup](https://retool.com/blog/react-native-component-library-roundup)_
-
 ## RN Elements
 
 > RN UI Toolkit
