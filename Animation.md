@@ -14,6 +14,8 @@ _Fabric support_
 
 https://github.com/lottie-react-native/lottie-react-native
 
+https://github.com/lottie-react-native/lottie-react-native/issues/861
+
 # react-three-fiber
 
 > A React renderer for Three.js
