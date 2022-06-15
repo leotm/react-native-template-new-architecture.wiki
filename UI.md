@@ -26,12 +26,6 @@ https://summerofcode.withgoogle.com/archive/2021/organizations/4838168020385792
 
 _Only maintained Expo demo_
 
-## NativeBase
-
-> Mobile-1st, accessible components for RN & Web to build consistent UI
-
-https://github.com/GeekyAnts/NativeBase
-
 ## RN Paper
 
 > Material Design for RN
@@ -39,6 +33,12 @@ https://github.com/GeekyAnts/NativeBase
 https://github.com/callstack/react-native-paper
 
 _Only Expo demo_
+
+## NativeBase
+
+> Mobile-1st, accessible components for RN & Web to build consistent UI
+
+https://github.com/GeekyAnts/NativeBase
 
 # UI Kits
 
