@@ -42,6 +42,10 @@ _Only Expo demo_
 
 # UI Kits
 
+# Gifted Chat (IM only)
+
+https://github.com/FaridSafi/react-native-gifted-chat
+
 ## _UI Kitten_
 
 > RN UI lib based on [Eva Design System](https://eva.design) w Dark Mode
