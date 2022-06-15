@@ -1,3 +1,9 @@
+# Gifted Chat (UI only)
+
+https://github.com/FaridSafi/react-native-gifted-chat
+
+---
+
 # Rocket Chat
 
 https://github.com/RocketChat/Rocket.Chat.ReactNative
