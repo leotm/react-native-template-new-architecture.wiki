@@ -24,7 +24,7 @@ https://github.com/react-native-elements/react-native-elements
 
 https://summerofcode.withgoogle.com/archive/2021/organizations/4838168020385792
 
-_Only Expo demo_
+_Only maintained recent Expo demo_
 
 ## NativeBase
 
@@ -37,6 +37,8 @@ https://github.com/GeekyAnts/NativeBase
 > Material Design for RN
 
 https://github.com/callstack/react-native-paper
+
+_Only Expo demo_
 
 # UI Kits
 
