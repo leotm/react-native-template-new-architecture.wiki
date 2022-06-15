@@ -1,6 +1,8 @@
-# Reanimated (+ Fabric)
+# Reanimated
 
 https://github.com/software-mansion/react-native-reanimated
+
+_Fabric support_
 
 > ...[Animated](https://reactnative.dev/docs/animations) reimplemented
 
