@@ -34,14 +34,13 @@ yarn set resolution immer@npm:1.10.0 ^9.0.6
 
 - RN SDK
 - Features
-- Team
-- Docs
+- Downloads / stars / forks / reactnative.directory
+- Last updated / contributors
+- Dev XP / docs
+- Customisation / extendibility
 - Perf / size
-- Last updated
 - Issues (open/closed, any feature blockers)
-- Downloads / stars / forks
 - Template? Last updated
-- reactnative.directory? score
 - [opencollective](https://opencollective.com/search?tag=react-native)
 
 # Visualise a lib
