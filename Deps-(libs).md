@@ -36,7 +36,7 @@ yarn set resolution immer@npm:1.10.0 ^9.0.6
 - Features
 - Downloads / stars / forks / reactnative.directory
 - Last updated / contributors
-- Dev XP / docs
+- Dev XP / docs / discussions
 - Customisation / extendibility
 - Perf / size
 - Issues (open/closed, any feature blockers)
