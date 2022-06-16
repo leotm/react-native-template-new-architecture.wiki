@@ -6,6 +6,10 @@ https://github.com/jquense/yup
 
 ---
 
+[react hook form vs formik](https://github.com/react-hook-form/react-hook-form/discussions/3004)
+
+---
+
 # Formik (jun17)
 
 > Build forms in React, w/o the tears 😭
