@@ -35,9 +35,10 @@ yarn set resolution immer@npm:1.10.0 ^9.0.6
 - RN SDK
 - Features
 - Team
-- Perf
+- Docs
+- Perf / size
 - Last updated
-- Issues (any feature blockers)
+- Issues (open/closed, any feature blockers)
 - Downloads / stars / forks
 - Template? Last updated
 - reactnative.directory? score
