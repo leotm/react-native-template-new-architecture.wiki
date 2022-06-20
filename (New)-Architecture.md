@@ -32,7 +32,7 @@ _C++ State update skip (React) renders_
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Native Components (Android/iOS/Direct Manipulation)
 
-Processes
+Processes (single-threaded)
 - UI (main) ... JS ... Bg ...
 - RN modules: platform API (via 🌉)
 - [RN render (Android L 5.0 to draw UI w OpenGL)]
