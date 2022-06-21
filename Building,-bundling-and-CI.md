@@ -72,7 +72,7 @@ _adopted Starlark as BUILD file parser_
   - Unreliable, Detox E2E not pos
 - Host runner
   - [Remote](https://github.com/actions/virtual-environments)
-  - Self-hosted (M1 12.4-b2+)
+  - Self-hosted (M1 latest)
 
 ---
 
