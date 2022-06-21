@@ -9,7 +9,6 @@
 * https://callstack.com/blog
 * https://www.getrevue.co/profile/thisweekinreact
 
-- https://javascript.plainenglish.io
 - https://blog.pragmaticengineer.com
 
 # Podcasts
