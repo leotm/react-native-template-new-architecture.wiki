@@ -1,7 +1,3 @@
-# Blog
-
-https://devblogs.microsoft.com/typescript
-
 # Design Goals
 
 https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
