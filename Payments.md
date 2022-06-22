@@ -10,6 +10,10 @@ https://www.youtube.com/watch?v=Q_18-Y4RyNw&t=12790s
 
 https://docs.revenuecat.com/docs/reactnative
 
+# Stripe
+
+https://github.com/stripe/stripe-react-native
+
 # Crypto
 
 ## Ramp Network
@@ -23,4 +27,4 @@ https://docs.ramp.network/mobile/react-native-sdk
 - Apple price tiers matrix
 - One-time / Subscription
 - Receipt validation
-- Inc: Diagram generated from text
+- TODO: Diagram generated from text
