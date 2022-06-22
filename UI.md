@@ -50,6 +50,12 @@ _More stars_
 
 https://github.com/styled-components/styled-components
 
+## @emotion/native
+
+> Style and render RN components w emotion
+
+https://github.com/emotion-js/emotion/tree/main/packages/native
+
 ## Restyle
 
 > A type-enforced system for building UI components in RN w TS
