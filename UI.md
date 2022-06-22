@@ -44,6 +44,12 @@ https://github.com/GeekyAnts/NativeBase
 
 _More stars_
 
+## Styled Components
+
+> Visual primitives for the component age. Use the best bits of ES6 & CSS to style w/o stress
+
+https://github.com/styled-components/styled-components
+
 ## Restyle
 
 > A type-enforced system for building UI components in RN w TS
