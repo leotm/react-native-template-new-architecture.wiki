@@ -44,7 +44,7 @@ https://github.com/GeekyAnts/NativeBase
 
 _More stars_
 
-## @shopify/restyle
+## Restyle
 
 > A type-enforced system for building UI components in RN w TS
 
