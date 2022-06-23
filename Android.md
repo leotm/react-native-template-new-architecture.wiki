@@ -62,6 +62,10 @@ _~/.gradle/caches/*_
 - e.g. https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-31_r09.zip
 - installs to `/Users/<user>/Library/Android/sdk/emulator`
 
+```sh
+emulator -avd Pixel_3a_API_31_arm64-v8a -wipe-data
+```
+
 # Android Studio
 
 * https://androidstudio.googleblog.com
