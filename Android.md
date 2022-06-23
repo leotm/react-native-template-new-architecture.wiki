@@ -36,6 +36,10 @@ _~/.gradle/caches/*_
 
 * https://github.com/gradle/gradle
 
+```sh
+gradle <command> -PreactNativeArchitectures=arm64-v8a
+```
+
 # AGP
 
 > The Android Studio build system is based on Gradle, and the Android Gradle plugin adds several features that are specific to building Android apps
