@@ -122,6 +122,14 @@ https://adoptium.net
 
 https://adoptopenjdk.net
 
+## Setting custom
+
+```properties
+# gradle.properties
+# ...
+org.gradle.java.home=/Users/<user>/Library/Java/JavaVirtualMachines/azul-11.0.14.1/Contents/Home
+```
+
 # Build Tools
 
 e.g.
