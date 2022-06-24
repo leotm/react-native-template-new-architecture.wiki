@@ -5,4 +5,4 @@
 - consider perspectives
 - data-driven decisions
 - move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes
-- async
+- async autonomy
