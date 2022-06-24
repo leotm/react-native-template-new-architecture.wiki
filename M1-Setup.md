@@ -25,7 +25,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * rectangle
 * negative
 * vysor
-* ccache
+* [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * github
 * reactotron
 
