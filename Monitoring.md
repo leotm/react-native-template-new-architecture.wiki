@@ -12,4 +12,6 @@ https://github.com/bugsnag/bugsnag-js
 
 # LogRocket
 
-https://blog.logrocket.com/getting-started-with-react-native-and-expo-sdk
+https://www.npmjs.com/package/@logrocket/react-native
+
+_No GitHub_
