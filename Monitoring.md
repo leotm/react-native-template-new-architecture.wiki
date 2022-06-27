@@ -1,5 +1,5 @@
 - Errors
-- Performance
+- [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance-n-Profiling)
 - (Analytics)
 
 # Sentry
