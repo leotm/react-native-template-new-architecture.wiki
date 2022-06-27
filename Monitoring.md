@@ -10,6 +10,8 @@ https://github.com/getsentry/sentry-react-native
 
 https://github.com/bugsnag/bugsnag-js
 
+---
+
 # LogRocket
 
 https://www.npmjs.com/package/@logrocket/react-native
