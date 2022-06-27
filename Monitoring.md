@@ -6,7 +6,7 @@
 
 https://github.com/getsentry/sentry-react-native
 
-# BugSnag
+# Bugsnag
 
 https://github.com/bugsnag/bugsnag-js
 
