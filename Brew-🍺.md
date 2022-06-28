@@ -2,6 +2,8 @@
 
 _Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) install_
 
+_[brew-cask-vs-brew-formula](https://www.unixtutorial.org/brew-cask-vs-brew-formula)_
+
 # Blog
 
 https://brew.sh/blog
