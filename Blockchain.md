@@ -1,2 +1,2 @@
 - linked list but hash fn
-- immutable
+- immutable (tampering hard/exp/visible)
