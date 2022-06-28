@@ -1,6 +1,6 @@
 ![Capture](https://media0.giphy.com/media/zrj0yPfw3kGTS/giphy.gif?cid=790b76110284837d0e9cf403a2c90bea5d59c50039fb95af&rid=giphy.gif&ct=g)
 
-_Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) install_
+> Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) install
 
 - _formula_: pkg def .rb (source code compiled, managed by brew)
 - _cask_: app binary (can be w GUI)
