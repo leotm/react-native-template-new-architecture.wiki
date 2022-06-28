@@ -2,10 +2,6 @@
 
 _Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) install_
 
-# Blog
-
-https://brew.sh/blog
-
 # Allow alternate casks
 
 ```sh
@@ -38,3 +34,7 @@ brew install /usr/local/Homebrew/Library/Taps/<user>/homebrew-python2/Formula/py
 ```sh
 brew untap <user>/python2
 ```
+
+---
+
+_[Blog](https://brew.sh/blog)_
