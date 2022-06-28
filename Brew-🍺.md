@@ -3,7 +3,7 @@
 > Most formulae need a compiler, a few need a full [Xcode](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) install
 
 - _formula_: pkg def .rb (source code compiled, managed by brew)
-- _cask_: app binary (can be w GUI)
+- _cask_: app binary (can incl. GUI)
 
 # Allow alternate casks
 
