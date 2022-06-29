@@ -8,7 +8,7 @@ _React + Promise/REST/GraphQL_
 - onError `(error: Error) => { // handle }`
 - onSuccess `(data<T>): T[] => { // render data }`
 - live/offline caching, garbage collection
-- refetching
+- retrying
 - polling
 - API style declarative/on-use
 - _React Suspense (experimental) support_
