@@ -75,7 +75,7 @@ Add React Native + React Navigation compatibility: [@nandorojo/swr-react-native]
 
 _Redux + Promise/REST/GraphQL_
 
-# RTK Query
+# RTK Query (Dec20)
 
 - [Comparison with Other Tools](https://redux-toolkit.js.org/rtk-query/comparison)
 
