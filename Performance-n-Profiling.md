@@ -19,3 +19,8 @@ _App: `__DEV__` off - Release perf optimisations on_
 - iOS: Xcode > Instruments
 - Android: systrace
   - Threads: UI, JS, Native Modules, Render
+
+# Libs
+
+- Feb21: https://github.com/oblador/react-native-performance
+- Jun22: https://github.com/Shopify/react-native-performance
