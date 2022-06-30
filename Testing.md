@@ -9,11 +9,14 @@
 - E2E (Detox)
 - component interactions ([RNTL](https://github.com/vanGalilea/react-native-testing))
 - units (Jest, Mocha, Chai)
-- component render snapshots (Jest)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
+- component render snapshots (Jest)
+- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
+
+# Test data
+
 - screens (Loki, Detox)
 - vids (Detox)
-- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
 
 ---
 
