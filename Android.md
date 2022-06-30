@@ -70,7 +70,7 @@ gradle <command> -PreactNativeArchitectures=arm64-v8a
 emulator -avd Pixel_3a_API_31_arm64-v8a -wipe-data
 ```
 
-# Android Studio
+# Android Studio (IDE)
 
 * https://androidstudio.googleblog.com
 * https://developer.android.com/studio/releases
