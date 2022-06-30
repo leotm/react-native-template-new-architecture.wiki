@@ -19,7 +19,7 @@ _Git hooks (Husky)_
 - screens (Loki, Detox)
 - vids (Detox)
 
----
+# Matrices
 
 - [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
 
