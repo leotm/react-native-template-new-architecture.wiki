@@ -4,6 +4,8 @@
 - rules (ESLint > Lint Staged)
 - formatting (Prettier)
 
+_Git hooks (Husky)_
+
 # Tests
 
 - E2E (Detox)
