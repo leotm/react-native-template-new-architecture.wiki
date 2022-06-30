@@ -11,12 +11,15 @@
 - units (Jest, Mocha, Chai)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
 - component render snapshots (Jest)
-- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
 
 # Test data
 
 - screens (Loki, Detox)
 - vids (Detox)
+
+---
+
+- [Release Tester Matrix](https://github.com/facebook/react-native/wiki/Release-Tester-Matrix) (+ Fabric, static frameworks)
 
 ---
 
