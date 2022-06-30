@@ -7,7 +7,7 @@
 # Tests
 
 - E2E (Detox)
-- component interactions (RNTL)
+- component interactions ([RNTL](https://github.com/vanGalilea/react-native-testing))
 - units (Jest, Mocha, Chai)
 - component render snapshots (Jest)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
