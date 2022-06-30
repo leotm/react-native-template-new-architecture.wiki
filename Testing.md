@@ -10,7 +10,7 @@ _Git hooks (Husky)_
 
 - E2E (Detox)
 - components ([RNTL](https://github.com/vanGalilea/react-native-testing))
-- logic (Jest, Mocha, Chai)
+- units (Jest, Mocha, Chai)
 - UI regressions (Reg Suit, Loki, Jest snapshots)
 - component render snapshots (Jest)
 
