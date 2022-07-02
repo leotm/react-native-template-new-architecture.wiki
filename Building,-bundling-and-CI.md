@@ -18,14 +18,14 @@
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
 * Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Blaze
 * Mar21: Re.Pack (Callstack) - Webpack for RN
-* 🚧: swcpack - JS/TS
+* 🚧: swcpack - Rust-based - bundle JS/TS
 
 # JS bundle/sourcemap
 
 - Gradle calls Metro
 - Re.Pack (WebPack)
 - [React Native Developer Tools](https://microsoft.github.io/rnx-kit/blog/react-native-developer-tools#community-first)
-- swcpack (Rust)
+- 🚧 swcpack (Rust)
 
 # Android
 
