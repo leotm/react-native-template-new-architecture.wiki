@@ -17,7 +17,7 @@
 * Apr18: Metro (Meta) - JS bundler for RN
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
 * Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Blaze
-* Mar21: Re.Pack (Callstack) - Webpack for RN
+* Mar21: Haul -> Re.Pack (Callstack) - Webpack for RN
 * 🚧: swcpack - Rust-based - bundle JS/TS
 
 # JS bundle/sourcemap
