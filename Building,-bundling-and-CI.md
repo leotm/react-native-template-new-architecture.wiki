@@ -23,7 +23,7 @@
 # Android
 
 - IDE: Android Studio [Stable / Preview - RC/Canary]
-- Build Tool / Bundler (CLI): Gradle Wrapper
+- Build Tool / Bundler (CLI): Gradle Wrapper `./gradlew`
 
 # iOS
 
