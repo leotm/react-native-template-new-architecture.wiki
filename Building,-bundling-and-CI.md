@@ -26,7 +26,7 @@ _adopted Starlark as BUILD file parser_
 
 # JS bundle/sourcemap
 
-- Gradle -> Metro
+- Gradle calls Metro
 - Re.Pack (WebPack)
 - [React Native Developer Tools](https://microsoft.github.io/rnx-kit/blog/react-native-developer-tools#community-first)
 - swcpack (Rust)
