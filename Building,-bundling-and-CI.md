@@ -19,7 +19,7 @@
 * Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: Re.Pack (Haul, Webpack-based) - RN builder
 * Dec21: RN Dev Tools - 
-* 🚧: swcpack (Rust-based) - bundle JS/TS
+* 🚧: [swcpack](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
 
 # Android
 
