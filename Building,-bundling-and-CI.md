@@ -20,13 +20,6 @@
 * Mar21: Re.Pack (Haul, Webpack-based) - RN builder
 * 🚧: swcpack (Rust-based) - bundle JS/TS
 
-# JS bundle/sourcemap
-
-- Gradle calls Metro
-- Re.Pack (WebPack)
-- [React Native Developer Tools](https://microsoft.github.io/rnx-kit/blog/react-native-developer-tools#community-first)
-- 🚧 swcpack (Rust)
-
 # Android
 
 - IDE: Android Studio [Stable / Preview - RC/Canary]
