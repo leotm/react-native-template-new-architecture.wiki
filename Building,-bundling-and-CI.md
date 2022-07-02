@@ -8,17 +8,17 @@
 ![Capture](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG)
 
 * 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
-* Apr08: Gradle - Groovy/Kotlin DSL
+* Apr08: Gradle - Groovy/Kotlin DSL (for RN calls Metro)
 * Nov09: Leiningen - Clojure
 * 2010: Ninja (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
 * May14: Sbt - Scala (needs Java)
-* Mar15: Blaze -> Bazel (Google) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS
-* Feb16: Please (no Windows) - not Maven, pip, or go build - not make - not Bazel, Buck or Pants
+* Mar15: Bazel (Blaze) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS
+* Feb16: Please - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
 * Apr18: Metro (Meta) - JS bundler for RN
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
-* Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Blaze
-* Mar21: Haul -> Re.Pack (Callstack) - Webpack for RN
-* 🚧: swcpack - Rust-based - bundle JS/TS
+* Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Bazel
+* Mar21: Re.Pack (Haul, Webpack-based) - RN builder
+* 🚧: swcpack (Rust-based) - bundle JS/TS
 
 # JS bundle/sourcemap
 
