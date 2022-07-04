@@ -3,6 +3,6 @@
 - ownership / accountability
 - transparency / truth / [willingness to look stupid](https://danluu.com/look-stupid)
 - open minded
-- data-driven decisions
+- data-driven decisions (yup: analytics, error/perf monitoring, etc)
 - move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes
 - async autonomy
