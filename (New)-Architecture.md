@@ -73,7 +73,7 @@ _Excluding arm64_
 
 Open [Xcode 13 using Rosetta](https://i.stack.imgur.com/jj508.png) or iTerm
 
-[Details](https://github.com/leotm/react-native-template-typescript/commit/266670e70e9c2e99224eafc076e809f902303805)
+[Details](https://github.com/leotm/react-native-template-new-architecture/commit/266670e70e9c2e99224eafc076e809f902303805)
 
 ---
 
