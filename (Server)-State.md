@@ -11,7 +11,7 @@ _React + Promise/REST/GraphQL_
 - retrying
 - polling
 - API style declarative/on-use
-- _React Suspense (experimental) support_
+- React Suspense
 
 # Example
 
