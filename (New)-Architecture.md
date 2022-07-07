@@ -27,6 +27,8 @@ _C++ State update skip (React) renders_
   - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
+_https://github.com/facebook/react-native/tree/main/ReactCommon/jsi_
+
 # Old 🌉
 
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
