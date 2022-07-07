@@ -14,7 +14,7 @@ _C++ State update skip (React) renders_
 
 - [Blog](https://reactnative.dev/blog)
 - [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
-- New [Architecture](https://reactnative.dev/architecture/overview) (rendering w Fabric)
+- [Architecture Overview](https://reactnative.dev/architecture/overview) (rendering w Fabric)
 
 * _[Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)_
 
