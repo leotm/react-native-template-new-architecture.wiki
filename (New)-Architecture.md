@@ -7,8 +7,8 @@ Processes (single-threaded)
 
 _C++ State update skip (React) renders_
 
-+ https://github.com/react-native-community/RNNewArchitectureApp
-+ https://github.com/react-native-community/RNNewArchitectureLibraries
++ [RNNewArchitectureApp](https://github.com/react-native-community/RNNewArchitectureApp)
++ [RNNewArchitectureLibraries](https://github.com/react-native-community/RNNewArchitectureLibraries)
 
 - [Blog](https://reactnative.dev/blog)
 - [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
