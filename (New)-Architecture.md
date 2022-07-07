@@ -7,6 +7,8 @@ Processes (single-threaded)
 
 _C++ State update skip (React) renders_
 
+- [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
+
 + [RNNewArchitectureApp](https://github.com/react-native-community/RNNewArchitectureApp)
 + [RNNewArchitectureLibraries](https://github.com/react-native-community/RNNewArchitectureLibraries)
 
