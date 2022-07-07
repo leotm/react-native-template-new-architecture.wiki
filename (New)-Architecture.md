@@ -20,11 +20,11 @@ _C++ State update skip (React) renders_
 + [The New React Native](https://youtu.be/52El0EUI6D0)
 
 - [👓 Transparency](https://github.com/react-native-community/discussions-and-proposals/issues?q=label%3A%22%F0%9F%91%93+Transparency%22+)
-  - [CodeGen Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/92)
-  - [JSI (JavaScript Interface) & JSC (JavaScript Core) Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/91)
-  - [TurboModules (NativeModules Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/40)
+  - <s>[CodeGen Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/92)</s>
+  - <s>[JSI (JavaScript Interface) & JSC (JavaScript Core) Discussion](https://github.com/react-native-community/discussions-and-proposals/issues/91)</s>
+  - <s>[TurboModules (NativeModules Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/40)</s>
     - [Turbo Modules + Developer Scenarios](https://github.com/react-native-community/discussions-and-proposals/issues/195)
-  - [React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)
+  - <s>[React Native Fabric (UI-Layer Re-architecture)](https://github.com/react-native-community/discussions-and-proposals/issues/4)</s>
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
 _https://github.com/facebook/react-native/tree/main/ReactCommon/jsi_
