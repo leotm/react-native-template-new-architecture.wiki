@@ -7,14 +7,14 @@ Processes (single-threaded)
 
 _C++ State update skip (React) renders_
 
-- [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
-
-+ [RNNewArchitectureApp](https://github.com/react-native-community/RNNewArchitectureApp)
-+ [RNNewArchitectureLibraries](https://github.com/react-native-community/RNNewArchitectureLibraries)
++ [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 
 - [Blog](https://reactnative.dev/blog)
 - [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
 - [Architecture Overview](https://reactnative.dev/architecture/overview) (rendering w Fabric)
+
++ [RNNewArchitectureApp](https://github.com/react-native-community/RNNewArchitectureApp)
++ [RNNewArchitectureLibraries](https://github.com/react-native-community/RNNewArchitectureLibraries)
 
 * _[Deep dive into React Native’s New Architecture](https://medium.com/coox-tech/deep-dive-into-react-natives-new-architecture-fb67ae615ccd)_
 
