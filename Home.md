@@ -8,7 +8,7 @@ _Curation and history of cross-platform architecture/feature/dependency decision
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
 
-> Knowing yourself is the beginning of all wisdom
+> Don't let perfect by the enemy of good
 
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
