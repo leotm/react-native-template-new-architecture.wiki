@@ -8,9 +8,11 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-native
 
-## Bases (react-native, strictest, node18, etc)
+## Bases
 
 https://github.com/tsconfig/bases/tree/main/bases
+
+_react-native, strictest, node18, etc_
 
 # Deep Dives
 
