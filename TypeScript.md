@@ -12,9 +12,7 @@ _https://github.com/react-native-community/discussions-and-proposals/discussions
 
 ## Bases
 
-https://github.com/tsconfig/bases/tree/main/bases
-
-_react-native, strictest, node18, etc_
+https://github.com/tsconfig/bases/blob/main/bases/react-native.json
 
 # Deep Dives
 
