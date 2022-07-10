@@ -22,6 +22,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * vpn
 * flux
 * flipper
+  * [idb](https://github.com/facebook/idb#idb-client)
 * rectangle
 * negative
 * vysor
