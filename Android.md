@@ -127,7 +127,10 @@ https://adoptopenjdk.net
 ```properties
 # gradle.properties
 # ...
-org.gradle.java.home=/Users/<user>/Library/Java/JavaVirtualMachines/azul-11.0.14.1/Contents/Home
+# Android Studio (aarch64)
+org.gradle.java.home=/Users/<user>/Library/Java/JavaVirtualMachines/azul-18.0.1/Contents/Home
+# Brew
+org.gradle.java.home=/Library/Java/JavaVirtualMachines/zulu-18.jdk/Contents/Home
 ```
 
 # Build Tools
