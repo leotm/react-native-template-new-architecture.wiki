@@ -53,7 +53,7 @@ https://github.com/leotm/react-native-template-typescript/issues/71
 "assignees": ["foo.bar", "mr.robot"],
 ```
 
-# Issue/PR Icebox
+# Icebox
 
 ```json
 "prCreation": "debounce{{arg0}}"
