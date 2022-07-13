@@ -1,4 +1,4 @@
-# [TypeScript](https://github.com/leotm/react-native-template-typescript/wiki/TypeScript)
+# [TypeScript](https://github.com/leotm/react-native-template-new-architecture/wiki/TypeScript)
 
 - Microsoft
 - comprehensive features
