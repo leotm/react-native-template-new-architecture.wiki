@@ -1,3 +1,3 @@
-- linked list but hash fn
+- linked list, but -> hash fn
 - immutable (tampering hard/exp/visible)
 - [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
