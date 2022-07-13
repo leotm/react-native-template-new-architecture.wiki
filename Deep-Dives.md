@@ -41,4 +41,4 @@ https://github.com/facebook/react/issues/14920
 
 ---
 
-https://github.com/leotm/react-native-template-typescript/wiki/TypeScript#deep-dives
+https://github.com/leotm/react-native-template-new-architecture/wiki/TypeScript#deep-dives
