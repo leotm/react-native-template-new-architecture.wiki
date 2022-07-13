@@ -19,7 +19,7 @@ https://app.renovatebot.com/dashboard#github/leotm/react-native-template-new-arc
 
 > Master Issue
 
-https://github.com/leotm/react-native-template-typescript/issues/71
+https://github.com/leotm/react-native-template-new-architecture/issues/71
 
 # Snippets
 
