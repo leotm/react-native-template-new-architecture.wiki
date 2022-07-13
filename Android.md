@@ -119,7 +119,7 @@ https://adoptium.net
 
 https://adoptopenjdk.net
 
-## Setting custom
+## Custom
 
 ```properties
 # gradle.properties
