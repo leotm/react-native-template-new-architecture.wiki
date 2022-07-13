@@ -124,9 +124,9 @@ https://adoptopenjdk.net
 ```properties
 # gradle.properties
 # ...
-# Android Studio (aarch64 or aarch32)
+# Android Studio (aarch64 or aarch32) e.g.
 org.gradle.java.home=/Users/<user>/Library/Java/JavaVirtualMachines/azul-18.0.1/Contents/Home
-# Brew
+# Brew e.g.
 org.gradle.java.home=/Library/Java/JavaVirtualMachines/zulu-18.jdk/Contents/Home
 ```
 
