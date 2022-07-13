@@ -12,7 +12,8 @@
 
 # Dashboard
 
-https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescript
+<s>https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescript</s>
+https://app.renovatebot.com/dashboard#github/leotm/react-native-template-new-architecture
 
 # Dependency Dashboard
 
