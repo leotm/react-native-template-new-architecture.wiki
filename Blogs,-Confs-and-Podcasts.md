@@ -3,7 +3,7 @@
 - https://www.youtube.com/user/Computerphile
   - Notts Uni 2011-2014 rep 💪 shoutouts (still looking the same a decade ago)
     - Steve Bagley (should've paid more attention in lectures, loving the videos)
-    - Max Wilson (1st in my final year cw)
+    - Max Wilson (1st in my final year cw ❤️)
     - Graham Hutton (Haskell OG)
     - Thorsten (best accent, bit like Arnie)
     - Alex Pinkney (floppy disk orchestra senpai)
