@@ -1,3 +1,7 @@
+# YouTube
+
+https://www.youtube.com/user/Computerphile (Notts Uni 2011-2014 rep)
+
 # Blogs
 
 - https://seths.blog
