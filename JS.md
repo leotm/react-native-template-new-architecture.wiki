@@ -10,7 +10,7 @@ https://tc39.es/ecma262
 
 https://www.patterns.dev/posts/classic-design-patterns
 
-Notable arch
+Notable mobile arch
 - mvc
 - mvp
 - mvvm
