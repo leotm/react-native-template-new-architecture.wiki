@@ -10,7 +10,9 @@ https://rnfirebase.io
 
 # WatermelonDB
 
-https://nozbe.github.io/WatermelonDB
+> Reactive & async DB, scales, stays fast
+
+https://github.com/Nozbe/WatermelonDB
 
 # Realm
 
