@@ -1,4 +1,3 @@
-Structure
 - priorities / Qs
 - plan
   - deep dives / tradeoffs
