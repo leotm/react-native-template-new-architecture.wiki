@@ -23,5 +23,8 @@ UI
 
 [offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
 
+Testing (7)
+
+CI/CD
+
 Extras
-- 
