@@ -20,6 +20,8 @@ https://github.com/realm/realm-js
 
 # PouchDB
 
+> w async storage
+
 https://github.com/seigel/pouchdb-react-native
 
 # SQLite
