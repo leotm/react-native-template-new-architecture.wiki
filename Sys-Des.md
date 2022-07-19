@@ -3,7 +3,9 @@ Structure
 - plan
   - deep dives / tradeoffs
 
-Limits: internet, battery, memory, etc
+---
+
+_limits: internet, battery, memory, etc_
 
 [arch, patterns](https://github.com/leotm/react-native-template-new-architecture/wiki/JS)
 
