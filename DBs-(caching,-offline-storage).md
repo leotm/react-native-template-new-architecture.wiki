@@ -4,6 +4,12 @@
 
 https://github.com/react-native-async-storage/async-storage
 
+# MMKV
+
+> ...fastest key/value storage... ~30x faster than AsyncStorage!
+
+https://github.com/mrousavy/react-native-mmkv
+
 # Sync - Firebase
 
 https://rnfirebase.io
