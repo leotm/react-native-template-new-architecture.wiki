@@ -13,7 +13,7 @@ _extremities: huge list perf_
 
 [server state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
 
-[offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching-offline))
+[offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
 
 UI
 - nav
