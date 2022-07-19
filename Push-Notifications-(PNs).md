@@ -8,7 +8,7 @@
 
 > ...also provides features to build basic notifications from the Firebase console, versatile message targeting, client-to-client communication and web notifications support
 
-> ...for more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)
+**> ...for more advanced notifications, we recommend using our separate local notifications package [Notifee](https://github.com/leotm/react-native-template-typescript/wiki/Push-Notifications-(PNs)#notifee)**
 
 - https://rnfirebase.io/messaging/usage
 - https://github.com/invertase/react-native-firebase
