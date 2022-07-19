@@ -2,7 +2,7 @@
 
 > ...reliable, free
 
-> ...provides support for displaying basic notifications to users with minimal integration
+> ...basic notifications w minimal integration
 
 > ...can send data payloads (via a msg) to a device for a specific application; each msg can transfer a payload of up to 4KB to a client
 
