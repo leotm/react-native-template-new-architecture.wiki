@@ -1,6 +1,6 @@
 # Async Storage
 
-https://react-native-async-storage.github.io/async-storage
+https://github.com/react-native-async-storage/async-storage
 
 # Sync - Firebase
 
