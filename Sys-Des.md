@@ -6,6 +6,8 @@
 
 _limits: internet, battery, memory, etc_
 
+_considerations: new arch_
+
 [arch, patterns](https://github.com/leotm/react-native-template-new-architecture/wiki/JS)
 
 _extremities: huge list perf_
@@ -18,5 +20,3 @@ UI
 - nav
 - gestures
 - etc
-
-_considerations: new arch_
