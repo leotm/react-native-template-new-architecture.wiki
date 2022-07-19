@@ -1,5 +1,5 @@
 plan
-- any Qs
+- _Qs_
 - priorities
   - deep dives / tradeoffs
 
