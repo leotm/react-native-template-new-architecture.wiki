@@ -14,8 +14,9 @@ https://nozbe.github.io/WatermelonDB
 
 # Realm
 
-- https://docs.mongodb.com/realm/tutorial/react-native
-- https://docs.mongodb.com/realm/sdk/react-native
+> mobile DB alternative to SQLite & key-value stores
+
+https://github.com/realm/realm-js
 
 # PouchDB
 
