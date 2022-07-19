@@ -11,3 +11,6 @@ Limits
 
 [arch, patterns](https://github.com/leotm/react-native-template-new-architecture/wiki/JS)
 
+extremities
+- huge list perf
+
