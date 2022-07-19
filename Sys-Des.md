@@ -1,5 +1,6 @@
-- priorities / Qs
-- plan
+plan
+- any Qs
+- priorities
   - deep dives / tradeoffs
 
 ---
