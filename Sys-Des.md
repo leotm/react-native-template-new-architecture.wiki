@@ -14,3 +14,6 @@ Limits
 extremities: huge list perf
 
 [server state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
+
+[offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching-offline))
+
