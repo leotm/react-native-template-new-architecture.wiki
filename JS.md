@@ -10,6 +10,12 @@ https://tc39.es/ecma262
 
 https://www.patterns.dev/posts/classic-design-patterns
 
+Notably high-lvl
+- mvc
+- mvp
+- mvvm
+- viper
+
 Notably
 - dependency injection
 - observer
