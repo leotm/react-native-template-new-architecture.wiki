@@ -29,7 +29,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * github
 * reactotron
-* `brew install react-native-cli`
+* `brew install react-native-cli` if/when `npx` issues
 
 ---
 
