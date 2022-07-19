@@ -11,13 +11,14 @@
 
 _extremities: huge list perf_
 
+UI
+- components
+- nav
+- gestures
+- etc
+
 [FE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
 [BE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
 
 [offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
-
-UI
-- nav
-- gestures
-- etc
