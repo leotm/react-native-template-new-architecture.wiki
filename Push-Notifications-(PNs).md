@@ -25,7 +25,7 @@
 
 # OneSignal
 
-> ...originally built OneSignal because we were a game studio and we were finding other push notification and in-app messaging products to be very limited, unreliable, lacking good SDKs, or expensive
+> ...originally built OneSignal cos were game studio and finding other PN and in-app messaging products v limited, unreliable, lacking good SDKs, or expensive
 
 > ...aim to offer a better free service than Firebase and to also have paid features for companies that need things like deeper analytics, integrations with third-party systems, etc
 
