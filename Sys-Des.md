@@ -13,4 +13,4 @@ Limits
 
 extremities: huge list perf
 
-[BE](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
+[server state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
