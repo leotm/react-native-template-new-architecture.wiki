@@ -1,9 +1,8 @@
-plan
+### plan
 - _Qs_
 - priorities
-  - deep dives / tradeoffs
 
----
+### deep dives / tradeoffs
 
 _limits: internet, battery, memory, etc_
 
