@@ -1,5 +1,7 @@
 # Async Storage
 
+> RN async, persistent, key-value storage system 
+
 https://github.com/react-native-async-storage/async-storage
 
 # Sync - Firebase
