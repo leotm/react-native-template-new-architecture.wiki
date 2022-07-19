@@ -1,6 +1,6 @@
 # Firebase Cloud Messaging (FCM)
 
-> ...a messaging solution that lets you reliably send messages for free
+> ...reliable, free
 
 > ...provides support for displaying basic notifications to users with minimal integration
 
