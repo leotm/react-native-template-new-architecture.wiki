@@ -8,7 +8,7 @@ _limits: internet, battery, memory, etc_
 
 [arch, patterns](https://github.com/leotm/react-native-template-new-architecture/wiki/JS)
 
-extremities: huge list perf
+_extremities: huge list perf_
 
 [server state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
 
