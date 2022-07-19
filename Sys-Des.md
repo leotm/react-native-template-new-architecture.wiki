@@ -17,3 +17,7 @@ extremities: huge list perf
 
 [offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching-offline))
 
+UI
+- nav
+- gestures
+- etc
