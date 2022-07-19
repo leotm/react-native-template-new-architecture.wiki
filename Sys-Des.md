@@ -22,3 +22,6 @@ UI
 [BE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
 
 [offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
+
+Extras
+- 
