@@ -10,13 +10,13 @@ https://tc39.es/ecma262
 
 https://www.patterns.dev/posts/classic-design-patterns
 
-Arch
+Notable arch
 - mvc
 - mvp
 - mvvm
 - viper
 
-Notably
+Notable patterns
 - dependency injection
 - observer
 - factory
