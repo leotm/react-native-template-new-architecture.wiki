@@ -72,6 +72,10 @@ Offline plan
 - BE/FE supports
 - requirements?
 
+Payment
+- ...
+- requirements?
+
 ---
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
