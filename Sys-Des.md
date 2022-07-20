@@ -60,10 +60,11 @@ BE structure
 
 FE state
 - global if: themes, languages, ...
-- https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State
+- redux or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
 Offline plan
-- a
+- BE/FE supports
+- requirements?
 
 ---
 
