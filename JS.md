@@ -16,6 +16,8 @@ Notable mobile arch
 - mvvm
 - viper
 
+_three layer, SOA_
+
 Notable patterns
 - dependency injection
 - observer
