@@ -28,3 +28,44 @@ Testing (7)
 CI/CD
 
 Extras
+
+---
+
+RN
+- hermes ❌
+- new arch ❌
+
+TS, ESLint
+
+React Navigation
+- bottom tabs
+- ...
+- or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
+
+Components
+- implementing our design system
+- vanilla
+- https://github.com/leotm/react-native-template-new-architecture/wiki/UI
+
+BE
+- SWR ❌ Offline Caching no official support
+- RTK-Query ✔️ needs extra config
+- Apollo Client ✔️
+- React Query ✔️ experimental
+
+BE structure
+- fetcher (axios)
+- types/interfaces
+- APIs/services
+- ...
+
+FE state
+- global if: themes, languages, ...
+- https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State
+
+Offline plan
+- a
+
+---
+
+https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
