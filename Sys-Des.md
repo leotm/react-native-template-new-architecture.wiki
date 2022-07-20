@@ -76,6 +76,10 @@ Payment
 - ...
 - requirements?
 
+Extras
+- CI/CD testing(7)/release pipeline (envs)
+- ...
+
 ---
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
