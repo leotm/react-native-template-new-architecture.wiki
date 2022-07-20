@@ -47,8 +47,9 @@ Components
 - vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
 BE
+- all below w Cache Persistence
 - SWR ❌ Offline Caching no official support
-- RTK-Query ✔️ needs extra config
+- RTK-Query ✔️ needs extra config, Redux compat
 - Apollo Client ✔️
 - React Query ✔️ experimental, Offline Mutation Support
 
@@ -60,7 +61,9 @@ BE structure
 
 FE state
 - global if: themes, languages, ...
-- redux or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
+- redux ✔️ redux-persist w RN AsyncStorage support, RTK-Query compat
+- zustand ✔️ zustand/middleware persist
+- [etc](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
 Offline plan
 - BE/FE supports
