@@ -38,8 +38,8 @@ RN
 TS, ESLint
 
 React Navigation
+- public/private stack
 - bottom tabs
-- ...
 - or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
 Components
