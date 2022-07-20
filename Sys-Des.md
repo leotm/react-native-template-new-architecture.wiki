@@ -43,9 +43,8 @@ React Navigation
 - or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
 Components
-- implementing our design system
-- vanilla
-- https://github.com/leotm/react-native-template-new-architecture/wiki/UI
+- assumed: design system
+- vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
 BE
 - SWR ❌ Offline Caching no official support
