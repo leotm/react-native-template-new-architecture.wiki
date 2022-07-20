@@ -50,7 +50,7 @@ BE
 - SWR ❌ Offline Caching no official support
 - RTK-Query ✔️ needs extra config
 - Apollo Client ✔️
-- React Query ✔️ experimental
+- React Query ✔️ experimental, Offline Mutation Support
 
 BE structure
 - fetcher (axios)
