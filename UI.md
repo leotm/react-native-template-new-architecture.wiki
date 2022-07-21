@@ -40,6 +40,10 @@ _More downloads_
 
 > Mobile-1st, accessible components for RN & Web to build consistent UI
 
+> follows the design guidelines of Android and iOS and aims at unifying their API using conditional styling
+> suggests on adding more JSX and less props which makes it flexible
+> defines the styling in one place which can be ejected and overridden by the user
+
 https://github.com/GeekyAnts/NativeBase
 
 _More stars_
