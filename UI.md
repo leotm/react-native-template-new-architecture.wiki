@@ -41,8 +41,14 @@ _More downloads_
 > Mobile-1st, accessible components for RN & Web to build consistent UI
 
 > follows the design guidelines of Android and iOS and aims at unifying their API using conditional styling
+
 > suggests on adding more JSX and less props which makes it flexible
+
 > defines the styling in one place which can be ejected and overridden by the user
+
+> Building w RN from scratch is a tedious process with multiple steps such as adding styling, interactions, state management, responsiveness, accessibility, etc. We wanted to build and ship accessible, high-quality apps quickly.
+
+> Our inspirations include Material UI, Chakra UI, Ant Design, Braid Design System, Bootstrap, TailwindCSS & Flutter.
 
 https://github.com/GeekyAnts/NativeBase
 
