@@ -39,7 +39,9 @@ RN
 - hermes ❌
 - new arch ❌
 
-TS, ESLint
+Other
+- yarn workspaces ❌
+- TS, ESLint ✔️
 
 React Navigation
 - public/private stack
