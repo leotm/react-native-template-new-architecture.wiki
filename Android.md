@@ -59,6 +59,7 @@ gradle <command> -PreactNativeArchitectures=arm64-v8a
 
 * https://developer.android.com/ndk/downloads
 * https://developer.android.com/ndk/downloads#beta-downloads
+* M1: https://github.com/android/ndk/issues/1299
 
 # Emus
 
