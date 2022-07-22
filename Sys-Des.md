@@ -31,11 +31,11 @@ Extras
 
 ---
 
-2017 OpenSea
-May18 Revolut - Crypto
-2019 Fantastec - NFTs
-Feb21 OpenSea building Flow support
-Jan22 Fantastec on Flow
+- 2017 OpenSea
+- May18 Revolut - Crypto
+- 2019 Fantastec - NFTs
+- Feb21 OpenSea building Flow support
+- Jan22 Fantastec on Flow
 
 ---
 
