@@ -8,9 +8,9 @@ _CSS-in-JS_
 
 # Styled Components
 
+- verbose
 - no StyleSheets
 - no style props
-- verbose
 
 # Styled-System
 
