@@ -4,12 +4,13 @@ _CSS-in-JS_
 
 # RN StyleSheets
 
-- ...
+- StyleSheets
+- style props
 
 # Styled Components
 
 - verbose
-- <s>StyleSheets + style props</s> template lits
+- <s>StyleSheets, style props</s> template lits
 - props -> styles
 
 # Styled-System
