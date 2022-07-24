@@ -10,7 +10,7 @@ _CSS-in-JS_
 
 - verbose
 - StyleSheets + style props -> template lits
-- props
+- props -> styles
 
 # Styled-System
 
