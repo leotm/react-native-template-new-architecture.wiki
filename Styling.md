@@ -1,10 +1,15 @@
-# RN Stylesheets
+_CSS-in-JS_
+
+---
+
+# RN StyleSheets
 
 - ...
 
 # Styled Components
 
-- ...
+- StyleSheets ❌
+- style props ❌
 
 # Styled-System
 
