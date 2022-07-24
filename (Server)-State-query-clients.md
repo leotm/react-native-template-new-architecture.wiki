@@ -2,7 +2,7 @@ _React + Promise/REST/GraphQL_
 
 # Architecture
 
-- fetch data w e.g. fetch/Axios/Relay
+- [fetcher](https://github.com/leotm/react-native-template-new-architecture/wiki/Fetcher)
 - pagination
 - `loading: boolean`
 - onError `(error: Error) => { // handle }`
