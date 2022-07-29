@@ -43,3 +43,4 @@
 # More
 - [MobileNativeFoundation - discussion](https://github.com/MobileNativeFoundation/discussions/discussions/43)
 - [Infinite Red - Flutter vs RN](https://shift.infinite.red/flutter-is-better-than-react-native-fed10c92a768)
+- https://twitter.com/GergelyOrosz/status/1542020036587667457
