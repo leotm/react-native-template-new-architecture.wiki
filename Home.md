@@ -28,4 +28,6 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 > It does not matter how slowly you go so long as you do not stop
 
+> I only succeed when I help other people succeed. If I’m the only one to succeed, then I’m a failure
+
 > My most potent secret to productivity, satisfaction, and wellbeing: I sleep nine hours or more every night
