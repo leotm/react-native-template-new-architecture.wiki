@@ -38,4 +38,5 @@
 - JSConf
 - Kotlin Global Summit
 - iOS Global Summit
+- NDC London
 
