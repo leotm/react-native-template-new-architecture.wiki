@@ -23,15 +23,18 @@
 
 # Podcasts
 
-- ReWork
-- The Developers’ Bakery
-- ChangeLog
-- React Native Radio
-- React Round Up
-- PodRocket
+- [ReWork](https://www.rework.fm)
+- [The Developers’ Bakery](https://thebakery.dev/episodes)
+- [ChangeLog](https://changelog.com/podcast)
+- [React Native Radio](https://reactnativeradio.com/episodes)
+- [StaffEng](https://podcast.staffeng.com)
+- [React Round Up](https://open.spotify.com/show/3SV6RRWsJ1d6lDZDqREEdt)
+- [PodRocket](https://podrocket.logrocket.com)
 
 # Confs
 
 - RN EU
 - App.js
-- ...
+- Kotlin Global Summit
+- iOS Global Summit
+
