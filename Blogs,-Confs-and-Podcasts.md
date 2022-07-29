@@ -35,6 +35,7 @@
 
 - RN EU
 - App.js
+- JSConf
 - Kotlin Global Summit
 - iOS Global Summit
 
