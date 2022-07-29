@@ -33,7 +33,7 @@
 
 # Confs
 
-- RN EU
+- React Native EU
 - App.js
 - JSConf
 - Kotlin Global Summit
