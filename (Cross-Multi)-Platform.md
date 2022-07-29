@@ -44,3 +44,5 @@
 - [MobileNativeFoundation - discussion](https://github.com/MobileNativeFoundation/discussions/discussions/43)
 - [Infinite Red - Flutter vs RN](https://shift.infinite.red/flutter-is-better-than-react-native-fed10c92a768)
 - https://twitter.com/GergelyOrosz/status/1542020036587667457
+- https://appfigures.com/resources/this-week-in-apps/20210910?f=5
+- https://appfigures.com/resources/insights/20220729/3-is-react-native-still-a-hot-non-native-option-for-app-development
