@@ -29,7 +29,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * github
 * reactotron
-* `brew install react-native-cli` if/when `npx` issues
+* react-native-cli
 
 ---
 
@@ -40,3 +40,7 @@ _Default apple verification via safari with auto fingerprint bugged_
   - [8 Use Disk Utility to erase a Mac with Apple silicon](https://support.apple.com/en-us/HT212030)
     - [Erase all content and settings on Mac
 ](https://support.apple.com/en-gb/HT212749)
+
+---
+
+`npx clear-npx-cache` to clear `npx` cache troubles
