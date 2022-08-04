@@ -1,6 +1,7 @@
 # Environment
 
 https://reactnative.dev/docs/next/javascript-environment
+https://hermesengine.dev/docs/language-features
 
 # ES2022 / ES13
 
