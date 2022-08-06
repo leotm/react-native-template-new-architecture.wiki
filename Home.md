@@ -1,3 +1,5 @@
+:finnadie: canary :feelsgood: nightly :goberserk: exp :rage4: rc :rage3: alpha :rage2: beta :rage1: stable :hurtrealbad: 1337 :godmode:
+
 > The most important decision you make is to be in a good mood
 
 _Curation and history of cross-platform architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
