@@ -58,7 +58,6 @@ gradle <command> -PreactNativeArchitectures=arm64-v8a
 > For certain types of apps, this can help you reuse code libraries written in those languages
 
 * https://developer.android.com/ndk/downloads
-* https://developer.android.com/ndk/downloads#beta-downloads
 * M1: https://github.com/android/ndk/issues/1299
 
 # Emus
