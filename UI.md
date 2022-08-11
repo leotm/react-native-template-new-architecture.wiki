@@ -52,6 +52,8 @@ _More downloads_
 
 https://github.com/GeekyAnts/NativeBase
 
+https://twitter.com/nativebase/status/1556961633859436545
+
 _More stars_
 
 ## Styled Components
