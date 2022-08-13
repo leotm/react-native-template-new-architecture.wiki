@@ -200,6 +200,7 @@ const DeepChild = (props) => {
 - Redux devtools
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-zustand
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
+- React 18 ✔️
 
 ```tsx
 import React from 'react'
@@ -249,7 +250,9 @@ export default function App() {
 - if like Zustand
 - if wanna try to create new lib
 - code splitting
-- https://jotai.org/docs/basics/comparison
+- React 18 ✔️
+
+https://jotai.org/docs/basics/comparison
 
 # Recoil (20) bottom-up
 
@@ -272,6 +275,8 @@ https://github.com/dai-shi/use-context-selector
 ---
 
 # XState/fsm (19)
+
+- React 18 ✔️
 
 https://github.com/statelyai/xstate/tree/main/packages/xstate-fsm
 
