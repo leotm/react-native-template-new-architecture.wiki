@@ -12,6 +12,10 @@
 
 > x-plat layout engine implementing Flexbox
 
+[FlexLayout](https://cocoapods.org/pods/FlexLayout)
+
+> ...adds a nice Swift interface to the highly optimized facebook/yoga flexbox implementation. Concise, intuitive & chainable syntax
+
 🔥 [FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)
 
 > more compliant flexbox behavior, consistent w web
