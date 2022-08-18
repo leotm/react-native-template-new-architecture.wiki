@@ -146,3 +146,8 @@ _Pro includes more formats/styles_
 
 [Support for Jetpack Compose](https://github.com/react-native-community/discussions-and-proposals/issues/446)
 
+## iOS
+
+[Yoga](https://github.com/facebook/react-native/tree/main/ReactCommon/yoga)
+
+[FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)
