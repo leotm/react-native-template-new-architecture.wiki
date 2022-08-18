@@ -137,3 +137,12 @@ _Pro includes more formats/styles_
 
 - [Text] https://www.fastemoji.com
 - [PNG cliparts] https://www.hiclipart.com
+
+---
+
+# Native
+
+## Android
+
+[Support for Jetpack Compose](https://github.com/react-native-community/discussions-and-proposals/issues/446)
+
