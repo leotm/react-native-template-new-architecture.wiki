@@ -4,7 +4,7 @@
 
 🔥 [Jetpack Compose](https://github.com/react-native-community/discussions-and-proposals/issues/446)
 
-> Android’s modern toolkit for building native UI... simplifies/accelerates UI dev... less code, powerful tools, and intuitive Kotlin APIs
+> Android’s modern toolkit for building native UI... simplifies/accelerates UI dev... less code, powerful tools, intuitive Kotlin APIs
 
 ## iOS
 
