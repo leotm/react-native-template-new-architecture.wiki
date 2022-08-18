@@ -146,8 +146,14 @@ _Pro includes more formats/styles_
 
 🔥 [Jetpack Compose](https://github.com/react-native-community/discussions-and-proposals/issues/446)
 
+> Android’s modern toolkit for building native UI. It simplifies and accelerates UI development on Android. Quickly bring your app to life with less code, powerful tools, and intuitive Kotlin APIs.
+
 ## iOS
 
 [Yoga](https://github.com/facebook/react-native/tree/main/ReactCommon/yoga)
 
+> x-plat layout engine which implements Flexbox
+
 🔥 [FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)
+
+> more compliant flexbox behavior, consistent with web.
