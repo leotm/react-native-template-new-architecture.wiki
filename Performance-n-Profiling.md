@@ -26,6 +26,8 @@ _App: `__DEV__` off - Release perf optimisations on_
 - Jun22: https://github.com/Shopify/react-native-performance
 - July22: https://github.com/callstack/reassure
 
+mobile.dev
+
 ---
 
 https://www.notion.so/The-React-Native-Performance-Compendium-21d58f64292e4074afb73a10f760f303
