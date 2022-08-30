@@ -26,6 +26,8 @@ _App: `__DEV__` off - Release perf optimisations on_
 - Jun22: https://github.com/Shopify/react-native-performance
 - July22: https://github.com/callstack/reassure
 
+# Integrations (paid)
+
 mobile.dev
 
 ---
