@@ -35,3 +35,5 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 > I only succeed when I help other people succeed. If I’m the only one to succeed, then I’m a failure
 
 > My most potent secret to productivity, satisfaction, and wellbeing: I sleep nine hours or more every night
+
+[The React Native Community Map](https://lifeiswhat.notion.site/The-React-Native-Community-Map-07f3221c294d4c8ab65a13cf1dee6901)
