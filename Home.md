@@ -22,6 +22,8 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 [![20220224112935_1](https://user-images.githubusercontent.com/1881059/157678140-96387834-5a84-4545-97a8-35f9fbdf0356.jpg)](https://www.youtube.com/watch?v=9bgFpss0YFE)
 
+> Developers, developers, developers, developers
+
 [![the end](https://user-images.githubusercontent.com/1881059/140994548-7a9f088a-d169-4d95-83f3-89941ae267cb.PNG)](https://youtu.be/KN0K58EfJSg)
 
 ⚠️
