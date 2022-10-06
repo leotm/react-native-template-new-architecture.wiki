@@ -12,7 +12,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
 * android-platform-tools
-* android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, adb devices
+* android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
