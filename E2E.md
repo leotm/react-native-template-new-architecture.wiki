@@ -17,7 +17,7 @@ _Provides [WebDriver](https://www.w3.org/TR/webdriver/)-based automation possibi
 
 _‼️ Major documentation revision in progress_
 
-# Maestro
+# Maestro (Jul2022)
 
 > Painless Mobile UI Automation
 
