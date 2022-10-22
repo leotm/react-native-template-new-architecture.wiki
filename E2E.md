@@ -15,6 +15,8 @@ https://github.com/wix/Detox
 
 > Painless Mobile UI Automation
 
+https://github.com/mobile-dev-inc/maestro
+
 ---
 
 ## Native
