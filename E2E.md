@@ -11,7 +11,7 @@ _Official RN support_
 > Automation for iOS/Android/Windows
 
 - https://github.com/appium/appium
-- https://github.com/appium/VodQAReactNative
+- https://github.com/appium/VodQAReactNative Nov2016-Sep2020
 
 # Maestro
 
