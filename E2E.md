@@ -19,6 +19,8 @@ _Official RN support_
 
 https://github.com/mobile-dev-inc/maestro
 
+Maestro relies on accessibility info
+
 ---
 
 ## Native
