@@ -7,3 +7,14 @@ https://github.com/wix/Detox
 # Appium
 
 > Automation for iOS/Android/Windows
+
+# Maestro
+
+> Painless Mobile UI Automation
+
+---
+
+## Native
+
+- Android: Espresso
+- iOS: UiAutomator / XCTest
