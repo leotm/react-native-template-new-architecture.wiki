@@ -4,6 +4,8 @@
 
 https://github.com/wix/Detox
 
+_Official RN support_
+
 # Appium
 
 > Automation for iOS/Android/Windows
