@@ -13,9 +13,9 @@ _Official RN support_
 - https://github.com/appium/appium
 - https://github.com/appium/VodQAReactNative Nov2016-Sep2020
 
-Provides [WebDriver](https://www.w3.org/TR/webdriver/)-based automation possibilities
+_Provides [WebDriver](https://www.w3.org/TR/webdriver/)-based automation possibilities_
 
-‼️ Major documentation revision in progress
+_‼️ Major documentation revision in progress_
 
 # Maestro
 
