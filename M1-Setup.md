@@ -47,4 +47,4 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 `adb reverse tcp:8081 tcp:8081` (Metro<->Android)
 
-`brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` keep UTD
+`brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` 🔥
