@@ -43,6 +43,8 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 ---
 
-`npx clear-npx-cache` to clear `npx` cache troubles
+`npx clear-npx-cache` 🔫 cache
 
-Connect Metro: `adb reverse tcp:8081 tcp:8081`
+`adb reverse tcp:8081 tcp:8081` (Metro<->Android)
+
+`brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` keep UTD
