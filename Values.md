@@ -12,4 +12,4 @@
 
 _move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
-https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073
+[The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
