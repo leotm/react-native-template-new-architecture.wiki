@@ -25,7 +25,7 @@ https://github.com/mobile-dev-inc/maestro
 
 Maestro relies on accessibility info
 
-Sponsored/suppoort? by Mobile.dev
+Promoted by [mobile.dev](https://www.mobile.dev/)
 
 ---
 
