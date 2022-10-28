@@ -1,12 +1,15 @@
-_Principles_
+[Life Principles](https://www.principles.com/principles/418eaeca-564f-41e8-bd90-8e0d042f28d5/#table-of-contents)
 
 - team first
-- product minded engineers
 - ownership / accountability
 - transparency / truth / [willingness to look stupid](https://danluu.com/look-stupid)
-- open minded
-- data-driven decisions (yup: analytics, error/perf monitoring, etc)
-- move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes
+- decisions
+  - data-driven
+  - decision tables
 - async autonomy
+- open minded
+- product minded
+
+_move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
 https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073
