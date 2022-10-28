@@ -7,8 +7,8 @@
   - data-driven
   - decision tables
 - async autonomy
-- open minded
-- product minded
+- open-minded
+- product-minded
 
 _move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
