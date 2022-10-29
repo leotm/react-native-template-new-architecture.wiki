@@ -32,7 +32,7 @@ https://v5.reactrouter.com/native/guides/quick-start
 
 https://github.com/remix-run/react-router/tree/main/packages/react-router-native
 
-# [grahammendick/navigation](https://github.com/grahammendick/navigation)
+# [Navigation](https://github.com/grahammendick/navigation)
 
 > Scene-Based Navigation for React and React Native
 
