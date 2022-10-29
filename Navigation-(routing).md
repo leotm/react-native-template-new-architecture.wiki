@@ -1,12 +1,12 @@
-# RN
-
-- no default [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/Navigator) like web
+_RN has no default [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/Navigator) like web_
 
 # React Navigation
 
 > If you are getting started with navigation, you will probably want to use [React Navigation](https://reactnavigation.org). React Navigation provides a straightforward navigation solution, with the ability to present common stack navigation and tabbed navigation patterns on both Android and iOS.
 
 [react-native-router-flux](https://github.com/aksonov/react-native-router-flux): this library is based on React Navigation but provides you with a different API to interact with it.
+
+[react-native-navigation](https://github.com/wix/react-native-navigation): uses the underlying native APIs on iOS and Android, similar to [createNativeStackNavigator](https://reactnavigation.org/docs/native-stack-navigator). This is a popular alternative to React Navigation and may be a better fit for you if you are trying to integrate React Native into an existing large native app.
 
 ## React Navigation 6.x, freshly baked out the oven
 
