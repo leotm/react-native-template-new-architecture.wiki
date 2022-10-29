@@ -5,8 +5,9 @@
 - network downtime/rtt be/fe
 - ci/cd e2e screens/vids
 - issues(regressions)/PRs/commits
-- PM (BC hillchart)
 - analytics during payment, receipt info
+- PM (BC hillchart)
+  - NB: [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
 
 # Tools
 
