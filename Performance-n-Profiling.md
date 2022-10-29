@@ -2,7 +2,7 @@
 - release: adopt, health (crash-free sessions), handled/unhandled, issues (errors)
 - kno: device/sourcemaps/breadcrumbs
 - fps (js/native), ram (js/native/leaks), nested views (cached)
-- network downtime/rtt be/fe
+- network downtime/rtt e2e (be<->fe)
 - ci/cd e2e screens/vids
 - issues(regressions)/PRs/commits
 - analytics during payment, receipt info
