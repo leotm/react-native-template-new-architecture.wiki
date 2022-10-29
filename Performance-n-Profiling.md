@@ -5,7 +5,6 @@
 - network downtime/rtt e2e (be<->fe)
 - ci/cd e2e screens/vids
 - issues(regressions)/PRs/commits
-- analytics during payment, receipt info
 - [hill chart](https://basecamp.com/features/hill-charts)
   - NB: [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
 
