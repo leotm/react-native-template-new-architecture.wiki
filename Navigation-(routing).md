@@ -24,7 +24,7 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 - Feb20 React Navigation 5 (community/fb/expo) dynamic API, component-based, hard migration
 -    21 React Navigation 6, screen props, @react-navigation/elements for any app, easier transitions, easier headers, transparent modals, easier nav from outside components (redux), flat nav tree for less nesting (TS, perf, etc), Stack.Group (config, not fragments, good perf, no nesting), renders header by default, Native navigation - native primitives (perf), some default type checking, declare root type (declaration merging), Flipper - React Navigation (Redux Devtools not flexible) and not using Chrome Debugger, migration guide (breaking changes, deprecations, mix v5/v6 pkgs), GitHub Discussions
 
-[Example repo](https://github.com/react-navigation/react-navigation/tree/main/example)
+[Example](https://github.com/react-navigation/react-navigation/tree/main/example)
 
 # React Router Native
 
