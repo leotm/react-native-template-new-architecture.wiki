@@ -26,11 +26,9 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 
 [Example](https://github.com/react-navigation/react-navigation/tree/main/example)
 
-# React Router Native
+# [React Router Native](https://github.com/remix-run/react-router/tree/main/packages/react-router-native)
 
 [Quick Start](https://v5.reactrouter.com/native/guides/quick-start)
-
-https://github.com/remix-run/react-router/tree/main/packages/react-router-native
 
 # [Navigation](https://github.com/grahammendick/navigation)
 
