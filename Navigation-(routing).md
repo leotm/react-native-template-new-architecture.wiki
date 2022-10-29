@@ -17,7 +17,7 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 - Jan15 NavigatorIOS, native, smooth, limited styling
 - Mar15 (RN Android launch) Navigator, JS, customisable
 - Feb16 NavigationExperimental (fb), low level, customisable, hard
-- Mar16 React Native Navigation (Wix), screens separate registered upfront, JS + some native, not everything pos
+- Mar16 [React Native Navigation (Wix)](https://github.com/wix/react-native-navigation), screens separate registered upfront, JS + some native, not everything pos
 - Jun16 <s>[Ex-Navigation (Expo)](https://github.com/expo/ex-navigation)</s> JS, tabs/drawer/etc, customisable
 - Sep16 <s>[Native Navigation (airbnb) beta](https://github.com/airbnb/native-navigation)</s> Easier brownfield integration, screens registered upfront
 - Jan17 React Navigation 4 (community/fb/expo) JS, customisable, screens static API
