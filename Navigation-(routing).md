@@ -6,7 +6,7 @@
 
 > If you are getting started with navigation, you will probably want to use [React Navigation](https://reactnavigation.org). React Navigation provides a straightforward navigation solution, with the ability to present common stack navigation and tabbed navigation patterns on both Android and iOS.
 
-https://reactnavigation.org/blog
+[react-native-router-flux](https://github.com/aksonov/react-native-router-flux): this library is based on React Navigation but provides you with a different API to interact with it.
 
 ## React Navigation 6.x, freshly baked out the oven
 
