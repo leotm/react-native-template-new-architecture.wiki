@@ -38,8 +38,6 @@ https://github.com/remix-run/react-router/tree/main/packages/react-router-native
 
 > Scene-Based Navigation for React and React Native
 
-# <s>React Nonav</s>
+# <s>[React Nonav](https://github.com/tpucci/react-nonav)</s>
 
 > Experimental React Native declarative navigation
-
-https://github.com/tpucci/react-nonav
