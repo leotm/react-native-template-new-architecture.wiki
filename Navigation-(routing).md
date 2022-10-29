@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s
 - Mar15 (RN Android launch) Navigator, JS, customisable
 - Feb16 NavigationExperimental (fb), low level, customisable, hard
 - Mar16 React Native Navigation (Wix), screens separate registered upfront, JS + some native, not everything pos
-- Jun16 ExNavigation (Expo) JS, tabs/drawer/etc, customisable
+- Jun16 [Ex-Navigation (Expo)](https://github.com/expo/ex-navigation) JS, tabs/drawer/etc, customisable
 - Sep16 [Native Navigation (airbnb)](https://github.com/airbnb/native-navigation) Easier brownfield integration, screens registered upfront
 - Jan17 React Navigation 4 (community/fb/expo) JS, customisable, screens static API
 - Feb20 React Navigation 5 (community/fb/expo) dynamic API, component-based, hard migration
