@@ -28,6 +28,8 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 
 # [React Router Native](https://github.com/remix-run/react-router/tree/main/packages/react-router-native)
 
+> Declarative routing for React
+
 [Quick Start](https://v5.reactrouter.com/native/guides/quick-start)
 
 # [Navigation](https://github.com/grahammendick/navigation)
