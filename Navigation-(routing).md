@@ -4,13 +4,11 @@ _RN has no default [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/
 
 > If you are getting started with navigation, you will probably want to use [React Navigation](https://reactnavigation.org). React Navigation provides a straightforward navigation solution, with the ability to present common stack navigation and tabbed navigation patterns on both Android and iOS.
 
-[react-native-router-flux](https://github.com/aksonov/react-native-router-flux): this library is based on React Navigation but provides you with a different API to interact with it.
+_[react-native-router-flux](https://github.com/aksonov/react-native-router-flux): this library is based on React Navigation but provides you with a different API to interact with it._
 
-[react-native-navigation](https://github.com/wix/react-native-navigation): uses the underlying native APIs on iOS and Android, similar to [createNativeStackNavigator](https://reactnavigation.org/docs/native-stack-navigator). This is a popular alternative to React Navigation and may be a better fit for you if you are trying to integrate React Native into an existing large native app.
+_[react-native-navigation](https://github.com/wix/react-native-navigation): uses the underlying native APIs on iOS and Android, similar to [createNativeStackNavigator](https://reactnavigation.org/docs/native-stack-navigator). This is a popular alternative to React Navigation and may be a better fit for you if you are trying to integrate React Native into an existing large native app._
 
-## React Navigation 6.x, freshly baked out the oven
-
-https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s
+[React Navigation 6.x, freshly baked out the oven](https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s)
 
 - Jan15 NavigatorIOS, native, smooth, limited styling
 - Mar15 (RN Android launch) Navigator, JS, customisable
@@ -22,9 +20,7 @@ https://www.youtube.com/watch?v=xKOkILSLs0Q&t=10210s
 - Feb20 React Navigation 5 (community/fb/expo) dynamic API, component-based, hard migration
 -    21 React Navigation 6, screen props, @react-navigation/elements for any app, easier transitions, easier headers, transparent modals, easier nav from outside components (redux), flat nav tree for less nesting (TS, perf, etc), Stack.Group (config, not fragments, good perf, no nesting), renders header by default, Native navigation - native primitives (perf), some default type checking, declare root type (declaration merging), Flipper - React Navigation (Redux Devtools not flexible) and not using Chrome Debugger, migration guide (breaking changes, deprecations, mix v5/v6 pkgs), GitHub Discussions
 
-## Example
-
-https://github.com/react-navigation/react-navigation/tree/main/example
+[Example repo](https://github.com/react-navigation/react-navigation/tree/main/example)
 
 # React Native Navigation
 
