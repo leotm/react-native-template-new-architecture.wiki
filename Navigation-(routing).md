@@ -1,6 +1,6 @@
 # RN
 
-- no default [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/Navigator) like web browser
+- no default [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/Navigator) like web
 
 # React Navigation
 
