@@ -17,7 +17,7 @@
 - UI regressions (react-native-owl, Reg Suit, Loki, Jest snapshots)
 - cov: `<target>`%
 
-# Test data
+# Test reports
 
 - screens (Loki, Detox)
 - vids (Detox)
