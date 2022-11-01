@@ -42,7 +42,7 @@ _Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.m
 
 > ...adds a nice Swift interface to the highly optimized facebook/yoga flexbox implementation. Concise, intuitive & chainable syntax
 
-🔥 [FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)
+🔥 <s>[FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)</s>
 
 > more compliant flexbox behavior, consistent w web
 
