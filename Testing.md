@@ -33,4 +33,4 @@
 ---
 
 - https://reactnative.dev/docs/testing-overview
-- https://github.com/facebook/react-native/wiki/Tests
+- https://reactnative.dev/contributing/how-to-run-and-write-tests
