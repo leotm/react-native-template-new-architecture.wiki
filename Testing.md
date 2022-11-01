@@ -15,7 +15,7 @@
 - components ([RNTL](https://github.com/vanGalilea/react-native-testing))
 - units (Jest, Mocha, Chai)
 - UI regressions (react-native-owl, Reg Suit, Loki, Jest snapshots)
-- cov: x%
+- cov: <target>%
 
 # Test data
 
