@@ -22,6 +22,8 @@
 - screens (Loki, Detox)
 - vids (Detox)
 - cov map +/-
+- Maestro: mobile.dev
+- Appium?
 
 # Compat
 
