@@ -4,7 +4,7 @@
 - rules (ESLint > Lint Staged)
 - format (Prettier)
 - enforce: Git hooks (Husky)
-- coverage: 100%
+- cov: 100%
   - 1 error = fail
   - warnings = pass
   - ignored: -cov
