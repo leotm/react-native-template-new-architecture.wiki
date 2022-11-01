@@ -24,7 +24,8 @@
 ## Yarn selective (yarn.lock)
 
 ```sh
-yarn set resolution immer@npm:1.10.0 ^9.0.6
+yarn why <dep>
+yarn set resolution immer@npm:^1.10.0 <resolution>
 ```
 
 - strict 1 to 1
