@@ -32,5 +32,5 @@
 
 ---
 
-- https://reactnative.dev/docs/testing-overview
+- [Testing overview](https://reactnative.dev/docs/next/testing-overview)
 - https://reactnative.dev/contributing/how-to-run-and-write-tests
