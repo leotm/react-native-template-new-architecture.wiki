@@ -16,7 +16,7 @@
 - units (Jest, Mocha, Chai)
 - UI regressions (react-native-owl, Reg Suit, Loki, Jest snapshots)
 - cov: `<target>`%
-  - CLI incl. for checking locally?
+  - CLI included for checking locally?
 
 # Test reports
 
