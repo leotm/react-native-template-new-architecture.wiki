@@ -3,8 +3,12 @@
 - types (TypeScript)
 - rules (ESLint > Lint Staged)
 - formatting (Prettier)
+- enforce: Git hooks (Husky)
 
-_Git hooks (Husky)_
+Coverage: 100%
+- 1 error = fail
+- warnings = pass
+- ignored: decreased cov
 
 # Tests
 
