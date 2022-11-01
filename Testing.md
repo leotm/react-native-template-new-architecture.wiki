@@ -20,7 +20,7 @@
 # Test reports
 
 - screens (Loki, Detox)
-- vids (Detox)
+- vids (Detox, scrcpy)
 - cov map +/-
 - Maestro: mobile.dev
 - Appium?
