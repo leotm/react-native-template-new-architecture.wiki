@@ -18,7 +18,7 @@
 - cov: `<target>`%
   - CLI included for checking locally?
 
-# Test reports
+# Reporting
 
 - screens (Loki, Detox)
 - vids (Detox, scrcpy)
