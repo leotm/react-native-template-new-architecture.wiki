@@ -1,6 +1,6 @@
 # Static Analysis
 
-- types (TypeScript / Flow)
+- types (TypeScript, Flow)
 - rules (ESLint > Lint Staged)
 - formatting (Prettier)
 - enforce: Git hooks (Husky)
