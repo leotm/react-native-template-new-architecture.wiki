@@ -1,8 +1,8 @@
 # Static Analysis
 
-- types (TypeScript, Flow)
+- type (TypeScript, Flow)
 - rules (ESLint > Lint Staged)
-- formatting (Prettier)
+- format (Prettier)
 - enforce: Git hooks (Husky)
 - coverage: 100%
   - 1 error = fail
