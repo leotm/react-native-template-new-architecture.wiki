@@ -150,6 +150,10 @@ https://github.com/ant-design/ant-design-mobile-rn
 
 https://github.com/oblador/react-native-vector-icons
 
+## SVG (new arch)
+
+https://github.com/software-mansion/react-native-svg
+
 ## Font Awesome Free/Pro
 
 _Pro includes more formats/styles_
