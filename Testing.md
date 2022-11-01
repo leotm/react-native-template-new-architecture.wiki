@@ -21,6 +21,7 @@
 
 - screens (Loki, Detox)
 - vids (Detox)
+- cov map
 
 # Compat
 
