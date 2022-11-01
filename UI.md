@@ -1,3 +1,26 @@
+# Components
+
+## Storybook for React Native
+
+> 📓 The UI component explorer. Develop, document, & test...!
+
+> 📓 Storybook for React Native!
+
+https://github.com/storybookjs/react-native
+
+### Component Story Format 3.0
+
+https://storybook.js.org/blog/component-story-format-3-0/
+https://github.com/storybookjs/storybook/discussions/15500
+
+### v5 -> v6
+
+_Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.md_
+
+<img width="1028" alt="Screenshot 2022-02-02 at 15 11 15" src="https://user-images.githubusercontent.com/1881059/153635855-d0dc30f7-5fc7-4ff1-929d-6110fececb94.png">
+
+---
+
 # Native
 
 ## Android
@@ -19,19 +42,6 @@
 🔥 [FlexLayout](https://github.com/react-native-community/discussions-and-proposals/discussions/499)
 
 > more compliant flexbox behavior, consistent w web
-
-
-# UI Exploration
-
-## Storybook
-
-https://github.com/storybookjs/react-native
-
-> 📓 The UI component explorer. Develop, document, & test...!
-
-_Upgrading: https://github.com/storybookjs/react-native/blob/next-6.0/v6README.md_
-
-<img width="1028" alt="Screenshot 2022-02-02 at 15 11 15" src="https://user-images.githubusercontent.com/1881059/153635855-d0dc30f7-5fc7-4ff1-929d-6110fececb94.png">
 
 ---
 
