@@ -12,7 +12,7 @@ _C++ State update skip (React) renders_
 + [React Native New Architecture Working Group](https://github.com/reactwg/react-native-new-architecture)
 
 - [Blog](https://reactnative.dev/blog)
-- [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlin](https://github.com/facebook/react-native-website/issues/3018))
+- [New Architecture](https://reactnative.dev/docs/next/new-architecture-intro) ([Kotlinization](https://github.com/facebook/react-native-website/issues/3018))
 - [Architecture Overview](https://reactnative.dev/architecture/overview) (rendering w Fabric)
 
 + [RNNewArchitectureApp](https://github.com/react-native-community/RNNewArchitectureApp)
