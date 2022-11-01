@@ -5,8 +5,8 @@
 - format (Prettier)
 - enforce: Git hooks (Husky)
 - cov: 100%
-  - 1 error = fail
-  - warnings = pass
+  - 1 error: fail
+  - warnings: pass
   - ignored: -cov
 
 # Tests
