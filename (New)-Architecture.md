@@ -1,5 +1,7 @@
 ![medium.com/@Kelset/the-react-native-re-architecture-ab7219850d4f](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
+> 2022 is going to be the year of the New Architecture in open source
+
 Processes (single-threaded)
 - UI (main): mount host (native) views
 - JS: logic -> render: React Elements (tree) -> React Shadow Nodes (C++) tree
