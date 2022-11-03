@@ -33,7 +33,7 @@
 
 # Confs
 
-- React Native EU
+- [React Native EU](https://www.react-native.eu/)
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit)
 - App.js
 - JSConf
