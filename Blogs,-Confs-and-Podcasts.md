@@ -34,6 +34,7 @@
 # Confs
 
 - React Native EU
+- [Mobile DevOps Summit](https://www.mobiledevops.io/summit)
 - App.js
 - JSConf
 - Kotlin Global Summit
