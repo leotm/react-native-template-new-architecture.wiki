@@ -10,7 +10,7 @@
 
 # Blogs
 
-- https://seths.blog
+- [Seth's Blog](https://seths.blog)
 
 + https://m.signalvnoise.com/category/greatest-hits
 + https://world.hey.com/dhh, https://world.hey.com/jason
