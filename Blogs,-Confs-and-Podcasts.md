@@ -23,11 +23,11 @@
 
 # Podcasts
 
-- [ReWork](https://www.rework.fm)
-- [The Developers’ Bakery](https://thebakery.dev/episodes)
-- [ChangeLog](https://changelog.com/podcast)
+- [<s>StaffEng</s>](https://podcast.staffeng.com)
 - [React Native Radio](https://reactnativeradio.com/episodes)
-- [StaffEng](https://podcast.staffeng.com)
+- [The Developers’ Bakery](https://thebakery.dev/episodes)
+- [ReWork](https://www.rework.fm)
+- [ChangeLog](https://changelog.com/podcast)
 - [React Round Up](https://open.spotify.com/show/3SV6RRWsJ1d6lDZDqREEdt)
 - [PodRocket](https://podrocket.logrocket.com)
 
