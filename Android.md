@@ -104,7 +104,7 @@ java --version
 
 _[Which version of JDK should I use? (whichjdk.com)](https://news.ycombinator.com/item?id=28820601)_
 
-## Any aarch64 JDK v11-18 (unofficial, [~x2 faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930))
+## Any aarch64 JDK v11+ (unofficial, [~x2 faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930))
 
 <details>
 <summary>Set</summary>
