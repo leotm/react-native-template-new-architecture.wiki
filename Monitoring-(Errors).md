@@ -12,7 +12,9 @@ https://github.com/bugsnag/bugsnag-js
 
 https://github.com/getsentry/sentry-react-native
 
-July2022 [Introducing Mobile Screenshots and Suspect Commits](https://blog.sentry.io/2022/07/07/introducing-mobile-screenshots-and-suspect-commits/)
+Jun2022 RN Performance
+
+Jul2022 [Introducing Mobile Screenshots and Suspect Commits](https://blog.sentry.io/2022/07/07/introducing-mobile-screenshots-and-suspect-commits/)
 
 Nov13 [The Story of Sentry](https://blog.sentry.io/2013/11/10/the-story-of-sentry/)
 
