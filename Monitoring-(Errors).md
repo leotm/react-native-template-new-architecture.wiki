@@ -2,15 +2,17 @@
 - [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance-n-Profiling)
 - (Analytics)
 
-# Sentry
-
-https://github.com/getsentry/sentry-react-native
-
-# Bugsnag
+# Bugsnag (Oct2016)
 
 <s>https://github.com/bugsnag/bugsnag-react-native</s>
 
 https://github.com/bugsnag/bugsnag-js
+
+# Sentry (Mar2017)
+
+https://github.com/getsentry/sentry-react-native
+
+July2022 [Introducing Mobile Screenshots and Suspect Commits](https://blog.sentry.io/2022/07/07/introducing-mobile-screenshots-and-suspect-commits/)
 
 ---
 
