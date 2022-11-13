@@ -8,7 +8,7 @@
 
 https://github.com/bugsnag/bugsnag-js
 
-# Sentry RN (Mar2017)
+# Sentry RN ([Mar2017](https://blog.sentry.io/2017/03/14/react-native/))
 
 https://github.com/getsentry/sentry-react-native
 
