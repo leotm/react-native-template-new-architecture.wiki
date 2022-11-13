@@ -2,13 +2,13 @@
 - [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance-n-Profiling)
 - (Analytics)
 
-# Bugsnag (Oct2016)
+# Bugsnag RN (Oct2016)
 
 <s>https://github.com/bugsnag/bugsnag-react-native</s>
 
 https://github.com/bugsnag/bugsnag-js
 
-# Sentry (Mar2017)
+# Sentry RN (Mar2017)
 
 https://github.com/getsentry/sentry-react-native
 
