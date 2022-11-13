@@ -27,6 +27,8 @@ Maestro relies on accessibility info
 
 Promoted by [mobile.dev](https://www.mobile.dev/)
 
+Nov2022 [Maestro Cloud](https://blog.mobile.dev/introducing-maestro-cloud-4233d58852fb)
+
 ---
 
 ## Native
