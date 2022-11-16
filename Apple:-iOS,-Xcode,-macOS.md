@@ -12,7 +12,7 @@ https://beta.apple.com/sp/download/1013338
 
 https://beta.apple.com/sp/betaprogram/guide#macos
 
-# iOS beta
+# iOS beta/rc
 
 https://beta.apple.com/sp/betaprogram/guide#ios
 
