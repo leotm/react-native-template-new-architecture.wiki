@@ -1,4 +1,4 @@
-⚠️ _Disclaimer: [Artistic](https://www.reddit.com/r/MacOSBeta/comments/qwcbq6/this_is_really_bad_bug/)_ Beta bugs ⚠️
+⚠️ _Disclaimer: [Artistic](https://www.reddit.com/r/MacOSBeta/comments/qwcbq6/this_is_really_bad_bug/)_ 🐛s ⚠️
 
 ---
 
