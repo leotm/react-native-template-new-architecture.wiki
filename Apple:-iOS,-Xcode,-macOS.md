@@ -32,7 +32,15 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 
 ## xcodebuild
 
+```sh
+xcodebuild -workspace <MyApp>.xcworkspace -configuration <Debug/Release> -scheme <MyApp> -destination id=<id>
+```
+
 ## xcrun
+
+```sh
+xcrun simctl ui booted appearance dark
+```
 
 ## xctrace
 
