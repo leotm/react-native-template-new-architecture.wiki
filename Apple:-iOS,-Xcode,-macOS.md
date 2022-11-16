@@ -44,6 +44,12 @@ _On destination device, codesign forced w signing identity `-`_
 xcrun simctl ui booted appearance dark
 ```
 
+## sim X
+
+```sh
+--simulator='iPhone SE (3rd generation)'
+```
+
 ## xctrace
 
 ## (ios-deploy)
