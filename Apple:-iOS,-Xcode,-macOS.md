@@ -42,8 +42,12 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 
 ---
 
-# Common
+## 🐛 Upgrading -50
 
 ![-50](https://user-images.githubusercontent.com/1881059/152799680-1dbb2232-e8cf-4898-87ec-664c29119174.png)
 
 "Your request could not be completed because of an error. Try again later." (VPN)
+
+## 🐛 CL Tools
+
+<img width="734" alt="Screenshot 2022-11-08 at 12 42 02" src="https://user-images.githubusercontent.com/1881059/202173072-292cb432-90ac-444e-a435-32470221dbf8.png">
