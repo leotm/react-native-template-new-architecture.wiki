@@ -36,8 +36,7 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 xcodebuild -workspace <MyApp>.xcworkspace -configuration <Debug/Release> -scheme <MyApp> -destination id=<id>
 ```
 
-- Destination device: self-signed
-- Forced codesign w signing identity `-`
+_If destination device, codesign forced w signing identity `-`_
 
 ## xcrun
 
