@@ -25,3 +25,7 @@ https://blog.nrwl.io
 # Dooboo
 
 https://github.com/dooboolab/dooboo-cli
+
+# Charm
+
+CLI eye candy
