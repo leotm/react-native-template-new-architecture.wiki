@@ -9,6 +9,6 @@
 - [Adopting Concurrent Mode (Experimental)](https://reactjs.org/docs/concurrent-mode-adoption.html)
 - [Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)
 
-_[react-lifecycle-methods-diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
+_[React Lifecycle Methods diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
 
 _[Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration)_
