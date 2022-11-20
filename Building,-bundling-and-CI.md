@@ -16,6 +16,7 @@
 * Feb16: Please - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
 * Apr18: Metro (Meta) - RN JS bundler (customise w rnx-kit)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
+* Nov20: ESBuild - extremely fast JS/CSS bundler/minifier
 * Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: Re.Pack (Haul, Webpack-based) - RN builder
 * 🚧: [swcpack](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
