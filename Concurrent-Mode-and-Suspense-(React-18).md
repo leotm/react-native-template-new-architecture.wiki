@@ -10,6 +10,4 @@
 - [Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)
 + [Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration)
 
----
-
-Reminder: [react-lifecycle-methods-diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+_[react-lifecycle-methods-diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
