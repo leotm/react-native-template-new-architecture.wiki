@@ -7,6 +7,8 @@
 
 https://retyui.github.io/react-native-compat-table/
 
+---
+
 # ES2022 / ES13
 
 https://tc39.es/ecma262
