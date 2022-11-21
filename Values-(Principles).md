@@ -1,6 +1,6 @@
 [Life Principles](https://www.principles.com/principles/418eaeca-564f-41e8-bd90-8e0d042f28d5/#table-of-contents)
 
-- team first
+- team
 - ownership / accountability
 - transparency / truth
   - a lack of transparency results in distrust and a deep sense of insecurity
