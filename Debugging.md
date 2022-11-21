@@ -6,7 +6,7 @@ yarn
 yarn setup
 ```
 
-> nearly a re-clone
+> a github clone
 
 # Flipper
 
