@@ -17,6 +17,6 @@
 - creativity
   - logic will get you from A to Z, imagination will get you everywhere
 
-_move fast, with stable infra/abstractions, tolerate few bugs, cleanup old processes_
+_move fast, w stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
 [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
