@@ -3,19 +3,19 @@
 - team
 - ownership / accountability
 - transparency / truth
-  - a lack of transparency results in distrust and a deep sense of insecurity
+  - _a lack of transparency results in distrust and a deep sense of insecurity_
 - [willingness to look stupid](https://danluu.com/look-stupid)
-  - being ignorant is not so much a shame, as being unwilling to learn
-  - I am the wisest man alive, for I know one thing, and that is that I know nothing
+  - _being ignorant is not so much a shame, as being unwilling to learn_
+  - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
 - decisions
   - data-driven
   - decision tables
 - async autonomy
 - open-minded
-  - the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it
+  - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
 - product-minded
 - creativity
-  - logic will get you from A to Z, imagination will get you everywhere
+  - _logic will get you from A to Z, imagination will get you everywhere_
 
 _move fast, w stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
