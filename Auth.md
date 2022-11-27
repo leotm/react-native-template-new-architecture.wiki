@@ -1,6 +1,6 @@
 # Auth
 
-https://docs.expo.dev/versions/v43.0.0/sdk/auth-session
+https://docs.expo.dev/versions/latest/sdk/auth-session/
 
 ## Google
 
