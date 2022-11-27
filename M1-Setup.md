@@ -17,7 +17,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 
-###### Extra
+###### +
 
 * vpn
 * flux / night shift
