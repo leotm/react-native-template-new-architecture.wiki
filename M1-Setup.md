@@ -7,7 +7,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * brave-browser-nightly, open -a 'Brave Browser Nightly', verify apple
 * [Xcode (beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) (_most Homebrew formulae need a compiler, a few need a full Xcode install_)
 * macOS Public Beta Access Utility Profile
-* macOS Monterey beta (11.71 GB) install eta 1 hr
+* macOS beta (~12 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
 * [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
 * android-studio-preview-canary (not booting, downgrade to prev canary)
