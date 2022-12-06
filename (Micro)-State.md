@@ -76,10 +76,13 @@ function myThunk() {
 
 # RxJS (15)
 
+> Lodash for events
+
 - reactive
 - easier async/cb-based code
 - data = stream
 - observe, sub (cb), unsub (cb)
+
 
 # MobX (16)
 
