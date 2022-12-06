@@ -29,8 +29,9 @@ _And so it begins..._
 - Read-Update's
 - classy 🎩 old skool
 
-# Redux (15) top-down
+# Redux (15)
 
+- top-down
 - global store obj
 - predictable (restrictive) state mutations
 - [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
