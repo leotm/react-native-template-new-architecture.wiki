@@ -255,7 +255,7 @@ export default function App() {
 
 # Jotai (20)
 
-- bottom-up / atomic
+- bottom-up (atomic)
 - within React, useState+useContext alternative
 - if like Zustand
 - if wanna try to create new lib
@@ -266,7 +266,7 @@ https://jotai.org/docs/basics/comparison
 
 # Recoil (20)
 
-- bottom-up / atomic
+- bottom-up (atomic)
 - <b>experimental</b>
 - full featured for big apps
 - for apps heavily requiring state serialization (storing state in storage, server, or URL)
