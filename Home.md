@@ -36,4 +36,10 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 > My most potent secret to productivity, satisfaction, and wellbeing: I sleep nine hours or more every night
 
+---
+
 [The React Native Community Map](https://lifeiswhat.notion.site/The-React-Native-Community-Map-07f3221c294d4c8ab65a13cf1dee6901)
+
+---
+
+[Epigrams in Programming](https://cpsc.yale.edu/epigrams-programming)
