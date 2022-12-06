@@ -82,7 +82,7 @@ function myThunk() {
 - easier async/cb-based code
 - observe (data streams), sub (cb), unsub (cb)
 - _not_ a state manager
-- [RN example](https://github.com/react-native-sensors/react-native-sensors/blob/master/examples/KeepTheBallGame/Game.js)
+- [RN sensors example](https://github.com/react-native-sensors/react-native-sensors/blob/master/examples/KeepTheBallGame/Game.js)
 
 # MobX (16)
 
