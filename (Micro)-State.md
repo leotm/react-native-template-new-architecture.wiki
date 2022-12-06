@@ -77,6 +77,7 @@ function myThunk() {
 # RxJS
 
 - reactive
+- easier async/cb-based code
 - data = stream
 - observe, sub (cb), unsub (cb)
 
