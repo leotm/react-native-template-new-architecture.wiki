@@ -104,6 +104,8 @@ function myThunk() {
 
 # Effector (18)
 
+> ez business logic
+
 - reactive
 - immutable state
 
