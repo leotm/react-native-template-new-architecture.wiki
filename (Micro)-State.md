@@ -87,6 +87,7 @@ function myThunk() {
 # MobX (16)
 
 - reactive
+- mutable state
 - observe (data values)
 - data model close to view
 - [Why MobX-State-Tree?](https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md#why-mobx-state-tree)
@@ -104,6 +105,7 @@ function myThunk() {
 # Effector (18)
 
 - reactive
+- immutable state
 
 # Akita (18)
 
