@@ -74,7 +74,7 @@ function myThunk() {
 }
 ```
 
-# RxJS
+# RxJS (15)
 
 - reactive
 - easier async/cb-based code
