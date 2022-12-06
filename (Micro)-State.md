@@ -78,7 +78,7 @@ function myThunk() {
 
 - reactive
 - data = stream
-- observe, sub, do cb, unsub
+- observe, sub (cb), unsub (cb)
 
 # MobX (16)
 
