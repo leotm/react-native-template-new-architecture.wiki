@@ -82,6 +82,7 @@ function myThunk() {
 - reactive
 - easier async/cb-based code
 - observe (data streams), sub (cb), unsub (cb)
+- _not_ a state manager
 
 # MobX (16)
 
