@@ -80,12 +80,12 @@ function myThunk() {
 
 - reactive
 - easier async/cb-based code
-- data = stream
-- observe, sub (cb), unsub (cb)
+- observe (data streams), sub (cb), unsub (cb)
 
 # MobX (16)
 
 - reactive
+- observe (data values)
 - [Why MobX-State-Tree?](https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md#why-mobx-state-tree)
 
 # <s>Recompose (18)</s>
