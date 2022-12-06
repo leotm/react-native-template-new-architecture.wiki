@@ -27,7 +27,7 @@ _And so it begins..._
 # this.setState (13)
 
 - Read-Update's
-- classy 🎩
+- classy 🎩 old skool
 
 # Redux (15) top-down
 
