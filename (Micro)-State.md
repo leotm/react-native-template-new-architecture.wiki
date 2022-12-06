@@ -24,7 +24,7 @@ _aka client/UI state_
 
 _And so it begins..._
 
-# this.setState (13)
+# <s>this.setState (13)</s>
 
 - Read-Update's
 - classy 🎩 old skool
