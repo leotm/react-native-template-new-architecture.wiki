@@ -74,9 +74,13 @@ function myThunk() {
 }
 ```
 
-# MobX (16) bidirectional
+# RxJS
 
-- RxJS
+- reactive
+
+# MobX (16)
+
+- reactive
 - [Why MobX-State-Tree?](https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md#why-mobx-state-tree)
 
 # <s>Recompose (18)</s>
@@ -91,11 +95,11 @@ function myThunk() {
 
 # Effector (18)
 
-- Reactive
+- reactive
 
 # Akita (18)
 
-- Reactive / RxJS
+- reactive
 - OOP
 
 ```tsx
@@ -193,8 +197,9 @@ const DeepChild = (props) => {
 }
 ```
 
-# Zustand (19) top-down
+# Zustand (19)
 
+- top-down
 - store/update outside React
 - immutable state
 - Redux devtools
@@ -243,9 +248,9 @@ export default function App() {
 }
 ```
 
-# Jotai (20) bottom-up
+# Jotai (20)
 
-- atomic
+- bottom-up / atomic
 - within React, useState+useContext alternative
 - if like Zustand
 - if wanna try to create new lib
@@ -254,16 +259,17 @@ export default function App() {
 
 https://jotai.org/docs/basics/comparison
 
-# Recoil (20) bottom-up
+# Recoil (20)
 
-- atomic
+- bottom-up / atomic
 - <b>experimental</b>
 - full featured for big apps
 - for apps heavily requiring state serialization (storing state in storage, server, or URL)
 - https://jotai.org/docs/basics/comparison#how-is-jotai-different-from-recoil
 
-# Valtio (21) bidirectional
+# Valtio (21)
 
+- bidirectional
 - mutable state
 - https://github.com/pmndrs/zustand/wiki/Difference-between-zustand-and-valtio
 - https://github.com/pmndrs/eslint-plugin-valtio
