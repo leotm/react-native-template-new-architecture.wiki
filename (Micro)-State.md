@@ -37,8 +37,7 @@ _And so it begins..._
 - [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
 - low boilerplate (RTK 18)
   - [Dec17 sample f8app pre-RTK](https://github.com/fbsamples/f8app/tree/main/js)
-- redux-observable
-  - RxJS
+- redux-observable for RxJS
 
 [How well does Redux “scale” in terms of performance and architecture?​](https://redux.js.org/faq/performance#how-well-does-redux-scale-in-terms-of-performance-and-architecture)
 
