@@ -17,10 +17,7 @@ _aka client/UI state_
   - Comparison/Reconciliation
 - (Skipped) React lifecycle
 - Code Structure
-
-+ Library
-  + Team knowledge
-  + Project specs/size
+- Project specs/size
 
 _And so it begins..._
 
