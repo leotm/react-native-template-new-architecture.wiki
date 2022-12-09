@@ -8,7 +8,7 @@
   - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
   - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
 - reliable / responsible / accountable / ownership
-- async autonomy / self-sufficient
+- autonomous (async) / self-sufficient
   - bonus: side hustle / passive income
 - product-minded
 - creative
