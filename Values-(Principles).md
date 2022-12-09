@@ -10,7 +10,7 @@
 - reliable / responsible / accountable / ownership
 - async autonomy
 - product-minded
-- creativity
+- creative
   - _logic will get you from A to Z, imagination will get you everywhere_
 - self-sufficient
   - constantly learning / kaizen
