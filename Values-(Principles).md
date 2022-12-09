@@ -10,7 +10,6 @@
 - reliable / responsible / accountable / ownership
 - async autonomy
 - product-minded
-  - the results are in the work
 - creativity
   - _logic will get you from A to Z, imagination will get you everywhere_
 - self-sufficient
