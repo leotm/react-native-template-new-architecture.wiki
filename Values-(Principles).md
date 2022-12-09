@@ -7,7 +7,7 @@
   - _being ignorant is not so much a shame, as being unwilling to learn_
   - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
   - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
-- accountable / responsible / reliable / ownership
+- reliable / responsible / accountable / ownership
 - async autonomy
 - product-minded
   - the results are in the work
