@@ -1,18 +1,16 @@
 [Life Principles](https://www.principles.com/principles/418eaeca-564f-41e8-bd90-8e0d042f28d5/#table-of-contents)
 
-- ownership / accountability
 - transparency / truth
   - _a lack of transparency results in distrust and a deep sense of insecurity_
-- [willingness to look stupid](https://danluu.com/look-stupid)
+- open-minded / humble
+  - [willingness to look stupid](https://danluu.com/look-stupid) 
   - _being ignorant is not so much a shame, as being unwilling to learn_
   - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
-- decisions
-  - decision tables
-  - outcome driven (data helps)
-- async autonomy
-- open-minded / humble
   - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
+- ownership / accountability
+- async autonomy
 - product-minded
+  - the results are in the work
 - creativity
   - _logic will get you from A to Z, imagination will get you everywhere_
 - self-sufficient
