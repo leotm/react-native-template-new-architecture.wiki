@@ -8,14 +8,11 @@
   - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
   - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
 - reliable / responsible / accountable / ownership
-- async autonomy
+- async autonomy / self-sufficient
+  - bonus: side hustle / passive income
 - product-minded
 - creative
   - _logic will get you from A to Z, imagination will get you everywhere_
-- self-sufficient
-  - constantly learning / kaizen
-  - side hustle
-  - passive income
 
 _move fast, w stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
