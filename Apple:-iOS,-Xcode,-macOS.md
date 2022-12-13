@@ -68,6 +68,6 @@ xcrun simctl ui booted appearance dark
 
 <img width="734" alt="Screenshot 2022-11-08 at 12 42 02" src="https://user-images.githubusercontent.com/1881059/202173072-292cb432-90ac-444e-a435-32470221dbf8.png">
 
-## 🐛 Apple ID (null)
+## 🐛 Apple ID "(null)"
 
 <img width="697" alt="Screenshot 2022-12-13 at 10 57 56" src="https://user-images.githubusercontent.com/1881059/207300045-9b04ccd2-2885-4f87-904f-7dce6e407662.png">
