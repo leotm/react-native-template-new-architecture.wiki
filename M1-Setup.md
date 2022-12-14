@@ -10,7 +10,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * macOS beta (~12 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
 * [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
-* android-studio-preview-canary (not booting, downgrade to prev canary)
+* android-studio-preview-canary (if boot fail, downgrade to prev canary)
 * android-platform-tools
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
