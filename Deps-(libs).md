@@ -11,7 +11,7 @@
 - lib ecosystem synergy
 - customisation / extendibility
 - perf / size
-- sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / companies
+- sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / businesses
 - dev experience?
   - docs (quality)
   - replies: issues / discussions
