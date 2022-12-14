@@ -3,7 +3,7 @@
 - RN SDK available?
 - features (any feature-blocking issues?)
 - reactnative.directory? recommended / quality
-- downloads / stars / forks
+- stars / downloads / forks
 - maintained? last updated / contributors
 - dev experience? docs / discussions
 - Customisation / extendibility
