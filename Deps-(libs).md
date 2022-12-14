@@ -1,3 +1,17 @@
+# Which
+
+- New arch
+- RN SDK
+- Features
+- Downloads / stars / forks / reactnative.directory
+- Last updated / contributors
+- Dev XP / docs / discussions
+- Customisation / extendibility
+- Perf / size
+- Issues (open/closed, any feature blockers)
+- Template? Last updated
+- [opencollective](https://opencollective.com/search?tag=react-native)
+
 # [Security](https://github.com/leotm/react-native-template-typescript/security)
 
 - [dependabot](https://github.com/leotm/react-native-template-typescript/security/dependabot)
@@ -30,19 +44,6 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 
 - strict 1 to 1
 - hidden from `package.json`
-
-# Which
-
-- RN SDK
-- Features
-- Downloads / stars / forks / reactnative.directory
-- Last updated / contributors
-- Dev XP / docs / discussions
-- Customisation / extendibility
-- Perf / size
-- Issues (open/closed, any feature blockers)
-- Template? Last updated
-- [opencollective](https://opencollective.com/search?tag=react-native)
 
 # Visualise a lib
 
