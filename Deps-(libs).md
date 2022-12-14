@@ -1,13 +1,12 @@
 # Which
 
-- New arch
 - RN SDK
 - Features
 - Downloads / stars / forks / reactnative.directory
 - Last updated / contributors
 - Dev XP / docs / discussions
 - Customisation / extendibility
-- Perf / size
+- - New arch / perf / size
 - Issues (open/closed, any feature blockers)
 - Template? Last updated
 - [opencollective](https://opencollective.com/search?tag=react-native)
