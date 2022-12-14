@@ -8,7 +8,7 @@
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
 - customisation / extendibility
 - perf / size
-- sponsors? [opencollective](https://opencollective.com/search?tag=react-native)
+- sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / companies
 - dev experience?
   - docs (quality)
   - replies: issues / discussions
