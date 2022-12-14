@@ -1,13 +1,14 @@
 # Which
 
 - RN SDK
-- Features
-- Downloads / stars / forks / reactnative.directory
-- Last updated / contributors
+- features (any feature-blocking issues?)
+- reactnative.directory? recommended / quality
+- downloads / stars / forks
+- maintained? last updated / contributors
 - Dev XP / docs / discussions
 - Customisation / extendibility
-- - New arch / perf / size
-- Issues (open/closed, any feature blockers)
+- [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)
+- perf / size
 - Template? Last updated
 - [opencollective](https://opencollective.com/search?tag=react-native)
 
