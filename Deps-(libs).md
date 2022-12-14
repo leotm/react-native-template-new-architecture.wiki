@@ -1,5 +1,7 @@
 # Which?
 
+> Life is a matter of choices, and every choice you make makes you
+
 - RN SDK available?
 - features (any feature-blocking issues?)
 - maintained? last updated
