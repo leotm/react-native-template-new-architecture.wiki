@@ -5,7 +5,7 @@
 - reactnative.directory? recommended / quality
 - downloads / stars / forks
 - maintained? last updated / contributors
-- dev experience: docs / discussions
+- dev experience? docs / discussions
 - Customisation / extendibility
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)
 - perf / size
