@@ -1,8 +1,8 @@
 # Which
 
 - RN SDK available?
-- maintained? last updated
 - features (any feature-blocking issues?)
+- maintained? last updated
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
 - dev experience? docs / discussions
