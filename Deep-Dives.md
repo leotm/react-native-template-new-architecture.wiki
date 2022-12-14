@@ -36,7 +36,7 @@ https://docs.renovatebot.com/dependency-pinning
 
 https://github.com/facebook/react/issues/14920
 
-# a hundred things i learned working on the react team (dec21)
+# 100 things i learned working on the react team (dec21)
 
 https://twitter.com/dan_abramov/status/1470613731071696896
 
