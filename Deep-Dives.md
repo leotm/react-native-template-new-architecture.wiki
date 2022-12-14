@@ -39,7 +39,3 @@ https://github.com/facebook/react/issues/14920
 # 100 things i learned working on the react team (dec21)
 
 https://twitter.com/dan_abramov/status/1470613731071696896
-
----
-
-https://github.com/leotm/react-native-template-new-architecture/wiki/TypeScript#deep-dives
