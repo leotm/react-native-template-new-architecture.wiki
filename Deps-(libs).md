@@ -5,9 +5,9 @@
 - maintained? last updated
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
+- [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)
 - dev experience? docs / discussions
 - customisation / extendibility
-- [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)
 - perf / size
 - example/template? last updated / RN ver
 - [opencollective](https://opencollective.com/search?tag=react-native)
