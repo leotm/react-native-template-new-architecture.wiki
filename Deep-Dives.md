@@ -20,6 +20,7 @@ https://github.com/MobileNativeFoundation/discussions/discussions
 # Progression frameworks
 
 https://www.progression.fyi
+https://www.levels.fyi
 
 ---
 
