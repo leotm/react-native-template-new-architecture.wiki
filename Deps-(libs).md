@@ -6,10 +6,12 @@
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
-- dev experience? docs, replies: issues / discussions
+- dev experience?
+  - docs (quality)
+  - replies: issues / discussions
+  - example/template? last updated / RN ver
 - customisation / extendibility
 - perf / size
-- example/template? last updated / RN ver
 - [opencollective](https://opencollective.com/search?tag=react-native)
 
 # [Security](https://github.com/leotm/react-native-template-typescript/security)
