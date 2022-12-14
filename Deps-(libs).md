@@ -9,7 +9,7 @@
 - Customisation / extendibility
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)
 - perf / size
-- Template? Last updated
+- example/template? last updated
 - [opencollective](https://opencollective.com/search?tag=react-native)
 
 # [Security](https://github.com/leotm/react-native-template-typescript/security)
