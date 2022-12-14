@@ -3,7 +3,9 @@
 - RN SDK available?
 - features (any feature-blocking issues?)
 - maintained? last updated
-- reactnative.directory? recommended / quality
+- listings
+  - reactnative.directory? recommended / quality
+  - [opencollective](https://opencollective.com/search?tag=react-native)
 - popularity: stars / downloads / forks / contributors
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
 - dev experience?
@@ -12,7 +14,6 @@
   - example/template? last updated / RN ver
 - customisation / extendibility
 - perf / size
-- [opencollective](https://opencollective.com/search?tag=react-native)
 
 # [Security](https://github.com/leotm/react-native-template-typescript/security)
 
