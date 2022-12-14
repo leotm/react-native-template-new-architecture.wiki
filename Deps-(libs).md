@@ -1,6 +1,6 @@
 # Which
 
-- RN SDK
+- RN SDK available?
 - features (any feature-blocking issues?)
 - reactnative.directory? recommended / quality
 - downloads / stars / forks
