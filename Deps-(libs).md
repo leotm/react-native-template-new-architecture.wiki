@@ -6,7 +6,7 @@
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
-- dev experience? docs / discussions
+- dev experience? docs, replies: issues / discussions
 - customisation / extendibility
 - perf / size
 - example/template? last updated / RN ver
