@@ -1,4 +1,4 @@
-:finnadie: nightly (dev) :feelsgood: milestone (exp) :goberserk: canary (next) :rage4: alpha :rage3: beta :rage2: rc :rage1: lts (stable) :hurtrealbad: 1337 :godmode:
+:finnadie: nightly (dev) :feelsgood: milestone (exp) :goberserk: canary (next) :rage4: alpha :rage3: beta :rage2: rc :rage1: lts (stable) :hurtrealbad: [1337](https://www.youtube.com/watch?v=CH4w7UZV3NA) :godmode:
 
 > The most important decision you make is to be in a good mood
 
