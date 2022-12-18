@@ -14,3 +14,10 @@ https://www.braze.com/resources/articles/whats-deep-linking
 
 https://github.com/BranchMetrics/react-native-branch-deep-linking-attribution
 
+---
+
+# AppsFlyer
+
+> The world's top brands trust the AppsFlyer Cloud to help them build great products, create exceptional experiences, and preserve customer privacy.
+
+https://github.com/AppsFlyerSDK/appsflyer-react-native-plugin
