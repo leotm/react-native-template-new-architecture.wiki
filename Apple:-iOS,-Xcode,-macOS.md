@@ -56,6 +56,10 @@ xcrun simctl ui booted appearance dark
 
 ## (pod-install)
 
+# Security updates
+
+https://support.apple.com/en-gb/HT201222
+
 ---
 
 ## 🐛 Upgrading -50
