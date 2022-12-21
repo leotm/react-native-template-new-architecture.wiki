@@ -147,7 +147,7 @@ adb reverse tcp:8097 tcp:8097
 ## Uninstall app
 
 ```sh
-
+adb uninstall <applicationId>
 ```
 
 ---
