@@ -136,9 +136,23 @@ e.g.
 - https://dl.google.com/android/repository/build-tools_r33-rc3-macosx.zip to
 - `/Users/<user>/Library/Android/sdk/build-tools/33.0.0-rc3`
 
+# ADB
+
+## Connect device
+
+```sh
+adb reverse tcp:8097 tcp:8097
+```
+
+## Uninstall app
+
+```sh
+
+```
+
 ---
 
-# _Common bugz_ ⚠️
+# 🐛
 
 ## Android app:install
 
