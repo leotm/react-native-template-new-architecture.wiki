@@ -119,7 +119,7 @@ https://adoptium.net
 
 https://adoptopenjdk.net
 
-## Custom
+## Set project custom
 
 ```properties
 # gradle.properties
@@ -128,6 +128,12 @@ https://adoptopenjdk.net
 org.gradle.java.home=/Users/<user>/Library/Java/JavaVirtualMachines/azul-18.0.1/Contents/Home
 # Brew e.g.
 org.gradle.java.home=/Library/Java/JavaVirtualMachines/zulu-18.jdk/Contents/Home
+```
+
+## Switch locally
+
+```sh
+jenv add <path>
 ```
 
 # Build Tools
