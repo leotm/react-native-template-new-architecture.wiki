@@ -7,6 +7,7 @@
   - _being ignorant is not so much a shame, as being unwilling to learn_
   - _I am the wisest man alive, for I know one thing, and that is that I know nothing_
   - _the amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it_
+  - _never attribute to malice that which is adequately explained by stupidity_
 - reliable / responsible / accountable / ownership
 - autonomous (async) / self-sufficient
   - bonus: side hustle / passive income
