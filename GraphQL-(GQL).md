@@ -28,6 +28,8 @@ https://www.apollographql.com/docs/federation/v2
 - https://formidable.com/open-source/urql/docs/comparison
 - https://formidable.com/open-source/urql/docs/graphcache/offline/#react-native
 
+https://github.com/urql-graphql/urql
+
 ---
 
 ## GraphQL Zeus (July19)
