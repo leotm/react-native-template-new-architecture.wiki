@@ -4,8 +4,6 @@
 
 > 📓 The UI component explorer. Develop, document, & test...!
 
-> 📓 Storybook for React Native!
-
 https://github.com/storybookjs/react-native
 
 ### Component Story Format 3.0
