@@ -16,10 +16,6 @@ _Web and native available too_
 
 https://github.com/ComponentDriven/csf
 
-### v5 -> v6
-
-https://github.com/storybookjs/react-native/blob/next-6.0/v6README.md
-
 ---
 
 # Native
