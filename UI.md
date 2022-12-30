@@ -6,7 +6,7 @@
 
 https://github.com/storybookjs/react-native
 
-_Including web and native_
+_Web and native also available_
 
 ### Component Story Format 3.0
 
