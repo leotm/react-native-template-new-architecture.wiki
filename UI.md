@@ -12,7 +12,7 @@ _Web and native available too_
 
 - https://storybook.js.org/blog/component-story-format-3-0
 - https://github.com/storybookjs/storybook/discussions/15500
-- https://github.com/storybookjs/react-native/issues/385
+- <s>https://github.com/storybookjs/react-native/issues/385</s>
 
 https://github.com/ComponentDriven/csf
 
