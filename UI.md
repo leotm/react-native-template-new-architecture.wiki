@@ -98,6 +98,12 @@ https://github.com/styled-components/styled-components
 
 https://github.com/emotion-js/emotion/tree/main/packages/native
 
+## Tailwind
+
+https://github.com/jaredh159/tailwind-react-native-classnames
+https://github.com/marklawlor/nativewind
+https://github.com/vadimdemedes/tailwind-rn
+
 ## Restyle
 
 > A type-enforced system for building UI components in RN w TS
