@@ -2,7 +2,7 @@
 
 ## Storybook
 
-> 📓 The UI component explorer. Develop, document, & test...!
+> 📓 ... UI component explorer. Develop, document, & test...!
 
 https://github.com/storybookjs/react-native
 
