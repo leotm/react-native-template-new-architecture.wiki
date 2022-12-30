@@ -1,10 +1,12 @@
 # Components
 
-## Storybook for React Native
+## Storybook
 
 > 📓 The UI component explorer. Develop, document, & test...!
 
 https://github.com/storybookjs/react-native
+
+_Including web and native_
 
 ### Component Story Format 3.0
 
