@@ -100,9 +100,9 @@ https://github.com/emotion-js/emotion/tree/main/packages/native
 
 ## Tailwind
 
-https://github.com/jaredh159/tailwind-react-native-classnames
-https://github.com/marklawlor/nativewind
-https://github.com/vadimdemedes/tailwind-rn
+- https://github.com/jaredh159/tailwind-react-native-classnames
+- https://github.com/marklawlor/nativewind
+- https://github.com/vadimdemedes/tailwind-rn
 
 ## Restyle
 
