@@ -23,6 +23,7 @@ _App: `__DEV__` off - Release perf optimisations on_
 
 # Libs
 
+- Dec18: https://github.com/welldone-software/why-did-you-render
 - Feb21: https://github.com/oblador/react-native-performance
 - Jun22: https://github.com/Shopify/react-native-performance
 - July22: https://github.com/callstack/reassure
