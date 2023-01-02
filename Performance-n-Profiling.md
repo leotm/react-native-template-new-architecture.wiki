@@ -26,6 +26,8 @@ _App: `__DEV__` off - Release perf optimisations on_
 - 18: https://rnfirebase.io/perf/usage
 - Dec18: https://github.com/welldone-software/why-did-you-render
 - Feb21: https://github.com/oblador/react-native-performance
+- Mar21: https://github.com/getsentry/sentry-react-native
+- Mar21: https://github.com/DataDog/dd-sdk-reactnative
 - Jun22: https://github.com/Shopify/react-native-performance
 - July22: https://github.com/callstack/reassure
 
