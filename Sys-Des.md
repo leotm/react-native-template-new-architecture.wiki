@@ -5,7 +5,7 @@
 ### deep dives / tradeoffs
 
 - _limits: internet, battery, memory, etc_
-- _considerations: new arch, no. users_
+- _considerations: new arch, no. users, etc_
 
 [arch, patterns](https://github.com/leotm/react-native-template-new-architecture/wiki/JS)
 
