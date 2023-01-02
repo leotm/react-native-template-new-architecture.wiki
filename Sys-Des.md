@@ -31,18 +31,6 @@ Extras
 
 ---
 
-- May18 buy Crypto on Revolut
-- 2019 Fantastec minting NFTs
-- Dec20 OpenSea (ETH) anyone mint for free
-- Feb21 Flow NFTs coming to OpenSea
-- Mar21 OpenSea plagiarism -> approval
-- Sept21 new OpenSea app -> insider trading
-- Jan22 Fantastec NFTs on Flow
-- Apr22 pay w card (MP) on OpenSea
-- 2022 buy Flow on Revolut
-
----
-
 Priorities/Qs
 
 RN
@@ -97,3 +85,15 @@ Extras
 ---
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
+
+---
+
+- May18 buy Crypto on Revolut
+- 2019 Fantastec minting NFTs
+- Dec20 OpenSea (ETH) anyone mint for free
+- Feb21 Flow NFTs coming to OpenSea
+- Mar21 OpenSea plagiarism -> approval
+- Sept21 new OpenSea app -> insider trading
+- Jan22 Fantastec NFTs on Flow
+- Apr22 pay w card (MP) on OpenSea
+- 2022 buy Flow on Revolut
