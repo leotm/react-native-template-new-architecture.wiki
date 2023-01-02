@@ -1,5 +1,8 @@
 https://www.youtube.com/watch?v=7QeINTWLUkc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX
 
++ [React Native EU Conference 2022 - Day I](https://www.youtube.com/watch?v=7QeINTWLUkc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=1)
++ [React Native EU Conference 2022 - Day II](https://www.youtube.com/watch?v=uLicTDG5hSs&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=2)
+
 - [React Native EU 2020: Eli White - Modernizing React Native’s JavaScript](https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=1)
 - [React Native EU 2020: Steven Moyes - Building For Desktops And Dual Screens](https://www.youtube.com/watch?v=gWOrCedNR9M&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=2)
 - [React Native EU 2020: Kudo Chien - Extending React Native To The Next Platform](https://www.youtube.com/watch?v=ZmlvhEJu1L8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=3)
@@ -23,9 +26,6 @@ https://www.youtube.com/watch?v=7QeINTWLUkc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSI
 - [React Native EU 2020: Talia Nassi - Controlled Mobile Rollout With React Native And Feature Flags](https://www.youtube.com/watch?v=2G5Q5n3BABY&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=21)
 - [React Native EU 2020: Sebastien Lorber - Cross-platform: ReactNative, Jamstack, And Beyond](https://www.youtube.com/watch?v=ScgFQojbAAc&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=22)
 - [React Native EU 2020: Ramón Huidobro - 5 Lessons Learned From A Major React Native Upgrade](https://www.youtube.com/watch?v=vQGcYHvYRRQ&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=23)
-- [React Native EU Conference 2022 - Day I](https://www.youtube.com/watch?v=7QeINTWLUkc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=1)
-- [React Native EU Conference 2022 - Day II](https://www.youtube.com/watch?v=uLicTDG5hSs&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=2)
-- [Join Abi at the React Native EU 2022 conference!](https://www.youtube.com/watch?v=iocx16HD9FA&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=3)
 - [Become a sponsor at React Native EU Conference 2022](https://www.youtube.com/watch?v=Ub4CcrkcYgo&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=4)
 - [Bringing the New React Native Architecture to the OSS community - N. Corti | React Native EU 2022](https://www.youtube.com/watch?v=GJxL2aiIX3Q&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=5)
 - [Changing React Native... from within! - Adam Foxman | React Native EU 2022](https://www.youtube.com/watch?v=zgAjZVcvsv8&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=6)
