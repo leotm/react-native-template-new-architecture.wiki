@@ -23,9 +23,9 @@
 
 # Confs
 
-- [React Native EU](https://www.react-native.eu/)
-- [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov
+- [React Native EU](https://www.react-native.eu/) Sept
 - [React Advanced](https://reactadvanced.com/) Oct
+- [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov
 - App.js
 - JSConf
 - Kotlin Global Summit
