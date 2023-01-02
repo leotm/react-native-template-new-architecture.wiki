@@ -28,6 +28,7 @@
 - [React Advanced](https://reactadvanced.com/) Oct
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov
 - JSConf
+- React Conf
 - Kotlin Global Summit
 - iOS Global Summit
 - NDC London
