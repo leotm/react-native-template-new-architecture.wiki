@@ -20,7 +20,7 @@ UI
 
 [FE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
-[BE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State)
+[BE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
 
 [offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
 
