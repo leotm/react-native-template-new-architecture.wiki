@@ -1,13 +1,3 @@
-# YouTube
-
-- https://www.youtube.com/user/Computerphile
-  - Notts Uni 2011-2014 rep 💪 shoutouts (still looking the same a decade ago)
-    - Steve Bagley (should've paid more attention in lectures, loving the videos)
-    - Max Wilson (1st in my final year cw ❤️)
-    - Graham Hutton (Haskell OG)
-    - Thorsten (best accent, bit like Arnie)
-    - Alex Pinkney (floppy disk orchestra senpai)
-
 # Blogs
 
 - [Seth's Blog](https://seths.blog)
@@ -35,9 +25,19 @@
 
 - [React Native EU](https://www.react-native.eu/)
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit)
+- [React Advanced](https://reactadvanced.com/)
 - App.js
 - JSConf
 - Kotlin Global Summit
 - iOS Global Summit
 - NDC London
 
+# YouTube
+
+- https://www.youtube.com/user/Computerphile
+  - Notts Uni 2011-2014 rep 💪 shoutouts (still looking the same a decade ago)
+    - Steve Bagley (should've paid more attention in lectures, loving the videos)
+    - Max Wilson (1st in my final year cw ❤️)
+    - Graham Hutton (Haskell OG)
+    - Thorsten (best accent, Arnie-esque)
+    - Alex Pinkney (floppy disk orchestra senpai)
