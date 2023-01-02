@@ -2,25 +2,6 @@
 
 https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm
 
-Getting the vid names
-
-```js
-for (const item of document.getElementsByTagName('h4')) { console.log(item.children[1].innerHTML) }
-```
-
-Getting the links
-
-```js
-for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(item.children[0].href) }
-// or firstElementChild
-```
-
-Putting 'em all together (old skool Vanilla JS awakening 🤯)
-
-```js
-for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(`[${item.firstElementChild.href}](${item.firstElementChild.firstElementChild.children[2].children[1].children[1].innerHTML})`) }
-```
-
 - [React Native EU 2020: Eli White - Modernizing React Native’s JavaScript](https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=1)
 - [React Native EU 2020: Steven Moyes - Building For Desktops And Dual Screens](https://www.youtube.com/watch?v=gWOrCedNR9M&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=2)
 - [React Native EU 2020: Kudo Chien - Extending React Native To The Next Platform](https://www.youtube.com/watch?v=ZmlvhEJu1L8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=3)
@@ -44,3 +25,24 @@ for (const item of document.querySelectorAll('[id=playlist-items]')) { console.l
 - [React Native EU 2020: Talia Nassi - Controlled Mobile Rollout With React Native And Feature Flags](https://www.youtube.com/watch?v=2G5Q5n3BABY&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=21)
 - [React Native EU 2020: Sebastien Lorber - Cross-platform: ReactNative, Jamstack, And Beyond](https://www.youtube.com/watch?v=ScgFQojbAAc&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=22)
 - [React Native EU 2020: Ramón Huidobro - 5 Lessons Learned From A Major React Native Upgrade](https://www.youtube.com/watch?v=vQGcYHvYRRQ&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=23)
+
+---
+
+Getting the vid names
+
+```js
+for (const item of document.getElementsByTagName('h4')) { console.log(item.children[1].innerHTML) }
+```
+
+Getting the links
+
+```js
+for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(item.children[0].href) }
+// or firstElementChild
+```
+
+Putting 'em all together (old skool Vanilla JS awakening 🤯)
+
+```js
+for (const item of document.querySelectorAll('[id=playlist-items]')) { console.log(`[${item.firstElementChild.href}](${item.firstElementChild.firstElementChild.children[2].children[1].children[1].innerHTML})`) }
+```
