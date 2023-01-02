@@ -15,6 +15,7 @@ UI
 - components
 - nav
 - gestures
+- animation
 - etc
 
 [FE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
