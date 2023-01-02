@@ -26,7 +26,7 @@
 - [App.js Conf](https://appjs.co/) May
 - [React Native EU](https://www.react-native.eu/) Sept
 - [React Advanced](https://reactadvanced.com/) Oct
-- [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov
+- [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov ([2021](https://attendees.bizzabo.com/417034/agenda?date=1668038400000))
 - JSConf
 - React Conf
 - Kotlin Global Summit
