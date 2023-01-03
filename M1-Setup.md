@@ -44,7 +44,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 
 ---
 
-`npx clear-npx-cache` 🔫
+`npx clear-npx-cache` 🔫 [otherwise](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
 
 `adb reverse tcp:8081 tcp:8081` Metro <-> Android
 
