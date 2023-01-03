@@ -60,7 +60,7 @@ gradle <command> -PreactNativeArchitectures=arm64-v8a
 * https://developer.android.com/ndk/downloads
 * M1: https://github.com/android/ndk/issues/1299
 
-# Emus
+# Emu's
 
 - <s>e.g. https://dl.google.com/android/repository/emulator-darwin_aarch64-8129060.zip</s>
 - e.g. https://dl.google.com/android/repository/sys-img/google_apis/arm64-v8a-31_r09.zip
