@@ -14,7 +14,7 @@
 - autonomous (async) / self-sufficient
   - bonus: side hustle / passive income
 - product-minded
-- creative
+- creative / curious
   - _logic will get you from A to Z, imagination will get you everywhere_
 - gsd
 
