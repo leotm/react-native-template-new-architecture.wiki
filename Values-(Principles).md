@@ -16,6 +16,7 @@
 - product-minded
 - creative
   - _logic will get you from A to Z, imagination will get you everywhere_
+- gsd
 
 _move fast, w stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
