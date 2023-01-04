@@ -28,7 +28,7 @@
 - [React Advanced](https://reactadvanced.com/) Oct
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov ([2021](https://attendees.bizzabo.com/417034/agenda?date=1668038400000))
 - JSConf
-- React Conf ([2021](https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa))
+- React Conf ([2021](https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa), [older](https://www.youtube.com/@reactconf8476/playlists))
 - Kotlin Global Summit
 - iOS Global Summit
 - NDC London
