@@ -13,14 +13,14 @@
 
 # Podcasts
 
-- [<s>StaffEng</s>](https://podcast.staffeng.com)
 - [React Native Radio](https://reactnativeradio.com/episodes)
+- [The Diff](https://thediffpodcast.com/docs/episodes)
 - [The Developers’ Bakery](https://thebakery.dev/episodes)
 - [ReWork](https://www.rework.fm)
 - [ChangeLog](https://changelog.com/podcast)
 - [React Round Up](https://open.spotify.com/show/3SV6RRWsJ1d6lDZDqREEdt)
 - [PodRocket](https://podrocket.logrocket.com)
-- [The Diff](https://thediffpodcast.com/docs/episodes)
+- [<s>StaffEng</s>](https://podcast.staffeng.com)
 
 # Confs
 
