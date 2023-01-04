@@ -36,8 +36,9 @@
 
 # YouTube
 
+- [Web & Mobile​ at Meta Open Source](https://www.youtube.com/playlist?list=PLzIwronG0sE5eWTzftiMwoLlFBmmx-DFx)
 - https://www.youtube.com/user/Computerphile
-  - Notts Uni 2011-2014 rep 💪 shoutouts (still looking the same a decade ago)
+  - Notts Uni 2011-2014 💪 shoutouts (still looking the same a decade ago)
     - Steve Bagley (should've paid more attention in lectures, loving the videos)
     - Max Wilson (1st in my final year cw ❤️)
     - Graham Hutton (Haskell OG)
