@@ -20,6 +20,7 @@
 - [ChangeLog](https://changelog.com/podcast)
 - [React Round Up](https://open.spotify.com/show/3SV6RRWsJ1d6lDZDqREEdt)
 - [PodRocket](https://podrocket.logrocket.com)
+- The Diff ([episode-13](https://thediffpodcast.com/docs/episode-13))
 
 # Confs
 
