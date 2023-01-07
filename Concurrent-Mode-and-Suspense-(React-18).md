@@ -11,4 +11,6 @@
 
 _[React Lifecycle Methods diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
 
+---
+
 _[Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration)_
