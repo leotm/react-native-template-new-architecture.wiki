@@ -11,6 +11,10 @@
 
 _[React Lifecycle Methods diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
 
+Classes -> Hooks
+- OO -> Fn (state: mutable -> immutable)
+- lifecycle methods -> hooks
+
 ---
 
 _[Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration)_
