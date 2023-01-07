@@ -13,7 +13,7 @@
 
 _[React Lifecycle Methods diagram](https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)_
 
-Classes -> Hooks
+Classes -> Fn Components
 - OO -> Fn (state: mutable -> immutable)
 - lifecycle methods -> hooks
 
