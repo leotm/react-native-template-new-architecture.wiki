@@ -8,7 +8,7 @@ _aka client/UI state_
 
 - Pub-sub
   - store (shared/global)
-  - components (immutable React.element attribs/children)
+  - components (immutable React/JSX.element attribs/children)
 - Reactive / unidirectional (top-down, bottom-up) / bidirectional
 - Persistence (offline)
 - Mutability
