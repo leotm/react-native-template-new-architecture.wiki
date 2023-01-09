@@ -1,5 +1,5 @@
 ### plan
-- _Qs_
+- (Qs)
 - priorities (fn, non-fn)
 
 ### deep dives / tradeoffs
