@@ -78,7 +78,7 @@ Payment
 ---
 
 - CI/CD/envs/releasing
-- testing:units/codecov/ui/e2e/screens/vids
+- testing: units/codecov/ui/e2e/screens/vids
 
 ---
 
