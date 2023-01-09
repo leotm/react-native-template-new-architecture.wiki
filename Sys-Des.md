@@ -55,7 +55,7 @@ BE
 - React Query ✔️ experimental, Offline Mutation Support
 - SWR ❌ Offline Caching no official support
 - RTK-Query ✔️ Redux compat/interop, needs extra config
-- Apollo Client ✔️ (GQL) or other client
+- Apollo Client ✔️ (GQL) or [other client](https://github.com/leotm/react-native-template-new-architecture/wiki/GraphQL-(GQL))
 
 BE structure
 - fetcher (axios)
