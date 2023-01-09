@@ -56,12 +56,12 @@ BE
 - all below w Cache Persistence
 - SWR ❌ Offline Caching no official support
 - RTK-Query ✔️ needs extra config, Redux compat
-- Apollo Client ✔️
+- Apollo Client ✔️ (GQL) or other client
 - React Query ✔️ experimental, Offline Mutation Support
 
 BE structure
 - fetcher (axios)
-- types/interfaces
+- types (or interfaces)
 - APIs/services
 - ...
 
