@@ -78,7 +78,7 @@ Payment
 ---
 
 - CI/CD/envs/releasing
-- testing: units/codecov/ui/e2e/screens/vids
+- [testing](https://github.com/leotm/react-native-template-new-architecture/wiki/Testing)
 
 ---
 
