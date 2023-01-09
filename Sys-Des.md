@@ -5,7 +5,7 @@
 ### deep dives / tradeoffs
 
 - _limits: internet, battery, memory, etc_
-- _considerations: new arch, no. users, etc_
+- _considerations: new arch, no. users, team, etc_
 
 _extremities: huge list perf_
 
