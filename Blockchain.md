@@ -1,4 +1,4 @@
-- [Blockchain Benefits - Computerphile](https://www.youtube.com/watch?v=qBAOsB6ETrY)
+- [Computerphile > Blockchain Benefits](https://www.youtube.com/watch?v=qBAOsB6ETrY)
 - linked list, but -> hash fn
 - immutable (tampering hard/exp/visible)
 - decentralied
