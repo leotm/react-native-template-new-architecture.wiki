@@ -32,11 +32,11 @@ Extras
 
 ---
 
-Priorities/Qs
+Priorities
 
 RN
-- hermes ❌
-- new arch ❌
+- hermes
+- new arch
 
 Other
 - yarn workspaces ❌
