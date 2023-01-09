@@ -30,7 +30,7 @@ Extras
 
 ---
 
-Priorities
+**Priorities**
 
 RN
 - hermes
