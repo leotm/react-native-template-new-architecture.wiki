@@ -37,8 +37,8 @@ RN
 - new arch
 
 Other
-- yarn workspaces ❌
-- TS, ESLint ✔️
+- yarn workspaces
+- TS, ESLint
 
 React Navigation
 - public/private stack
