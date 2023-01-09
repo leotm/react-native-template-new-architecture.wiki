@@ -52,10 +52,10 @@ Components
 
 BE
 - all below w Cache Persistence
-- SWR ❌ Offline Caching no official support
-- RTK-Query ✔️ needs extra config, Redux compat
-- Apollo Client ✔️ (GQL) or other client
 - React Query ✔️ experimental, Offline Mutation Support
+- SWR ❌ Offline Caching no official support
+- RTK-Query ✔️ Redux compat/interop, needs extra config
+- Apollo Client ✔️ (GQL) or other client
 
 BE structure
 - fetcher (axios)
