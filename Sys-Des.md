@@ -70,12 +70,10 @@ FE state
 - [etc](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
 Offline plan
-- BE/FE supports
-- requirements?
+- BE/FE support
 
 Payment
 - ...
-- requirements?
 
 ---
 
