@@ -77,9 +77,9 @@ Payment
 - ...
 - requirements?
 
-Extras
-- CI/CD testing(7)/release pipeline (envs)
-- ...
+---
+
+CI/CD testing(7)/release pipeline (envs)
 
 ---
 
