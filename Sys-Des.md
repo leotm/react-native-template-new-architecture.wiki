@@ -77,7 +77,8 @@ Payment
 
 ---
 
-CI/CD testing(7)/release pipeline (envs)
+- CI/CD/envs/releasing
+- testing:units/codecov/ui/e2e/screens/vids
 
 ---
 
