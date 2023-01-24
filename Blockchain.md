@@ -1,4 +1,4 @@
-- https://bitcoin.org/bitcoin.pdf
+- [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
   > It takes advantage of the nature of information being easy to spread but hard to stifle. - Satoshi Nakamoto
 - [Computerphile > Blockchain Benefits](https://www.youtube.com/watch?v=qBAOsB6ETrY)
 - linked list, but -> hash fn
