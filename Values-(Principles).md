@@ -13,7 +13,7 @@
 - reliable / responsible / accountable / ownership
 - autonomous (async) / self-sufficient
   - bonus: side hustle / passive income
-- product-minded
+- deep product understanding
 - creative / curious
   - _logic will get you from A to Z, imagination will get you everywhere_
 - explore the unknown, make it known, support the unsupported (future)
