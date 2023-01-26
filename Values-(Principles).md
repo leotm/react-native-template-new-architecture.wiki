@@ -16,7 +16,13 @@
 - product-minded
 - creative / curious
   - _logic will get you from A to Z, imagination will get you everywhere_
-- gsd
+- explore the unknown, make it known, support the unsupported (future)
+- <s>learn to hack</s> hack to learn
+- docs: "i know what i'm doing"
+
+> gsd
+
+> rtfm
 
 _move fast, w stable infra/abstractions, tolerate few bugs, cleanup old processes_
 
