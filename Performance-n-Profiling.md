@@ -29,7 +29,8 @@ _App: `__DEV__` off - Release perf optimisations on_
 - Mar21: https://github.com/getsentry/sentry-react-native
 - Mar21: https://github.com/DataDog/dd-sdk-reactnative
 - Jun22: https://github.com/Shopify/react-native-performance
-- July22: https://github.com/callstack/reassure
+- Jul22: https://github.com/callstack/reassure
+- Sep22: https://github.com/bamlab/android-performance-profiler
 
 # Integrations (paid)
 
