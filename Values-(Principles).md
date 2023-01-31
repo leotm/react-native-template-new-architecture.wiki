@@ -1,3 +1,5 @@
+> Philosophy as medicine of the soul
+
 [Life Principles](https://www.principles.com/principles/418eaeca-564f-41e8-bd90-8e0d042f28d5/#table-of-contents)
 
 - transparency / truth
