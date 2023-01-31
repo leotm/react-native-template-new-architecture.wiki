@@ -38,4 +38,8 @@ mobile.dev
 
 ---
 
+[Ultimate Guide to React Native Optimization](https://www.callstack.com/campaigns/download-the-ultimate-guide-to-react-native-optimization)
+
+---
+
 https://www.notion.so/The-React-Native-Performance-Compendium-21d58f64292e4074afb73a10f760f303
