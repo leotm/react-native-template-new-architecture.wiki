@@ -42,4 +42,4 @@ mobile.dev
 
 ---
 
-https://www.notion.so/The-React-Native-Performance-Compendium-21d58f64292e4074afb73a10f760f303
+[The React Native Performance Compendium](https://www.notion.so/The-React-Native-Performance-Compendium-21d58f64292e4074afb73a10f760f303)
