@@ -63,7 +63,7 @@
   - Unreliable, Detox E2E not pos
 - Host runner
   - [Remote](https://github.com/actions/virtual-environments)
-  - [Self-hosted](https://docs.github.com/en/actions/hosting-your-own-runners) (for M1/M2)
+  - [Self-hosted](https://docs.github.com/en/actions/hosting-your-own-runners) (e.g. M2 Mac Mini)
 
 ---
 
