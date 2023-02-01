@@ -1,4 +1,4 @@
-_Android [13](https://developer.android.com/about/versions/13) Beta | SDK/API 33 ([levels](https://apilevels.com)) | Tiramisu | T_
+_[Android 13 Beta](https://developer.android.com/about/versions/13/release-notes) | SDK/API 33 ([levels](https://apilevels.com)) | Tiramisu | T_
 
 # SDK
 
