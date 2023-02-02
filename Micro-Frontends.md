@@ -28,6 +28,8 @@ https://github.com/microsoft/lage
 
 # Nx (Nov20)
 
+> Smart, Fast and Extensible Build System
+
 https://github.com/nrwl/nx/tree/master/packages/react-native
 
 # Turborepo (Apr21)
