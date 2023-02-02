@@ -24,6 +24,10 @@ _Old docs:_
 
 https://github.com/microsoft/lage
 
+# NX RN (Nov20)
+
+https://github.com/nrwl/nx/tree/master/packages/react-native
+
 # Turborepo (Apr21)
 
 > monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
