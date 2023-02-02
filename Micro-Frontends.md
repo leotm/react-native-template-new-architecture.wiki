@@ -24,7 +24,7 @@ _Old docs:_
 
 https://github.com/microsoft/lage
 
-# Nx RN (Nov20)
+# Nx (Nov20)
 
 https://github.com/nrwl/nx/tree/master/packages/react-native
 
