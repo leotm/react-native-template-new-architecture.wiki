@@ -38,6 +38,8 @@ https://github.com/nrwl/nx/tree/master/packages/react-native
 
 # Re.Pack - Module Federation
 
+> A Webpack-based toolkit to build your React Native application with full support of Webpack ecosystem
+
 https://github.com/callstack/repack
 
 ---
