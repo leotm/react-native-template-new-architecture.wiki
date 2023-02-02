@@ -32,15 +32,23 @@ https://github.com/microsoft/lage
 
 https://github.com/nrwl/nx/tree/master/packages/react-native
 
-# Turborepo (Apr21)
-
-> monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
-
-# Re.Pack - Module Federation
+# Re.Pack (Mar21)
 
 > A Webpack-based toolkit to build your React Native application with full support of Webpack ecosystem
 
 https://github.com/callstack/repack
+
+# Turborepo (Apr21)
+
+> monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
+
+https://github.com/callstack/repack
+
+# Re.Pack + Module Federation (Jul22)
+
+https://github.com/callstack/repack-examples/tree/main/module-federation
+
+<s>https://github.com/zamotany/module-federation-repack (Sep21)</s>
 
 ---
 
