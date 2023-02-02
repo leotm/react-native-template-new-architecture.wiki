@@ -99,6 +99,7 @@ https://github.com/barthap/expo-mega-demo
 # Nx (ts, cli)
 
 https://github.com/nrwl/nx/tree/master/packages/react-native
+
 <s>https://github.com/nrwl/nx-react-native</s>
 
 - Super verbose structure (each module own package.json/tsconfig/etc)
