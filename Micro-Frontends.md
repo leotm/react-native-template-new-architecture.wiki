@@ -20,13 +20,15 @@ _Old docs:_
 
 [Motivation](https://webpack.js.org/concepts/module-federation)
 
+# Lage (May20)
+
+https://github.com/microsoft/lage
+
 # Turborepo (Apr21)
 
 > monorepos that make ship happen... high-perf JS/TS build system... reimagines Facebook/Google build system techniques to remove maintenance burden / overhead... abstract complex config (plumbing)... 
 
-# Re.Pack - Module Federation 🚧
-
-[WIP](https://github.com/callstack/repack/projects/4#card-82606011)
+# Re.Pack - Module Federation
 
 ---
 
