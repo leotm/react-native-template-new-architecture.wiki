@@ -21,6 +21,7 @@
 - explore the unknown, make it known, support the unsupported (future)
 - <s>learn to hack</s> hack to learn
 - docs: "i know what i'm doing"
+- no [trolling](https://github.com/facebook/react-native/blob/main/CODE_OF_CONDUCT.md) :trollface: 
 
 > gsd
 
