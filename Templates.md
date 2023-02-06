@@ -4,9 +4,9 @@ https://github.com/facebook/react-native/tree/main/template _previously js_
 
 _<s> https://github.com/react-native-community/react-native-template-typescript </s>_
 
-_https://github.com/facebook/react-native/tree/main/packages/rn-tester `ENV['USE_FRAMEWORKS']`_
+_https://github.com/facebook/react-native/tree/main/packages/rn-tester js `ENV['USE_FRAMEWORKS']`_
 
-_https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample_
+_https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample js_
 
 # TheCodingMachine RN boilerplate (ts)
 
