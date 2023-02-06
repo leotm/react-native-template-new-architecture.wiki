@@ -1,6 +1,6 @@
 # More
 
-## Facebook (<s>js</s>ts)
+## Facebook (<s>j</s>ts)
 
 https://github.com/facebook/react-native/tree/main/template
 
