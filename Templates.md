@@ -1,34 +1,22 @@
-# More
-
-## Facebook (ts)
+# Facebook (ts)
 
 https://github.com/facebook/react-native/tree/main/template _previously js_
 
 _<s> https://github.com/react-native-community/react-native-template-typescript </s>_
 
-### Flipper (js)
+_https://github.com/facebook/react-native/tree/main/packages/rn-tester `ENV['USE_FRAMEWORKS']`_
 
-https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample
+_https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample_
 
-## TheCodingMachine RN boilerplate (ts)
+# TheCodingMachine RN boilerplate (ts)
 
 > RN template for building solid apps
 
 https://github.com/thecodingmachine/react-native-boilerplate
 
-## Artsy (ts, nav, relay)
+# Artsy (ts, nav, relay)
 
 https://github.com/artsy/react-native-starter
-
-# Testers
-
-## Facebook RNTester (js, `ENV['USE_FRAMEWORKS']`)
-
-https://github.com/facebook/react-native/tree/main/packages/rn-tester
-
-## Re.Pack (js)
-
-https://github.com/callstack/repack/tree/main/packages/TesterApp
 
 # Ignite (ts, cli)
 
