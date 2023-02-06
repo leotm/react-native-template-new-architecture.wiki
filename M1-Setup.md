@@ -14,7 +14,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * android-platform-tools
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
-* [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS
+* [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 
 ###### +
@@ -24,10 +24,10 @@ _Default apple verification via safari with auto fingerprint bugged_
 * flipper
   * [idb](https://github.com/facebook/idb#idb-client)
 * fastlane
-* rectangle
-* negative
 * scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
+* rectangle
+* negative
 * github
 * reactotron
 * jenv
