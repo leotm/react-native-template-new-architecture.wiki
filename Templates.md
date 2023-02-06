@@ -10,7 +10,7 @@ https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExa
 
 ## Community (ts)
 
-https://github.com/react-native-community/react-native-template-typescript/tree/master/template
+https://github.com/react-native-community/react-native-template-typescript
 
 ## TheCodingMachine RN boilerplate (ts)
 
