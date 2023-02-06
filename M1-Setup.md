@@ -4,7 +4,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * brew
 * iterm2
 * zsh, oh my zsh, setopt autocd
-* brave-browser-nightly, open -a 'Brave Browser Nightly', verify apple
+* brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) (_most Homebrew formulae need a compiler, a few need a full Xcode install_)
 * macOS Public Beta Access Utility Profile
 * macOS beta (~12 GB) install eta 1 hr
