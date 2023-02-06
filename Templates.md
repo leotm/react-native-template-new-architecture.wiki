@@ -84,6 +84,10 @@ https://github.com/nrwl/nx/tree/master/packages/react-native
   - @rn-app-2
   - @rn-shared-ui
 
+# solito (nextjs)
+
+https://github.com/nandorojo/solito
+
 # Expo Mega Demo
 
 https://github.com/barthap/expo-mega-demo
