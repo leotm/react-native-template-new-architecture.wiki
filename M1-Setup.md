@@ -9,12 +9,11 @@ _Default apple verification via safari with auto fingerprint bugged_
 * macOS Public Beta Access Utility Profile
 * macOS beta (~12 GB) install eta 1 hr
 * xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
-* [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
 * android-studio-preview-canary (if boot fail, downgrade to prev canary)
 * android-platform-tools
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
-* [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
+* [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 
 ###### +
