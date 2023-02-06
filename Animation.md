@@ -21,3 +21,9 @@ https://github.com/lottie-react-native/lottie-react-native/issues/861
 > A React renderer for Three.js
 
 https://github.com/pmndrs/react-three-fiber
+
+# moti
+
+> RN (+ Web) animation library, powered by Reanimated 2
+
+https://github.com/nandorojo/moti
