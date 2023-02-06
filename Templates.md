@@ -1,8 +1,8 @@
 # More
 
-## Facebook (<s>js</s>now ts)
+## Facebook (ts)
 
-https://github.com/facebook/react-native/tree/main/template
+https://github.com/facebook/react-native/tree/main/template (previously js)
 
 _<s> https://github.com/react-native-community/react-native-template-typescript </s>_
 
