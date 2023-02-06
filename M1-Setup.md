@@ -23,11 +23,11 @@ _Default apple verification via safari with auto fingerprint bugged_
 * flux / night shift
 * flipper
   * [idb](https://github.com/facebook/idb#idb-client)
+* fastlane
 * rectangle
 * negative
 * scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
-* fastlane
 * github
 * reactotron
 * jenv
