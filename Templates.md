@@ -78,10 +78,6 @@ https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
 
 https://github.com/jhipster/generator-jhipster-react-native
 
-# Expo Mega Demo
-
-https://github.com/barthap/expo-mega-demo
-
 # Detox
 
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native
@@ -100,8 +96,10 @@ https://github.com/nrwl/nx/tree/master/packages/react-native
   - @rn-app-2
   - @rn-shared-ui
 
-# <s>Polaris (js)</s>
+# Expo Mega Demo
 
----
+https://github.com/barthap/expo-mega-demo
+
+# <s>Polaris (js)</s>
 
 https://github.com/nearform/polaris
