@@ -4,11 +4,11 @@
 
 https://github.com/facebook/react-native/tree/main/template
 
+_<s> https://github.com/react-native-community/react-native-template-typescript </s>_
+
 ### Flipper (js)
 
 https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample
-
-_<s> https://github.com/react-native-community/react-native-template-typescript </s>_
 
 ## TheCodingMachine RN boilerplate (ts)
 
