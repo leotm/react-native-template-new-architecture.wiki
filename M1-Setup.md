@@ -8,7 +8,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
 * macOS Public Beta Access Utility Profile
 * macOS beta (~12 GB) install eta 1 hr
-* xcode-select --install (CLI tools) install eta 125 hrs (⊙＿⊙')
+* `xcode-select --install` (CLI tools) _eta 125 hrs (⊙＿⊙')_
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
