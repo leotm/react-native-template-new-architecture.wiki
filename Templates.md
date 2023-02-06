@@ -8,7 +8,7 @@ https://github.com/facebook/react-native/tree/main/template
 
 https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample
 
-<s> https://github.com/react-native-community/react-native-template-typescript </s>
+_<s> https://github.com/react-native-community/react-native-template-typescript </s>_
 
 ## TheCodingMachine RN boilerplate (ts)
 
