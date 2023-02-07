@@ -2,7 +2,7 @@
 
 ## Storybook
 
-> 📓 ...UI component explorer. Develop, document, & test...!
+> ...UI component explorer. Develop, document, & test...!
 
 https://github.com/storybookjs/react-native ([linter-config](https://github.com/storybookjs/linter-config), [eslint-plugin-storybook](https://github.com/storybookjs/eslint-plugin-storybook))
 
