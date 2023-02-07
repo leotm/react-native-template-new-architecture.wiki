@@ -103,7 +103,7 @@ java --version
 ```
 
 ```sh
-/usr/libexec/java_home -V
+/usr/libexec/java_home -V # JVMs
 ```
 
 _[Which version of JDK should I use? (whichjdk.com)](https://news.ycombinator.com/item?id=28820601)_
