@@ -47,7 +47,7 @@
 
 ---
 
-Examples
+# Examples
 - https://github.com/status-im/status-react
 - https://github.com/flexsurfer/conduitrn
 - https://github.com/areina/elfeed-cljsrn
