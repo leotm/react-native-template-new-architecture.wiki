@@ -99,11 +99,15 @@ android/local.properties
 # JDK
 
 ```sh
-java --version
+java --version # Current
 ```
 
 ```sh
 /usr/libexec/java_home -V # JVMs
+```
+
+```sh
+export JAVA_HOME=`/usr/libexec/java_home -v 11` # Set v11
 ```
 
 [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup)
