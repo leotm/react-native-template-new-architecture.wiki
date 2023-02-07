@@ -98,6 +98,8 @@ android/local.properties
 
 # JDK
 
+_Any aarch64 JDK v11+ (unofficial, [~x2 faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930))_
+
 ```sh
 java --version # Current
 ```
@@ -113,8 +115,6 @@ export JAVA_HOME=`/usr/libexec/java_home -v 11` # Set v11
 [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup)
 
 _[Which version of JDK should I use? (whichjdk.com)](https://news.ycombinator.com/item?id=28820601)_
-
-## Any aarch64 JDK v11+ (unofficial, [~x2 faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930))
 
 _Official 32-bit slower_
 
