@@ -88,9 +88,17 @@ https://github.com/nrwl/nx/tree/master/packages/react-native
 
 https://github.com/nandorojo/solito
 
-# Expo Mega Demo
+---
 
-https://github.com/barthap/expo-mega-demo
+# Examples
+
+- https://github.com/MetaMask/metamask-mobile
+- https://github.com/Expensify/App
+- https://github.com/barthap/expo-mega-demo
+
+https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
+
+---
 
 # <s>Polaris (js)</s>
 
