@@ -1,18 +1,17 @@
 # History
 + 1976: Make (Unix) - Makefiles 
-* 1995: Ruby - high-lvl general-purpuose
+* 1995: Ruby - high-lvl general-purpose language
 * 1999: Tomccat (Apache) - Java HTTP server
 * 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
 * Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
+* Mar04: RubyGems - Ruby pkg man
 * Jul04: Maven (Apache) - Java + C#/Ruby/Scala
-
 ![Capture](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG)
-
 * 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
 * Apr08: Gradle - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
 * Nov09: Leiningen - Clojure
 * 2010: Ninja (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
-* Aug11: CocoaPods - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
+* Sep11: CocoaPods - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
 * May14: Sbt - Scala (needs Java)
 * Mar15: Bazel (Blaze) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
 * Feb16: Please - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
