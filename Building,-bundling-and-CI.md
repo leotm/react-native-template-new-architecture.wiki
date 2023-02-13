@@ -1,5 +1,7 @@
 # History
-+ 1976: Make (Unix) - Makefiles 
+* 1970s: Yacc (Yet Another Compiler-Compiler) (Unix) - LALR parser generator
+* 1976: Make (Unix) - Makefiles 
+* 1987: Flex (fast lexical analyzer generator)
 * 1995: Ruby - high-lvl general-purpose language
 * 1999: Tomccat (Apache) - Java HTTP server
 * 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
