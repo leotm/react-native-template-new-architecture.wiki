@@ -6,7 +6,9 @@
 * Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
 * Mar04: RubyGems - Ruby pkg man
 * Jul04: Maven (Apache) - Java + C#/Ruby/Scala
+
 ![Capture](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG)
+
 * 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
 * Apr08: Gradle - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
 * Nov09: Leiningen - Clojure
