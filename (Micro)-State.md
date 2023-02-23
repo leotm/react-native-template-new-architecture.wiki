@@ -89,6 +89,10 @@ function myThunk() {
 - data model close to view
 - [Why MobX-State-Tree?](https://github.com/infinitered/ignite/blob/master/docs/MobX-State-Tree.md#why-mobx-state-tree)
 
+# React Easy State (17)
+
+https://github.com/RisingStack/react-easy-state
+
 # <s>Recompose (18)</s>
 
 # Context (18)
@@ -286,6 +290,13 @@ https://jotai.org/docs/basics/comparison
 # useSelectedContext (21)
 
 https://github.com/dai-shi/use-context-selector
+
+# Legend-State (22)
+
+- reactive 
+- 3kb, fast, ez
+- global/local (1 store or atoms)
+- persist
 
 ---
 
