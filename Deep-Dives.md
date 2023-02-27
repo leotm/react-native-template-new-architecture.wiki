@@ -2,7 +2,7 @@
 
 # New Architecture
 
-https://github.com/reactwg/react-native-new-architecture/discussions/categories/deep-dive
+🐳 https://github.com/reactwg/react-native-new-architecture/discussions/categories/deep-dive
 
 # React Native RFCs
 
