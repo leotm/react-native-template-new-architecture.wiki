@@ -7,7 +7,7 @@
 # React Native (RN)
 
 - js/ts
-- js VM (debug: V8, prod: JSC)
+- js VM (debug: V8, prod: JSC/Hermes)
 - js<->native bridge (soon JSI)
 - js-only (logic) updates pos (CodePush)
 - UI: js (soon Fabric)
