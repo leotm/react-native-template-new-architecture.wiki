@@ -2,6 +2,7 @@
 
 [Life Principles](https://www.principles.com/principles/418eaeca-564f-41e8-bd90-8e0d042f28d5/#table-of-contents)
 
+- <s>learn to hack</s> hack to learn
 - transparency / truth
   - _a lack of transparency results in distrust and a deep sense of insecurity_
 - open-minded / humble
@@ -19,7 +20,6 @@
 - creative / curious
   - _logic will get you from A to Z, imagination will get you everywhere_
 - explore the unknown, make it known, support the unsupported (future)
-- <s>learn to hack</s> hack to learn
 - docs: "i know what i'm doing"
 - no [trolling](https://github.com/facebook/react-native/blob/main/CODE_OF_CONDUCT.md) :trollface: 
 
