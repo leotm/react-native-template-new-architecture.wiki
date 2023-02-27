@@ -1,6 +1,6 @@
 ![medium.com/@Kelset/the-react-native-re-architecture-ab7219850d4f](https://miro.medium.com/max/2000/1*mSGPH9SIopScxnpF7Wimdg.png)
 
-> 2022 is going to be the year of the New Architecture in open source
+> 2022 <s>is going to be</s> was the year of the New Architecture in open source
 
 Processes (single-threaded)
 - UI (main): mount host (native) views
