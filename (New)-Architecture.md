@@ -65,6 +65,8 @@ arch -x86_64 pod install
 arch -x86_64 yarn ios
 ```
 
+Or patching ndk-build pre-CMake
+
 _Excluding arm64_
 
 ```diff
