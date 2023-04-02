@@ -52,7 +52,7 @@ Processes (single-threaded)
 
 # Building for iOS Intel x86_64 Architecture
 
-_Slower with better compatibility_
+Rosetta 2: for running on Apple Silicon machines, while emulating Intel behaviour
 
 ```sh
 rm -rf /Users/<user>/Library/Developer/Xcode/DerivedData
