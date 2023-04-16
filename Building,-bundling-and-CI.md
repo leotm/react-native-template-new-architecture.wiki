@@ -8,7 +8,7 @@
 * 2000: **CMake** - generate another system's build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
 * Jul00: (Apache) Ant - Java Make replacement (needs Java platform), XML
 * Mar04: **RubyGems** - Ruby pkg man
-* Jul04: (Apache) **Maven** (Apache) - Java + C#/Ruby/Scala
+* Jul04: (Apache) **Maven** - Java + C#/Ruby/Scala
 
 ![Capture](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG)
 
