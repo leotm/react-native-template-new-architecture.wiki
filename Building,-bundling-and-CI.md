@@ -1,32 +1,32 @@
 # History
 * 1970s: Yacc (Yet Another Compiler-Compiler) (Unix) - LALR parser generator
-* 1976: Make (Unix) - Makefiles
+* 1976: **Make** (Unix) - Makefiles
 * 1985: Bison (GNU) - general-purpose language parser generator (CFG -> LR/GLR)
 * 1987: Flex (fast lexical analyzer generator) - tokenise input
-* 1995: Ruby - high-lvl general-purpose language
+* 1995: **Ruby** - high-lvl general-purpose language
 * 1999: Tomccat (Apache) - Java HTTP server
-* 2000: CMake - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
-* Jul00: Ant (Apache) - Java Make replacement (needs Java platform), XML
-* Mar04: RubyGems - Ruby pkg man
-* Jul04: Maven (Apache) - Java + C#/Ruby/Scala
+* 2000: **CMake** - generates build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
+* Jul00: (Apache) Ant - Java Make replacement (needs Java platform), XML
+* Mar04: **RubyGems** - Ruby pkg man
+* Jul04: (Apache) **Maven** (Apache) - Java + C#/Ruby/Scala
 
 ![Capture](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG)
 
 * 2007: Qt Creator / Workbench (Qt) - C++/JS/QML IDE for GUIs/widgets on desktop/mobile/Linux - can use qmake/CMake/GNUAutotools
-* Apr08: Gradle - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
+* Apr08: **Gradle** - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
 * Nov09: Leiningen - Clojure
-* 2010: Ninja (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
-* Sep11: CocoaPods - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
+* 2010: **Ninja** (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
+* Sep11: **CocoaPods** - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
 * May14: Sbt - Scala (needs Java)
-* Mar15: Bazel (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
-* Feb16: Please - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
-* Apr18: [Metro](https://developers.facebook.com/blog/post/2021/11/01/eli5-metro-javascript-bundler-react-native/) (Meta) - RN JS bundler (customise w rnx-kit)
+* Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
+* Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
+* Apr18: [**Metro**](https://developers.facebook.com/blog/post/2021/11/01/eli5-metro-javascript-bundler-react-native/) (Meta) - RN JS bundler (customise w rnx-kit)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
-* Nov20: ESBuild - extremely fast JS/CSS bundler/minifier
-* Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Bazel
-* Mar21: Re.Pack (_Haul_, Webpack-based) - RN builder
-* 🚧: [swcpack](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
-* 🚧: [Buck2](https://github.com/leotm/react-native-template-new-architecture/issues/1673)
+* Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
+* Jan21: **Buck** (Meta) - Java/Android/iOS/Other - inspired by Bazel
+* Mar21: **Re.Pack** (_Haul_, Webpack-based) - RN builder
+* 🚧: [**swcpack**](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
+* 🚧: [**Buck2**](https://github.com/leotm/react-native-template-new-architecture/issues/1673)
 
 # Android
 
