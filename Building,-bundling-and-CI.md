@@ -5,7 +5,7 @@
 * 1987: Flex (fast lexical analyzer generator) - tokenise input
 * 1995: **Ruby** - high-lvl general-purpose language
 * 1999: (Apache) Tomccat - Java HTTP server
-* 2000: **CMake** - generate another system's build files - used w Make/Ninja/AndroidStudio/Xcode/MVS/more
+* 2000: **CMake** - generate another system's build files - used w Make/Ninja/AndroidStudio/Xcode/etc
 * Jul00: (Apache) Ant - Java Make replacement (needs Java plat), XML
 * Mar04: **RubyGems** - Ruby pkg man
 * Jul04: (Apache) **Maven** - Java + C#/Ruby/Scala
