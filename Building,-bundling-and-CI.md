@@ -26,7 +26,7 @@
 * Jan21: Buck (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: Re.Pack (Haul, Webpack-based) - RN builder
 * 🚧: [swcpack](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
-* 🚧: Buck2
+* 🚧: [Buck2](https://github.com/leotm/react-native-template-new-architecture/issues/1673)
 
 # Android
 
