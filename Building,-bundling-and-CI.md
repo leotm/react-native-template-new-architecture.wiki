@@ -20,7 +20,7 @@
 * May14: Sbt - Scala (needs Java)
 * Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
 * Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
-* Apr18: [**Metro**](https://developers.facebook.com/blog/post/2021/11/01/eli5-metro-javascript-bundler-react-native/) (Meta) - RN JS bundler (customise w rnx-kit) - [minify minify faster](https://github.com/EvanBacon/metro-minify-esbuild)
+* Apr18: [**Metro**](https://developers.facebook.com/blog/post/2021/11/01/eli5-metro-javascript-bundler-react-native/) (Meta) - RN JS bundler (customise w rnx-kit) - [minify faster](https://github.com/EvanBacon/metro-minify-esbuild)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
 * Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
 * Jan21: **Buck** (Meta) - Java/Android/iOS/Other - inspired by Bazel
