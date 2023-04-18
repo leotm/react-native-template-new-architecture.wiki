@@ -1,6 +1,4 @@
-# React Native EU 2020 - Virtual Edition
-
-https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm
+# [React Native EU 2020 - Virtual Edition](https://www.youtube.com/playlist?list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm)
 
 - [React Native EU 2020: Eli White - Modernizing React Native’s JavaScript](https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=1)
 - [React Native EU 2020: Steven Moyes - Building For Desktops And Dual Screens](https://www.youtube.com/watch?v=gWOrCedNR9M&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm&index=2)
