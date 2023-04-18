@@ -1,4 +1,4 @@
-# React Native EU 2020 - Virtual Edition (playlist)
+# React Native EU 2020 - Virtual Edition
 
 https://www.youtube.com/watch?v=QwoQgzBgJu8&list=PLZ3MwD-soTTEGG42-BvoqD0qK0vKV2ygm
 
