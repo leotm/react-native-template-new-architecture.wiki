@@ -3,7 +3,7 @@
 + [React Native EU Conference 2022 - Day I](https://www.youtube.com/watch?v=7QeINTWLUkc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=1)
 + [React Native EU Conference 2022 - Day II](https://www.youtube.com/watch?v=uLicTDG5hSs&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=2)
 
-- [Bringing the New React Native Architecture to the OSS community - N. Corti](https://www.youtube.com/watch?v=GJxL2aiIX3Q&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=5)
+- [**Bringing the New React Native Architecture to the OSS community - N. Corti**](https://www.youtube.com/watch?v=GJxL2aiIX3Q&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=5)
 - [Changing React Native... from within! - Adam Foxman](https://www.youtube.com/watch?v=zgAjZVcvsv8&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=6)
 - [How to access all the Objective-C APIs using JSI - Jamie Birch](https://www.youtube.com/watch?v=foEacW-Ze3w&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=7)
 - [How we made our app 80% faster, a data structure story - Marin Godechot](https://www.youtube.com/watch?v=8FjGjXiTfyc&list=PLZ3MwD-soTTE-qcA0MrcvZBdmkHJSIjJX&index=8)
