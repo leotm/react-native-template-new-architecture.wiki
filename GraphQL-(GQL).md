@@ -9,6 +9,7 @@
 - Feb15 [Introducing Relay and GraphQL](https://reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html)
 - Dec17 [fb f8app example](https://github.com/fbsamples/f8app)
 - Apr19 [Why does Artsy use Relay?](https://artsy.github.io/blog/2019/04/10/omakase-relay)
+- Nov22 [GraphQL with Relay Modern](https://youtu.be/1e7pbXr4Dd8)
 
 # Apollo (Sept15)
 
