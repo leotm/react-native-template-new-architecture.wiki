@@ -40,6 +40,14 @@ _On destination device, codesign forced w signing identity `-`_
 
 ## xcrun
 
+### log
+
+```sh
+xcrun simctl spawn "iPhone 12 Pro" log stream --level debug --style compact --predicate 'process == "MetaMask"'
+```
+
+### dark
+
 ```sh
 xcrun simctl ui booted appearance dark
 ```
