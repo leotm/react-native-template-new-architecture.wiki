@@ -47,7 +47,7 @@ xcrun simctl spawn 'iPhone 12 Pro' log stream --help
 ```
 
 ```sh
-xcrun simctl spawn 'iPhone 12 Pro' log stream --level debug --style compact --predicate 'process == "<process>"'
+xcrun simctl spawn 'iPhone 12 Pro' log stream --level debug --style compact --process <Process>
 ```
 
 ### dark
