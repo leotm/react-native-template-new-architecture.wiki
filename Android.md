@@ -160,6 +160,8 @@ adb reverse tcp:8097 tcp:8097
 adb uninstall <applicationId>
 ```
 
+_e.g. io.metamask_
+
 ---
 
 # 🐛
