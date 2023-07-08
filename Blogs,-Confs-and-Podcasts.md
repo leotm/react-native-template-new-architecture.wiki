@@ -34,6 +34,8 @@
 - Kotlin Global Summit
 - iOS Global Summit
 - NDC London
+- React Summit Jun
+- JSNation Jun
 
 # YouTube
 
