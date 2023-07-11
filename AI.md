@@ -14,4 +14,4 @@ https://copilot.github.com
 
 ---
 
-Nowdays chatGPT99
+Nowdays chatGPT 99
