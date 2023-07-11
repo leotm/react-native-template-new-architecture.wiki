@@ -1,6 +1,6 @@
 - [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.modeapp.com/bitcoin-white-paper.pdf) ([alt](https://bitcoinwhitepaper.co/bitcoin.pdf))
   - https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991 😅
-- [Computerphile > Blockchain Benefits](https://www.youtube.com/watch?v=qBAOsB6ETrY)
+- [Computerphile - Blockchain Benefits](https://www.youtube.com/watch?v=qBAOsB6ETrY)
 - decentralised
 - immutable (tampering hard/exp/visible)
 - linked list, but -> hash fn
