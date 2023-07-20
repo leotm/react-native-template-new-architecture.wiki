@@ -10,6 +10,10 @@ later: https://docs.npmjs.com/cli/v7/using-npm/workspaces
 
 https://github.com/lerna/lerna
 
+# pnpm (Aug16)
+
+> Fast, disk space efficient package manager
+
 # Yarn workspaces (Mar19)
 
 > doesn't compete with Lerna. Lerna will use Yarn's workspaces if pos. Lerna's like a high-level layer on top of the low-level Yarn implementation
