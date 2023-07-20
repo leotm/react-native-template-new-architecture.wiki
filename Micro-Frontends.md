@@ -2,6 +2,8 @@
 
 > the package manager for JavaScript
 
+later: https://docs.npmjs.com/cli/v7/using-npm/workspaces
+
 # Lerna (Jan16)
 
 > ...managing JS projects with multiple packages
