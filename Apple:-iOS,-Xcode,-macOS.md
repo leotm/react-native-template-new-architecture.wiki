@@ -26,6 +26,8 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 - https://xcodereleases.com
 - https://developer.apple.com/documentation/xcode-release-notes
 
+https://gist.github.com/leotm/94061a20d952d70e8381663af3ce9827
+
 # CL Tools for Xcode
 
 > The Command Line Tools enable UNIX-style development via Terminal by installing command line developer tools, as well as macOS SDK frameworks and headers. Many useful tools are included, such as the Apple LLVM compiler, linker, and Make. If you use Xcode, these tools are also embedded within the Xcode IDE.
