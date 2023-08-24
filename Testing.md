@@ -24,7 +24,7 @@
 - vids (Detox, scrcpy)
 - cov map +/-
 - Maestro: mobile.dev
-- [Appium](https://github.com/leotm/react-native-template-new-architecture/wiki/E2E#appium)?
+- [Appium](https://github.com/leotm/react-native-template-new-architecture/wiki/E2E#appium)
 
 # Compat
 
