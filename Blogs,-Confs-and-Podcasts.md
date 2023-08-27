@@ -27,6 +27,8 @@
 - [App.js Conf](https://appjs.co/) May
 - [Chain React](https://chainreactconf.com/) May ([2023](https://sessionize.com/chain-react-2023/?e=45a913))
 - [React Native EU](https://www.react-native.eu/) Sept
+- [TypeScript Congress](https://typescriptcongress.com/) Sept
+- [JS GameDev Summit](https://jsgamedev.com/) Sept
 - [React Advanced](https://reactadvanced.com/) Oct
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov ([2021](https://attendees.bizzabo.com/417034/agenda?date=1668038400000))
 - [JSConf](https://jsconf.com/)
