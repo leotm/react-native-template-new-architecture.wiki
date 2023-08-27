@@ -30,6 +30,7 @@
 - [TypeScript Congress](https://typescriptcongress.com/) Sept
 - [JS GameDev Summit](https://jsgamedev.com/) Sept
 - [React Advanced](https://reactadvanced.com/) Oct
+- [Test JS Summit](https://www.testjssummit.com/) Dec
 - [Mobile DevOps Summit](https://www.mobiledevops.io/summit) Nov ([2021](https://attendees.bizzabo.com/417034/agenda?date=1668038400000))
 - [JSConf](https://jsconf.com/)
 - React Conf ([2021](https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa), [older](https://www.youtube.com/@reactconf8476/playlists))
