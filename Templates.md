@@ -16,7 +16,7 @@ https://github.com/thecodingmachine/react-native-boilerplate
 
 # Ignite (ts, cli)
 
-https://github.com/infinitered/ignite/tree/master/boilerplate
+https://github.com/infinitered/ignite
 
 <details>
   <summary>Structure</summary>
