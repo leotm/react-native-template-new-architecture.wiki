@@ -14,10 +14,6 @@ _https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperEx
 
 https://github.com/thecodingmachine/react-native-boilerplate
 
-# Artsy (ts, nav, relay)
-
-https://github.com/artsy/react-native-starter
-
 # Ignite (ts, cli)
 
 https://github.com/infinitered/ignite/tree/master/boilerplate
