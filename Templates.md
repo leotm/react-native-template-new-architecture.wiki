@@ -8,12 +8,6 @@ _https://github.com/facebook/react-native/tree/main/packages/rn-tester js `ENV['
 
 _https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample js_
 
-# TheCodingMachine RN boilerplate (ts)
-
-> RN template for building solid apps
-
-https://github.com/thecodingmachine/react-native-boilerplate
-
 # Ignite (ts, cli)
 
 https://github.com/infinitered/ignite
@@ -53,6 +47,12 @@ https://github.com/infinitered/ignite
 - test
 
 </details>
+
+# TheCodingMachine RN boilerplate (ts)
+
+> RN template for building solid apps
+
+https://github.com/thecodingmachine/react-native-boilerplate
 
 # Storybook (ts)
 
