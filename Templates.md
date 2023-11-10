@@ -48,7 +48,7 @@ https://github.com/infinitered/ignite
 
 </details>
 
-# TheCodingMachine RN boilerplate (ts)
+# TheCodingMachine (ts)
 
 > RN template for building solid apps
 
