@@ -12,42 +12,6 @@ _https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperEx
 
 https://github.com/infinitered/ignite
 
-<details>
-  <summary>Structure</summary>
-
-- app
-  - components
-  - config
-  - i18n
-  - models?
-  - navs
-  - screens
-  - services
-    - api
-    - reactotron
-  - theme
-    - index
-    - fonts
-    - colours
-    - palette
-    - spacing
-    - timing?
-    - typography
-  - utils
-    - storage
-- assets
-  - fonts
-  - images
-- bin
-  - postInstall
-  - setup
-- e2e
-- storybook
-  - views
-- test
-
-</details>
-
 # TheCodingMachine (ts)
 
 > RN template for building solid apps
