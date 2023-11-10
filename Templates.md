@@ -12,6 +12,18 @@ _https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperEx
 
 https://github.com/infinitered/ignite
 
+# Nx (ts, cli)
+
+https://github.com/nrwl/nx/tree/master/packages/react-native
+
+<s>https://github.com/nrwl/nx-react-native</s>
+
+- Super verbose structure (each module own package.json/tsconfig/etc)
+- Typical simplified proj/repo
+  - @rn-app-1
+  - @rn-app-2
+  - @rn-shared-ui
+
 # TheCodingMachine (ts)
 
 > RN template for building solid apps
@@ -31,18 +43,6 @@ https://github.com/jhipster/generator-jhipster-react-native
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native-jest
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native-detox-instruments
-
-# Nx (ts, cli)
-
-https://github.com/nrwl/nx/tree/master/packages/react-native
-
-<s>https://github.com/nrwl/nx-react-native</s>
-
-- Super verbose structure (each module own package.json/tsconfig/etc)
-- Typical simplified proj/repo
-  - @rn-app-1
-  - @rn-app-2
-  - @rn-shared-ui
 
 # solito (nextjs)
 
