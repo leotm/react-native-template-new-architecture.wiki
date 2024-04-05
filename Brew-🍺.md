@@ -5,6 +5,12 @@
 - _formula_: pkg def .rb (source code compiled, managed by brew)
 - _cask_: app binary (can incl. GUI)
 
+# Formulae
+
+https://github.com/Homebrew/homebrew-core/tree/master/Formula
+
+e.g. `yarn`
+
 # Allow alternate casks
 
 ```sh
