@@ -96,6 +96,14 @@ android/build/
 android/local.properties
 ```
 
+# Bundles
+
+- `android/app/build/ASSETS/createBundleReleaseJsAndAssets/index.android.bundle`
+- `android/app/build/generated/sourcemaps/react/release/index.android.bundle.map`
+
++ `android/app/build/outputs/bundle/debug/app-debug.aab`
++ `android/app/build/outputs/bundle/release/app-release.aab`
+
 # JDK
 
 _Any aarch64 JDK v11+ (unofficial, [~x2 faster](https://github.com/facebook/react-native-website/pull/3027#discussion_r835914930)), official 32-bit slower_
