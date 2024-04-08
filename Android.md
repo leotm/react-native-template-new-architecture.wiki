@@ -162,6 +162,12 @@ e.g.
 adb reverse tcp:8097 tcp:8097
 ```
 
+## Install apk
+
+```sh
+adb install <path-to-apk>
+```
+
 ## Uninstall app
 
 ```sh
