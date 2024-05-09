@@ -29,6 +29,7 @@ _[Android 13 Beta](https://developer.android.com/about/versions/13/release-notes
 _~/.gradle/caches/*_
 
 ```sh
+cd android
 ./gradlew wrapper --gradle-version=7.x --distribution-type=all
 ```
 
