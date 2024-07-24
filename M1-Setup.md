@@ -29,6 +29,7 @@ _Default apple verification via safari with auto fingerprint bugged_
 * github
 * reactotron
 * jenv
+* act
 
 ---
 
