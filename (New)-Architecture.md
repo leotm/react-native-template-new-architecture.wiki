@@ -86,4 +86,4 @@ Open [Xcode 13 using Rosetta](https://i.stack.imgur.com/jj508.png) or iTerm
 
 ---
 
-React Native > _[Feature requests](https://react-native.canny.io/feature-requests)_
+<s> React Native > _[Feature requests](https://react-native.canny.io/feature-requests)_ </s>
