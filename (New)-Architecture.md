@@ -33,7 +33,9 @@ _C++ State update skip (React) renders_
 - <s>[📚 Guide: Getting Started with The New Architecture (a.k.a. the Playbook)](https://github.com/facebook/react-native-website/pull/2879)</s>
 
 <s>_https://github.com/facebook/react-native/tree/main/ReactCommon/jsi_</s>
+
 https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsi/jsi
+
 https://github.com/facebook/hermes/tree/main/API/jsi/jsi
 
 # Old 🌉
