@@ -21,7 +21,7 @@
 * Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
 * Apr18: **Metro** (Meta) - RN JS bundler (customise w rnx-kit) - [minify faster](https://github.com/EvanBacon/metro-minify-esbuild)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
-* Jun20: nodejs/gyp-next - forked GYP for Node.js projects
+* Jun20: **nodejs/gyp-next** - forked GYP for Node.js projects
 * Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
 * Jan21: **Buck** (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: **Re.Pack** (_Haul_, Webpack-based) - RN builder
