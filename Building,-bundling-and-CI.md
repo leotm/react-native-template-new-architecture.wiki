@@ -11,9 +11,9 @@
 * Jul04: (Apache) **Maven** - Java + C#/Ruby/Scala ([lol](https://user-images.githubusercontent.com/1881059/166101811-93e6ae18-9c17-43ff-a4dc-81404b16193a.PNG))
 * Apr08: **Gradle** - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
 * Nov09: Leiningen - Clojure
-* 2010: **Ninja** (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
 * 2011: (chromium/gyp, Google) - Generate Your Projects (native IDE project files to build Chrome)
 * Sep11: **CocoaPods** - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
+* 2012: **Ninja** (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
 * May14: Sbt - Scala (needs Java)
 * Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
 * 2016: GN (Google) - generate Ninja builds (replaced GYP)
