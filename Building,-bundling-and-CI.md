@@ -16,16 +16,19 @@
 * Apr08: **Gradle** - Groovy/Kotlin DSL (bundles RN w Metro) (top-down)
 * Nov09: Leiningen - Clojure
 * 2010: **Ninja** (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
-* 2011: GYP (Google) - Generate Yo Projects - native IDE project files to build Chrome
+* 2011: (chromium/gyp, Google) - Generate Your Projects (native IDE project files to build Chrome)
 * Sep11: **CocoaPods** - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
 * May14: Sbt - Scala (needs Java)
 * Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
+* 2016: GN (Google) - generate Ninja builds (replaced GYP)
 * Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
 * Apr18: [**Metro**](https://developers.facebook.com/blog/post/2021/11/01/eli5-metro-javascript-bundler-react-native/) (Meta) - RN JS bundler (customise w rnx-kit) - [minify faster](https://github.com/EvanBacon/metro-minify-esbuild)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
+* Jun20: nodejs/gyp-next - forked GYP for Node.js projects
 * Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
 * Jan21: **Buck** (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: **Re.Pack** (_Haul_, Webpack-based) - RN builder
+* May21?: nodejs/node-gyp - Node.js addons
 * 🚧: [**swcpack**](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
 * 🚧: [**Buck2**](https://github.com/leotm/react-native-template-new-architecture/issues/1673)
 
