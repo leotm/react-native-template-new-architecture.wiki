@@ -14,7 +14,7 @@
 * 2011: (chromium/gyp, Google) - Generate Your Projects (native IDE project files to build Chrome)
 * Sep11: **CocoaPods** - Obj-C/Swift dep man (inspired by RubyGems) and auto Xcode integ 
 * 2012: **Ninja** (Google) - Make replacement, speed up Chrome, parts of Android, LLVM, other
-* May14: sbt - simple build tool - build Java/Scala/Kotlin
+* May14: sbt - simple build tool - build Java/Scala/Kotlin projects
 * Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
 * 2016: GN (Google) - generate Ninja builds (replaced GYP)
 * Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
