@@ -28,7 +28,7 @@
 * Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
 * Jan21: **Buck** (Meta) - Java/Android/iOS/Other - inspired by Bazel
 * Mar21: **Re.Pack** (_Haul_, Webpack-based) - RN builder
-* May21?: nodejs/node-gyp - Node.js addons
+* May21?: nodejs/node-gyp - build Node.js native addons
 * 🚧: [**swcpack**](https://swc.rs/docs/usage/bundling) (Rust-based) - bundle JS/TS
 * 🚧: [**Buck2**](https://github.com/leotm/react-native-template-new-architecture/issues/1673)
 
