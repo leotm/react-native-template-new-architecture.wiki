@@ -19,7 +19,7 @@
 * Mar15: **Bazel** (_Blaze_) - Starlark (Python) rules/macros - Java/C/C++/Go/Python/Objective-C/Bourne - Android/iOS - (bottom-up)
 * 2016: GN (Google) - generate Ninja builds (replaced GYP)
 * Feb16: **Please** - not Maven, pip, or go build - not make - not Bazel, Buck or Pants - no Windows
-* Apr18: **Metro** (Meta) - RN JS bundler (customise w rnx-kit) - [minify faster](https://github.com/EvanBacon/metro-minify-esbuild)
+* Apr18: **Metro** (Meta) - RN JS bundler (customise w rnx-kit)
 * Jun18: Pants - Python/Go/Java/Scala/Shell/Docker - inspired by Blaze - JS help needed (contribute after CLI or earlier)
 * Jun20: **nodejs/gyp-next** - forked GYP for Node.js projects
 * Nov20: **ESBuild** - extremely fast JS/CSS bundler/minifier
