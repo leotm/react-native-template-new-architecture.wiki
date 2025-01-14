@@ -307,4 +307,6 @@ https://github.com/dai-shi/use-context-selector
 
 https://github.com/statelyai/xstate/tree/main/packages/xstate-fsm
 
+https://github.com/boneskull/xstate-audition
+
 # Enums (15)
