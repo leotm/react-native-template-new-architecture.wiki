@@ -305,7 +305,7 @@ https://github.com/dai-shi/use-context-selector
 - React 18 ✔️
 - [XState in React Native - How I finally managed to keep my views lean and my logic clean - March 2023](https://www.youtube.com/watch?v=AjaIE49e8aw)
 
-https://github.com/statelyai/xstate/tree/main/packages/xstate-fsm
+https://github.com/statelyai/xstate
 
 https://github.com/boneskull/xstate-audition
 
