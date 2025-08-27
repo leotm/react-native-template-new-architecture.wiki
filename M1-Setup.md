@@ -50,4 +50,4 @@
 
 `brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` 🔥
 
-TODO: Check fresh M2 (MacBook Pro), M4 (Mac Studio)
+TODO: Check M4 (MacBook Pro or Mac Studio)
