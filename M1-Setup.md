@@ -57,3 +57,9 @@
 `brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` 🔥
 
 TODO: Check M4 (MacBook Pro or Mac Studio)
+
+
+```
+# Default $PATH
+/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin
+```
