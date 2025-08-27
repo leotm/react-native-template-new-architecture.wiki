@@ -3,8 +3,14 @@
 * [beta.apple.com > Guide for Beta Software > macOS](https://beta.apple.com/en-GB/guide)
 * [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) 🔥 ~17 GB
-* ...
 * brew
+  > You are using macOS 26.0.
+  > We do not provide support for this pre-release version.
+  > This installation may not succeed.
+  > After installation, you will encounter build failures with some formulae.
+  > Please create pull requests instead of asking for help on Homebrew's GitHub,
+  > Twitter or any other official channels. You are responsible for resolving any
+  > issues you experience while you are running this pre-release version.
 * iterm2
 * zsh, oh my zsh, setopt autocd
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
