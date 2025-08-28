@@ -69,3 +69,5 @@ TODO: Check M4 (MacBook Pro or Mac Studio)
 # System default bins
 ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
 ```
+
+`whereis` ignores `$PATH`
