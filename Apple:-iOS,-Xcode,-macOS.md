@@ -22,8 +22,8 @@ https://beta.apple.com/sp/betaprogram/guide#ios
 
 > This is the complete Xcode developer toolset for Apple Watch, Apple TV, iPhone, iPad, and Mac. It includes the Xcode IDE, iOS Simulator, and all required tools and frameworks for building iOS, watchOS, tvOS, and macOS apps.
 
-- https://developer.apple.com/download/all/?q=xcode
-- https://xcodereleases.com
+- https://developer.apple.com/download/all/?q=xcode (Apple silicon 2.05 GB)
+- https://xcodereleases.com (Universal 2.60 GB)
 - https://developer.apple.com/documentation/xcode-release-notes
 
 https://gist.github.com/leotm/94061a20d952d70e8381663af3ce9827
