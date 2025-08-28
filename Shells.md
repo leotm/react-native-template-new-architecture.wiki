@@ -24,7 +24,17 @@
 * 2019 Nu shell (Rust)
 
 ```shell
-cat /etc/shells 
+# M2 Pro
+
+uname -v
+Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020
+
+sw_vers
+ProductName:		macOS
+ProductVersion:		26.0
+BuildVersion:		25A5349a
+
+cat /etc/shells                   
 # List of acceptable shells for chpass(1).
 # Ftpd will not allow users to connect who are not using
 # one of these shells.
