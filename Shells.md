@@ -21,3 +21,4 @@
 * 1997 Debian Almquist Shell aka Dash (C)
 * 2005 Fish (Rust) 🐟
 * 2006 PowerShell (C#, PowerShell) Windows (new) Windows Terminal
+* 2019 Nu shell (Rust)
