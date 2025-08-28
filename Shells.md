@@ -22,3 +22,18 @@
 * 2005 Fish (Rust) 🐟
 * 2006 PowerShell (C#, PowerShell) Windows (new) Windows Terminal
 * 2019 Nu shell (Rust)
+
+```shell
+cat /etc/shells 
+# List of acceptable shells for chpass(1).
+# Ftpd will not allow users to connect who are not using
+# one of these shells.
+
+/bin/bash
+/bin/csh
+/bin/dash
+/bin/ksh
+/bin/sh
+/bin/tcsh
+/bin/zsh
+```
