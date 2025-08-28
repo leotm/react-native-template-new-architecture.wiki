@@ -12,6 +12,7 @@
   > Twitter or any other official channels. You are responsible for resolving any
   > issues you experience while you are running this pre-release version.
 * brew install zsh
+* echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells
 * iterm2
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
