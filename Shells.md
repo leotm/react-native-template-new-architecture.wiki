@@ -17,7 +17,7 @@
   - zplug
   - zen
   - Antidote (Shell)
-* 1993 **Command Prompt** (C, C++) Windows (old)
+* 1993 **Command Prompt** aka cmd.exe (C, C++) Windows (old)
 * 1997 Debian Almquist Shell aka Dash (C)
 * 2005 Fish (Rust) 🐟
 * 2006 **PowerShell** (C#, PowerShell) Windows (new) Windows Terminal
