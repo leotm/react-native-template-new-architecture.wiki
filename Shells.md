@@ -1,7 +1,7 @@
 * 1971 Thompson shell 
 * 1975 PWB (aka Mashey) shell
 * 1978 C shell (C)
-* 1979 Bourne shell (C, macros like ALGOL 68)
+* 1979 **Bourne** shell (C, macros like ALGOL 68)
 * 1980 COMMAND.COM (x86 assembly)
 * 1981 TENEX C shell (C)
 * 1983 Korn shell (C)
@@ -17,10 +17,10 @@
   - zplug
   - zen
   - Antidote (Shell)
-* 1993 Command Prompt (C, C++) Windows (old)
+* 1993 **Command Prompt** (C, C++) Windows (old)
 * 1997 Debian Almquist Shell aka Dash (C)
 * 2005 Fish (Rust) 🐟
-* 2006 PowerShell (C#, PowerShell) Windows (new) Windows Terminal
+* 2006 **PowerShell** (C#, PowerShell) Windows (new) Windows Terminal
 * 2019 Nu shell (Rust)
 
 ```shell
