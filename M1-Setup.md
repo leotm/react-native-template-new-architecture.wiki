@@ -16,7 +16,7 @@
   * `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
   * `chsh -s /opt/homebrew/bin/zsh`
   * choose framework or plugin manager
-* iterm2
+* choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
 * `xcode-select --install` (CLI tools) _eta 125 hrs (⊙＿⊙')_
