@@ -18,7 +18,6 @@
   * choose framework or plugin manager
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * `brew install --cask rectangle`
-* get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
 * `xcode-select --install` (CLI tools) _eta 125 hrs (⊙＿⊙')_
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
@@ -29,10 +28,9 @@
 
 ###### +
 
-* vpn
+* von
 * flux / night shift
-* flipper
-  * [idb](https://github.com/facebook/idb#idb-client)
+* get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * fastlane
 * scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
