@@ -1,25 +1,22 @@
-# Bourne
-
-```sh
-/bin/sh
-```
-
-# Bash
-
-```sh
-/bin/bash
-```
-
-[Major Differences From The Bourne Shell](https://www.gnu.org/software/bash/manual/html_node/Major-Differences-From-The-Bourne-Shell.html)
-
-# Z shell
-
-```sh
-/bin/zsh
-```
-
-[Similarities with bash](https://zsh.sourceforge.io/FAQ/zshfaq02.html#l14)
-
-## Oh My Zsh
-
-[What is Oh My Zsh and what does it have to do with zsh?](https://github.com/ohmyzsh/ohmyzsh/wiki/FAQ#what-is-oh-my-zsh-and-what-does-it-have-to-do-with-zsh)
+* 1971 Thompson shell 
+* 1975 PWB (aka Mashey) shell
+* 1978 C shell (C)
+* 1979 Bourne shell (C, macros like ALGOL 68)
+* 1980 COMMAND.COM (x86 assembly)
+* 1981 TENEX C shell (C)
+* 1983 Korn shell (C)
+* 1988 Hamilton C shell (C)
+* 1989 rc Unix shell (Hare) 🐇
+* 1989 Bourne Again shell aka Bash 📦 (C) Linux, macOS (old), Windows (WSL, Git for Windows) [bash vs Bourne](https://www.gnu.org/software/bash/manual/html_node/Major-Differences-From-The-Bourne-Shell.html)
+* 1990 Z shell (C) macOS (new) [comparisons](https://zsh.sourceforge.io/FAQ/zshfaq02.html)
+  - Oh My Zsh (Shell) [why](https://github.com/ohmyzsh/ohmyzsh/wiki/FAQ#what-is-oh-my-zsh-and-what-does-it-have-to-do-with-zsh)
+  - Starship (Rust)
+  - Antigen (Shell, Perl)
+  - Prezto
+  - zplug
+  - zen
+  - Antidote (Shell)
+* 1993 Command Prompt (C, C++)
+* 1997 Debian Almquist Shell aka Dash (C)
+* 2005 Fish (Rust) 🐟
+* 2006 PowerShell (C#, PowerShell) Windows (new) Windows Terminal
