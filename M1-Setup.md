@@ -11,7 +11,7 @@
   > Please create pull requests instead of asking for help on Homebrew's GitHub,
   > Twitter or any other official channels. You are responsible for resolving any
   > issues you experience while you are running this pre-release version.
-* brew install zsh
+* `brew install zsh`
 * echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells
 * chsh -s /opt/homebrew/bin/zsh
 * iterm2
