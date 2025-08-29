@@ -8,7 +8,7 @@
 * 1988 Hamilton C shell (C)
 * 1989 Almquist shell (C)
 * 1989 rc Unix shell (Hare) 🐇
-* 1989 Bourne Again shell aka **Bash** 📦 (C) Linux, macOS (old), Windows (WSL, Git for Windows) [bash vs Bourne](https://www.gnu.org/software/bash/manual/html_node/Major-Differences-From-The-Bourne-Shell.html)
+* 1989 Bourne Again shell aka **Bash** 📦 (C) Linux, macOS (old), Windows (WSL, Git for Windows) [Bash vs Bourne](https://www.gnu.org/software/bash/manual/html_node/Major-Differences-From-The-Bourne-Shell.html)
 * 1990 **Z shell** (C) macOS (new) [comparisons](https://zsh.sourceforge.io/FAQ/zshfaq02.html)
   - Oh My Zsh (Shell) [why](https://github.com/ohmyzsh/ohmyzsh/wiki/FAQ#what-is-oh-my-zsh-and-what-does-it-have-to-do-with-zsh)
   - Starship (Rust)
