@@ -16,8 +16,8 @@
   * `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
   * `chsh -s /opt/homebrew/bin/zsh` (or via GUI [System Settings](https://discussions.apple.com/docs/DOC-250004607))
   * choose framework or plugin manager
-* choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
+* choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
 * `xcode-select --install` (CLI tools) _eta 125 hrs (⊙＿⊙')_
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
