@@ -19,7 +19,7 @@
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
-* `xcode-select --install` (CLI tools) _eta 125 hrs (⊙＿⊙')_
+* `xcode-select --install` (CLI tools)
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * get yarn, then set version berry, yarn set version canary
