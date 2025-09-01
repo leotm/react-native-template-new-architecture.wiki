@@ -3,7 +3,7 @@
 # 2013 Xamarin _Microsoft_
 
 - C#
-- also Windows
+- +Windows
 - succeeded by .NET MAUI, 2024 ☠️
 
 # 2014 NativeScript _Telerik_
@@ -27,8 +27,6 @@
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
 
-> same design/UI for Android/iOS
-
 # 2020 Kotlin Multiplatform Mobile (KMM) _JetBrains_
 
 - write native ez
@@ -44,7 +42,7 @@
 
 - 2022 official
 - C#, XAML
-- also Windows/macOS
+- +Windows/macOS
 
 ---
 
