@@ -1,15 +1,15 @@
-# (Native Android/iOS)
+# (Native Android/iOS) _Google / Apple_
 
 # 2013 Xamarin
 
-# 2014 NativeScript
+# 2014 NativeScript _Telerik_
 
 - 2015 official release
 - truly native
 - js/ts, angular ☠️
 - 
 
-# 2015 React Native (RN)
+# 2015 React Native (RN) _Meta_
 
 - js/ts
 - js VM (debug: V8, prod: JSC/Hermes)
@@ -19,7 +19,7 @@
   - native Android/iOS
   - RN Paper (Material Design Android/iOS)
 
-# 2017 Flutter
+# 2017 Flutter _Google_
 
 - Dart
 - no VM (prod)
@@ -30,7 +30,7 @@
 
 > same design/UI for Android/iOS
 
-# 2020 Kotlin Multiplatform Mobile (KMM)
+# 2020 Kotlin Multiplatform Mobile (KMM) _JetBrains_
 
 - write native ez
 - no VM
@@ -42,8 +42,6 @@
   - no interop bottlenecks
 
 > lots of business logic and the design is easy to achieve
-
-# NativeScript
 
 ---
 
