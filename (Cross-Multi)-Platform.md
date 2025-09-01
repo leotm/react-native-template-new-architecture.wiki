@@ -15,8 +15,8 @@
 # 2015 React Native (RN) _Meta_
 
 - js/ts (OTA: <s>codepush</s expo eas)
-- js<->native bridge (soon JSI)
-- js-only (logic) updates pos (CodePush)
+- js/ts -> <s>bridge</s> new arch -> native
+  - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
 - js VM (debug: V8, prod: JSC/Hermes)
 - UI: js (soon Fabric)
   - native Android/iOS
