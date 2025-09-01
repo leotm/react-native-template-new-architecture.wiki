@@ -2,8 +2,9 @@
 
 # 2013 Xamarin _Microsoft_
 
-- C# for Android/iOS/Windows
-- succeeded by 2022 .NET MAUI, 2024 ☠️
+- C#
+- also Windows
+- succeeded by .NET MAUI, 2024 ☠️
 
 # 2014 NativeScript _Telerik_
 
@@ -36,18 +37,18 @@
 
 - write native ez
 - no VM
-- business logic, no UI
+- shared business logic
 - keep native UI
   - no eco, works w native platform eco's
   - SwiftUI / Jetpack Compose
 - no intermediate layer
   - no interop bottlenecks
 
-> lots of business logic and the design is easy to achieve
+# 2020 .NET Multi-platform App UI (.NET MAUI) _Microsoft_
 
-# 2022 .NET Multi-platform App UI (.NET MAUI)
-
-
+- 2022 official release
+- C#, XAML
+- also Windows/macOS
 
 ---
 
