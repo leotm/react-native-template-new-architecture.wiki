@@ -14,7 +14,7 @@
 
 # 2015 React Native (RN) _Meta_
 
-- js/ts (OTA: <s>codepush</s expo eas)
+- js/ts (OTA: <s>codepush</s> expo eas)
 - js/ts -> <s>bridge</s> new arch -> native
   - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
 - js VM (debug: V8, prod: JSC/Hermes)
