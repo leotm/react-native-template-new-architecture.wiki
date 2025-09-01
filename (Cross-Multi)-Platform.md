@@ -4,8 +4,10 @@
 
 # 2014 NativeScript
 
+- 2015 official release
 - truly native
 - js/ts, angular ☠️
+- 
 
 # 2015 React Native (RN)
 
