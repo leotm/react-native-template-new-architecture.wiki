@@ -1,4 +1,4 @@
-# Native (Android/iOS) _Google / Apple_
+# Native (Android/iOS) _Google/Apple_
 
 # 2013 Xamarin _Microsoft_
 
