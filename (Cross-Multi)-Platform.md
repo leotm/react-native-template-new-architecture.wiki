@@ -2,8 +2,7 @@
 
 # 2013 Xamarin _Microsoft_
 
-- C#
-- +Windows
+- C# -> native(+Windows)
 - succeeded by .NET MAUI, 2024 ☠️
 
 # 2014 NativeScript _Telerik_
