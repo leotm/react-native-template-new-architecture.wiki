@@ -7,8 +7,8 @@
 
 # 2014 NativeScript _Telerik_
 
-- 2015 official
 - js/ts -> native
+- 2015 official
 - 20:15 angular ☠️ 19 vue 20 svelte 23 react/solid
 
 # 2015 React Native (RN) _Meta_
