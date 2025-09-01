@@ -24,9 +24,8 @@
 
 # 2017 Flutter _Google_
 
-- Dart
+- Dart <-> native bridge
 - no VM (prod)
-- Dart<->native bridge
 - UI: canvas (component updates have no effect)
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
