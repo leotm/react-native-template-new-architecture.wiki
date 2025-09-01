@@ -15,7 +15,7 @@
 
 - js/ts -> <s>bridge</s> new arch -> native
   - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
-  - native UI event (main/UI thread) or native event (native thread) -> JSI(C++) -> event loop (js thread), React/Fabric update -> JSI(C++) -> native UI update (main/UI thread)
+  - native UI event (main/UI thread) / native event (native thread) -> JSI(C++) -> event loop (js thread), React/Fabric/Yoga -> JSI(C++) -> native UI update (main/UI thread)
 - js OTA: <s>codepush</s> expo eas)
 - js VM: debug: V8, prod: JSC/(Static)Hermes
 
