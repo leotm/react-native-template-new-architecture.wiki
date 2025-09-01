@@ -40,9 +40,8 @@
 
 # 2020 .NET Multi-platform App UI (.NET MAUI) _Microsoft_
 
+- C#, XAML -> native(+Windows/macOS)
 - 2022 official
-- C#, XAML
-- +Windows/macOS
 
 ---
 
