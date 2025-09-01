@@ -14,10 +14,10 @@
 
 # 2015 React Native (RN) _Meta_
 
-- js/ts
-- js VM (debug: V8, prod: JSC/Hermes)
+- js/ts (updates via <s>codepush</s expo eas)
 - js<->native bridge (soon JSI)
 - js-only (logic) updates pos (CodePush)
+- js VM (debug: V8, prod: JSC/Hermes)
 - UI: js (soon Fabric)
   - native Android/iOS
   - RN Paper (Material Design Android/iOS)
