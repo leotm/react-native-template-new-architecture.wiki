@@ -36,7 +36,7 @@
 
 - write native ez
 - no VM
-- shared business logic
+- shared logic
 - keep native UI
   - no eco, works w native platform eco's
   - SwiftUI / Jetpack Compose
