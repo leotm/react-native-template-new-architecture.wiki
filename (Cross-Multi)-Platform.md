@@ -8,7 +8,7 @@
 
 # 2014 NativeScript _Telerik_
 
-- 2015 official release
+- 2015 official
 - js/ts -> native APIs
 - 20:15 angular ☠️ 19 vue 20 svelte 23 react/solid
 
@@ -46,7 +46,7 @@
 
 # 2020 .NET Multi-platform App UI (.NET MAUI) _Microsoft_
 
-- 2022 official release
+- 2022 official
 - C#, XAML
 - also Windows/macOS
 
