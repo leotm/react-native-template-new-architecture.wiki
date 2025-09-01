@@ -1,10 +1,13 @@
-# Native vs Cross-Platform
+# (Native Android/iOS)
 
-- Less people, reduced org scaling problems
+# 2013 Xamarin
 
-> Eventually - you will hire half somebody
+# 2014 NativeScript
 
-# React Native (RN)
+- truly native
+- js/ts, angular
+
+# 2015 React Native (RN)
 
 - js/ts
 - js VM (debug: V8, prod: JSC/Hermes)
@@ -14,7 +17,7 @@
   - native Android/iOS
   - RN Paper (Material Design Android/iOS)
 
-# Flutter
+# 2017 Flutter
 
 - Dart
 - no VM (prod)
@@ -25,7 +28,7 @@
 
 > same design/UI for Android/iOS
 
-# Kotlin Multiplatform Mobile (KMM)
+# 2020 Kotlin Multiplatform Mobile (KMM)
 
 - write native ez
 - no VM
@@ -37,6 +40,8 @@
   - no interop bottlenecks
 
 > lots of business logic and the design is easy to achieve
+
+# NativeScript
 
 ---
 
