@@ -1,13 +1,15 @@
 # (Native Android/iOS) _Google / Apple_
 
-# 2013 Xamarin
+# 2013 Xamarin _Microsoft_
+
+- C# for Android/iOS/Windows
+- succeeded by 2022 .NET MAUI, 2024 ☠️
 
 # 2014 NativeScript _Telerik_
 
 - 2015 official release
 - truly native
 - js/ts, angular ☠️
-- 
 
 # 2015 React Native (RN) _Meta_
 
@@ -42,6 +44,10 @@
   - no interop bottlenecks
 
 > lots of business logic and the design is easy to achieve
+
+# 2022 .NET Multi-platform App UI (.NET MAUI)
+
+
 
 ---
 
