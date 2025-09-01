@@ -18,9 +18,6 @@
 - js/ts -> <s>bridge</s> new arch -> native
   - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
 - js VM (debug: V8, prod: JSC/Hermes)
-- UI: js (soon Fabric)
-  - native Android/iOS
-  - RN Paper (Material Design Android/iOS)
 
 # 2017 Flutter _Google_
 
