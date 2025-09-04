@@ -16,6 +16,10 @@ contributions ideas
 * support all local LLM runners
 * support all LLM gateways
 
+test
+- https://github.com/eastlondoner/vibe-tools
+
+
 _⚠️ DO NOT: modify BUSL agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products (my opinion)_
 
 _BUSL: Business Source License_
