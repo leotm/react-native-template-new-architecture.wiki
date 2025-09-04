@@ -1,14 +1,14 @@
-* 2021 openai/codex ($/token) OpenAI (+codex-1,codex-mini) or local (LiteLLM)
-* 2023 Aider-AI/aider (free/cloud) cloud (Anthropic/OpenAI/DeepSeek) or local
-* 2023 TheR1D/shell_gpt (free/cloud) OpenAI or local (Ollama)
-* 2024 aws/amazon-q-developer-cli (free, 9/mo) Anthropic
-* 2025 smol-ai/developer (free) cloud (OpenAI/Anthropic)
-* 2025 block/goose (free/cloud) cloud (Anthropic/OpenAI/Google) or local (Ollama/LiteLLM)
-* 2025 anthropics/claude-code (0+/mo) Anthropic
-* 2025 All-Hands-AI/OpenHands (free/cloud) cloud (Anthropic/Google/DeepSeek/OpenAI) or local (LiteLLM)
-* 2025 google-gemini/gemini-cli (free, $?/mo) Google
-* 2025 cline/cline (free/cloud) cloud (Anthropic/OpenAI/xAI/Google) or local (Ollama/LMStudio)
-* 2025 Cursor Agent CLI (free/cloud) 
+* 2021 openai/codex: OpenAI (+codex-1,codex-mini) or local (LiteLLM) [$/token]
+* 2023 Aider-AI/aider: local or cloud (Anthropic/OpenAI/DeepSeek) [autonomous/agentic]
+* 2023 TheR1D/shell_gpt: local (Ollama) or OpenAI [general]
+* 2024 aws/amazon-q-developer-cli: Anthropic [$0-19/mo]
+* 2025 smol-ai/developer: cloud (OpenAI/Anthropic) [autonomous/agentic]
+* 2025 block/goose: local (Ollama/LiteLLM) or cloud (Anthropic/OpenAI/Google) [v autonomous/agentic]
+* 2025 anthropics/claude-code: Anthropic [autonomous/agentic] [$0-200/mo]
+* 2025 All-Hands-AI/OpenHands: local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [general, v autonomous/agentic]
+* 2025 google-gemini/gemini-cli: Google [general] [$0-45/mo]
+* 2025 cline/cline: local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [v autonomous/agentic]
+* 2025 Cursor Agent CLI: cloud (OpenAI/Anthropic/Google/xAI) or local (workaround) v autonomous/agentic (not open-source 😞)
 
 _cloud: $ per API call (key required)_
 
