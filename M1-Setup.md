@@ -18,13 +18,12 @@
   * choose framework or plugin manager
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
-* choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
+* choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers) get yarn, then set version berry, yarn set version canary
 * choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
 * `xcode-select --install` (CLI tools)
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
-* get yarn, then set version berry, yarn set version canary
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 
