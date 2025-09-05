@@ -23,8 +23,8 @@
 * 2006 **PowerShell** (C#, PowerShell) Windows (new) Windows Terminal
 * 2019 Nu shell (Rust) ✨
 * 202? ? <s>create first agentic shell</s> too late 😆
-* 2025 [Flux159/agentic-shell](https://github.com/Flux159/agentic-shell)
-* 2025 [mikecvet/nl-sh](https://github.com/mikecvet/nl-sh) wrapper
+* 2025 [Flux159/agentic-shell](https://github.com/Flux159/agentic-shell) 🔥
+* 2025 [mikecvet/nl-sh](https://github.com/mikecvet/nl-sh) wrapper 🔥
 * 202? ?
 
 ```shell
