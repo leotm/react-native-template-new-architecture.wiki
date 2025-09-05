@@ -3,7 +3,7 @@
 * 2023 [TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt): local (Ollama) or OpenAI [shell/one-shot]
 * 2024 [aws/amazon-q-developer-cli](https://github.com/aws/amazon-q-developer-cli): cloud (Anthropic) [chat] [$0-19/mo]
 * 2024 [github/gh-copilot](https://github.com/github/gh-copilot): cloud (OpenAI/Anthropic/Google/xAI) [chat/multimodal] [$0-39/mo]
-* 2025 [smol-ai/developer](https://github.com/smol-ai/developer): cloud (OpenAI/LiteLLM) or local (Ollama) [agentic/semi-autonomous//one-shot/multimodal]
+* 2025 [smol-ai/developer](https://github.com/smol-ai/developer): cloud (OpenAI/LiteLLM) or local (Ollama) [agentic/semi-autonomous/one-shot/multimodal]
 * 2025 [block/goose](https://github.com/block/goose): local (Ollama/LiteLLM) or cloud (Anthropic/OpenAI/Google) [agentic/autonomous]
 * 2025 [anthropics/claude-code](https://github.com/anthropics/claude-code): cloud (Anthropic) [agentic/autonomous/multi-modal] [$0-200/mo]
 * 2025 [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands): local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [agentic/autonomous/multimodal]
