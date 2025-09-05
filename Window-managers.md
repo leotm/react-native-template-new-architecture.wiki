@@ -5,7 +5,7 @@
 * 2014 BetterSnapTool (paid)
 * 2015 Divvy (paid)
 * 2018 Yabai
-* 2018 Rectangle
+* 2018 **Rectangle**
 * 2019 Swish (paid)
 * 2020 Raycast
 * 2022 macOS Stage Manager
