@@ -2,6 +2,7 @@
 * 2023 Aider-AI/aider: local or cloud (Anthropic/OpenAI/DeepSeek) [autonomous/agentic]
 * 2023 TheR1D/shell_gpt: local (Ollama) or OpenAI [general]
 * 2024 aws/amazon-q-developer-cli: Anthropic [$0-19/mo]
+* 2024 github/gh-copilot: cloud (OpenAI) [general] [$10-39/mo]
 * 2025 smol-ai/developer: cloud (OpenAI/Anthropic) [autonomous/agentic]
 * 2025 block/goose: local (Ollama/LiteLLM) or cloud (Anthropic/OpenAI/Google) [v autonomous/agentic]
 * 2025 anthropics/claude-code: Anthropic [autonomous/agentic] [$0-200/mo]
