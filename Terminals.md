@@ -6,3 +6,4 @@
 * 2017 Kitty
 * 2020 Windows Terminal
 * 2022 Warp 🔥 +agent +IDE
+* 202? ?
