@@ -5,4 +5,4 @@
 * 2016 Alacritty
 * 2017 Kitty
 * 2020 Windows Terminal
-* 2022 Warp 🤖 first AI shell?
+* 2022 Warp 🤖 first AI terminal?
