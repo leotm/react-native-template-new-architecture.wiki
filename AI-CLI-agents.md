@@ -14,8 +14,8 @@
 _cloud: $ per API call (key required)_
 
 contributions ideas
-* support all local LLM runners
-* support all LLM gateways
+* support additional local LLM runners
+* support additional LLM gateways
 * improve autonomy
 * add multimodal support
 
