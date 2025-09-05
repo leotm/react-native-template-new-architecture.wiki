@@ -10,3 +10,4 @@
 * 2020 Raycast
 * 2022 macOS Stage Manager
 * 2024 macOS native window tiling
+* 202? ❓⚡💡
