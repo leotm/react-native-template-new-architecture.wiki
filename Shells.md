@@ -22,7 +22,7 @@
 * 2005 Fish (Rust) 🐟
 * 2006 **PowerShell** (C#, PowerShell) Windows (new) Windows Terminal
 * 2019 Nu shell (Rust) ✨
-* 202? ? <s>create first agentic shell</> too late 😆
+* 202? ? <s>create first agentic shell</s> too late 😆
 * 2025 [Flux159/agentic-shell](https://github.com/Flux159/agentic-shell)
 
 ```shell
