@@ -23,6 +23,9 @@
 * 2006 **PowerShell** (C#, PowerShell) Windows (new) Windows Terminal
 * 2019 Nu shell (Rust) ✨
 
+contributions ideas
+- first agentic shell (AI shell), bonus: autonomy
+
 ```shell
 # M2 Pro
 
