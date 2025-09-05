@@ -9,7 +9,7 @@
 * 2025 [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands): local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [general, v autonomous/agentic]
 * 2025 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli): cloud (Google) [general, autonomous/agentic] [$0-45/mo]
 * 2025 [cline/cline](https://github.com/cline/cline): local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [v autonomous/agentic]
-* 2025 [Cursor Agent CLI](https://cursor.com/en/cli): cloud (OpenAI/Anthropic/Google/xAI) or local (workaround) v autonomous/agentic (not open-source 😞)
+* 2025 [Cursor Agent CLI](https://cursor.com/en/cli): cloud (OpenAI/Anthropic/Google/xAI) or local (workaround) [v autonomous/agentic]
 
 _cloud: $ per API call (key required)_
 
