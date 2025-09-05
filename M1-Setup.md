@@ -29,7 +29,7 @@
 
 ###### +
 
-* von
+* vpn
 * flux / night shift
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * fastlane
