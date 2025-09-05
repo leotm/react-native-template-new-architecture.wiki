@@ -25,7 +25,7 @@
 * 202? ? <s>create first agentic shell</s> too late 😆
 * 2025 [Flux159/agentic-shell](https://github.com/Flux159/agentic-shell) 🔥
 * 2025 [mikecvet/nl-sh](https://github.com/mikecvet/nl-sh) wrapper 🔥
-* 202? ?
+* 202? ❓
 
 ```shell
 # M2 Pro
