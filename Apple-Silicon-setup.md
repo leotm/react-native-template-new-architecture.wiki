@@ -25,7 +25,7 @@
   * `xcode-select --install` (CLI tools)
   * `sudo xcodebuild -license accept`
   * `xcodebuild -runFirstLaunch`
-  * Download iOS via Xcode
+  * `xcodebuild -downloadPlatform iOS`
 * android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
