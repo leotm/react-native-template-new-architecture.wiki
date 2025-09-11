@@ -4,7 +4,7 @@
 * [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
   * `softwareupdate -l`
-* brew (prepends to `$PATH`)
+* brew _prepends to `$PATH`_
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
@@ -32,7 +32,7 @@
   * `brew install --cask android-studio-preview@canary`
     * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
-  * `brew install volta` _creates ~/.volta/bin_
+  * `brew install volta` _creates `~/.volta/bin`_
   * ⚠️ `volta install node@24` ⚠️ [_good luck uninstalling_](https://github.com/volta-cli/volta/issues/327)
 
 ###### +
