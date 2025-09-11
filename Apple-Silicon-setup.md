@@ -28,7 +28,7 @@
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.0 Simulator (23A5326a) (arm64): (7.85 GB)_
-* android-studio-preview-canary _if boot fail, downgrade to prev canary_ ([android-platform-tools](https://github.com/jamie-sherriff/android-platform-tools))
+* android-studio-preview-canary _if boot fail, downgrade to prev canary_
 * android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
