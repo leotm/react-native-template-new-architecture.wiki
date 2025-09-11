@@ -1,9 +1,19 @@
 * 1984 xterm
 * 1989 Windows Console
+* 1997 PuTTY
+* 1998 Konsole
+* 1999 GNOME Terminal
 * 2001 Terminal.app [change default shell](https://support.apple.com/en-gb/guide/terminal/trml113/mac)
 * 2007 iTerm2: OpenAI integration
 * 2016 Alacritty
 * 2017 Kitty
+* 2018 Hyper
 * 2020 Windows Terminal
-* 2022 Warp 🔥 +agent +IDE
+* 2022 Warp +agent(cloud:free/local:paid) +IDE
+* 2023 Tabby
+* 2023 Ghostty
+* 2024 Wave
 * 202? ❓⚡💡
+
+_Terminal emulators, not physical_
+
