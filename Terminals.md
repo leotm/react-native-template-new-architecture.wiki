@@ -12,7 +12,7 @@
 * 2022 Warp +agent(cloud:free/local:paid) +IDE
 * 2023 Tabby
 * 2023 Ghostty
-* 2024 Wave
+* 2024 Wave Terminal
 * 202? ❓⚡💡
 
 _Terminal emulators, not physical_
