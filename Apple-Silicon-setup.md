@@ -34,7 +34,7 @@
     * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
   * `brew install volta` _creates ~/.volta/bin_
-  * ⚠️ `volta install node@24` ⚠️ [_good luck uninstalling_](https://github.com/volta-cli/volta/issues/327)
+  * ⚠️ `volta install node@latest` ⚠️ [_good luck uninstalling_](https://github.com/volta-cli/volta/issues/327)
 
 ###### +
 
