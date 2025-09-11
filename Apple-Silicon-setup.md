@@ -6,6 +6,7 @@
   * `softwareupdate -l`
 * `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
   * _prepends to `$PATH`_
+  * updates `.zprofile`
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
