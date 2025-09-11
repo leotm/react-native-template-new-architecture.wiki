@@ -1,4 +1,5 @@
-* _physical terminals_
+* 1969 Unix Teletype _physical_
+* 1978 DEC VT100 _physical_
 * 1984 xterm
 * 1989 Windows Console
 * 1997 PuTTY
