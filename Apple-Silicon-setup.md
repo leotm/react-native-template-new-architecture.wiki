@@ -33,13 +33,15 @@
   * `brew install --cask android-studio-preview@canary`
     * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
-  * `brew install volta` _creates ~/.volta/bin and updates .zshenv_ ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
+  * `curl https://get.volta.sh | bash`
+    * _installs via brew, creates ~/.volta/bin, updates .zshenv_
+    * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
     * `volta install node@latest`
     * `volta install yarn@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * OR `curl -fsSL https://fnm.vercel.app/install | bash`
-    * runs `brew install fnm` + [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
-
+    * _installs via brew, [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)_
+    * `fnm install --latest`
 
 ###### +
 
