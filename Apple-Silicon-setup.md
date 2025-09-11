@@ -31,7 +31,11 @@
 * android-studio-preview-canary _if boot fail, revert/downgrade to prev canary_
   * `brew install --cask android-studio-preview@canary`
     * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
-* android-file-transfer, Settings>About>BuildNo(7), Settings>System>DevOps>USBdebugging, `adb devices`
+* OpenMTP/LocalSend/MacDroid
+  * `brew install --cask <openmtp/localsend/macdroid>`
+  * device: Settings>About>BuildNo (tap 7x)
+  * device: Settings>System>DevOps>USBdebugging
+  * `adb devices`
 * [Setting up the development environment](https://reactnative.dev/docs/next/environment-setup) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
 * <s>Initial Preview v3: Google APIs System Image (1.3 GB)</s>
 
