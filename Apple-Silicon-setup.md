@@ -38,7 +38,7 @@
     * `volta install yarn@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * OR `curl -fsSL https://fnm.vercel.app/install | bash`
-    * does `brew install fnm` + [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
+    * runs `brew install fnm` + [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
 
 
 ###### +
