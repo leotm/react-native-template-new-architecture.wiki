@@ -14,7 +14,7 @@
   > issues you experience while you are running this pre-release version.
 * choose your [shell](https://github.com/leotm/react-native-template-new-architecture/wiki/Shells)
   * `brew install zsh`
-  * `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
+  * e.g. `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
   * `chsh -s /opt/homebrew/bin/zsh` (or via GUI [System Settings](https://discussions.apple.com/docs/DOC-250004607))
   * choose framework or plugin manager
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
