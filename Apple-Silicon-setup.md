@@ -44,6 +44,8 @@
     * _installs via brew, [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)_
     * `fnm install --latest`
     * `corepack enable`
+  * ⚠️🔥 `brew install --cask zulu`
+    * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13/Double-Click\ to\ Install\ Azul\ Zulu\ JDK\ 24.pkg`
 
 ###### +
 
