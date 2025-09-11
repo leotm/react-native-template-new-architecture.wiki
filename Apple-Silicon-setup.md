@@ -43,6 +43,7 @@
   * OR `curl -fsSL https://fnm.vercel.app/install | bash`
     * _installs via brew, [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)_
     * `fnm install --latest`
+    * `corepack enable`
 
 ###### +
 
