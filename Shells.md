@@ -30,15 +30,15 @@
 ```shell
 # M2 Pro
 
-uname -v
+> uname -v
 Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020
 
-sw_vers
+> sw_vers
 ProductName:		macOS
 ProductVersion:		26.0
 BuildVersion:		25A5349a
 
-cat /etc/shells                   
+> cat /etc/shells                   
 # List of acceptable shells for chpass(1).
 # Ftpd will not allow users to connect who are not using
 # one of these shells.
@@ -50,4 +50,25 @@ cat /etc/shells
 /bin/sh
 /bin/tcsh
 /bin/zsh
+
+> sh --help            
+GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
+# ...
+
+> bash --help          
+GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
+# ...
+
+> ls -i /bin/sh /bin/bash
+1152921500312554102 /bin/bash	1152921500312554156 /bin/sh
+
+> file -h /bin/sh        
+/bin/sh: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/bin/sh (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/bin/sh (for architecture arm64e):	Mach-O 64-bit executable arm64e
+
+> file -h /bin/bash
+/bin/bash: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+/bin/bash (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/bin/bash (for architecture arm64e):	Mach-O 64-bit executable arm64e
 ```
