@@ -45,7 +45,7 @@
     * `fnm install --latest`
     * `corepack enable`
   * ⚠️🔥 `brew install --cask zulu`
-    * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13/Double-Click\ to\ Install\ Azul\ Zulu\ JDK\ 24.pkg`
+    * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13 - install JDK
 
 ###### +
 
