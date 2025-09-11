@@ -37,7 +37,7 @@
     * `volta install node@latest`
     * `volta install yarn@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
-  * `brew install fnm`
+  * OR `brew install fnm`
 
 
 ###### +
