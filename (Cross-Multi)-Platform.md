@@ -14,13 +14,15 @@
 # 2015 React Native (RN) _Meta_
 
 - js/ts -> <s>bridge</s> new arch -> native
+  - build: JSI codegen TurboModule jsi::HostObject's
   - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
   - (e.g. onPress) native UI event (main/UI thread) Fabric -> ...
   - (e.g. battery) native event sub (native thread) TurboModule -> ...
   - (e.g. app logic) js event (js thread) -> JSI(C++) -> TurboModule -> ...
-    - ... JSI(C++) -> event loop, React Fiber: state/prop update, logic, new tree, Fabric: shadow(C++) in RAM (js thread) -> Fabric: yoga shadow tree diff, calc mutations queued (shadow/bg thread) -> Fabric: native UI update (main/UI thread)
+    - ... JSI(C++) -> event loop [React Fiber (async): update tree state/props, logic, new WIP tree, diff algo... RN Fabric (JSI): new shadow(C++) tree in RAM] (js thread) -> Fabric: yoga shadow tree diff, calc mutations queued (shadow/bg thread) -> Fabric: native UI update (main/UI thread)
 - js OTA: <s>codepush</s> expo eas)
-- js VM: debug: V8, prod: JSC/(Static)Hermes
+- js VM: debug: V8, prod: JSC/(Static)Hermes/any
+- TurboModule: lazy
 
 # 2017 Flutter _Google_
 
