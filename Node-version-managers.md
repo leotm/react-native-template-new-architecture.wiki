@@ -6,7 +6,7 @@
     * `volta install node@latest`
     * `volta install <pnpm/yarn/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
-  * full uninstall
+  * full uninstall...
     * `rm -rf $HOME/.volta`
     * revert `.zshenv`
     * revert `.profile`
@@ -16,7 +16,7 @@
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
     * `fnm install --latest`
     * `corepack enable`
-  * full uninstall
+  * full uninstall...
     * revert `fnm env` changes...
     * revert shell config file (e.g. `.zshrc`)
     * `rm -rf $HOME/.local/state/fnm_multishells`
