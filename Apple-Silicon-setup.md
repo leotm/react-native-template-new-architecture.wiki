@@ -34,7 +34,7 @@
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
   * _if boot fail, revert/downgrade to prev canary_
 * choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
-* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), )
+* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
   * ⚠️🔥 `brew install --cask zulu`
     * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
 
