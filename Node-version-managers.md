@@ -11,6 +11,9 @@
     * `fnm install --latest`
     * `corepack enable`
   * full uninstall
-    * ...
+    * revert `fnm env` changes
+    * revert shell config file (e.g. `.zshrc`)
+    * `rm -rf $HOME/.local/state/fnm_multishells`
+    * `rm -rf $HOME/.local/share/fnm`
 * 2019 Volta (Rust)
 * 2021 Corepack (JS)
