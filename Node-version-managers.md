@@ -11,7 +11,7 @@
     * `fnm install --latest`
     * `corepack enable` (for yarn/npm/pnpm)
   * full uninstall
-    * revert `fnm env` changes
+    * revert `fnm env` changes...
     * revert shell config file (e.g. `.zshrc`)
     * `rm -rf $HOME/.local/state/fnm_multishells`
     * `rm -rf $HOME/.local/share/fnm`
