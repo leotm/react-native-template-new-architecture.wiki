@@ -1,8 +1,8 @@
 * 2010 **npm** (JS)
 * 2014 bower (JS)
 * 2016 **pnpm** (TS/JS) _yearly releases_
-* 2016 yarn (TS/JS)
-* 2020 yarn2
+* 2016 yarn (JS)
+* 2020 yarn2 (TS/JS) _berry_
 * 2021 yarn3
 * 2021 _corepack_ (TS) _pkg manager_
 * 2022 **bun** (Zig)
