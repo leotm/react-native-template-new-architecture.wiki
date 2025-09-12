@@ -4,7 +4,7 @@
 * [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
   * `softwareupdate -l`
-* `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+* [brew](https://brew.sh/)
   * _prepends to `$PATH`_
   * _updates `.zprofile`_
   > You are using macOS 26.0.
