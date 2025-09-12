@@ -33,15 +33,8 @@
 * `brew install --cask android-studio-preview@canary`
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
   * _if boot fail, revert/downgrade to prev canary_
+* choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
-  * `curl https://get.volta.sh | bash`
-    * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
-    * `volta install node@latest`
-    * `volta install <pnpm/yarn/bun>@latest`
-      * ⚠️ https://yarnpkg.com/corepack#volta
-  * OR `curl -fsSL https://fnm.vercel.app/install | bash`
-    * `fnm install --latest`
-    * `corepack enable`
   * ⚠️🔥 `brew install --cask zulu`
     * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13` install JDK
 
