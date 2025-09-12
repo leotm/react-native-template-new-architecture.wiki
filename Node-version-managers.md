@@ -7,6 +7,7 @@
 * 2018 FNVM (Rust)
   * install
     * `brew install fnm`
+    * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
     * `fnm install --latest`
     * `corepack enable`
   * full uninstall
