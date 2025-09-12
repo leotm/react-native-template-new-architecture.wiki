@@ -22,7 +22,6 @@
     - ... JSI(C++) -> event loop [React Fiber (async): update tree state/props, logic, new WIP tree, diff algo... RN Fabric (JSI): new shadow(C++) tree in RAM] (js thread) -> Fabric: yoga shadow tree diff, calc mutations queued (shadow/bg thread) -> Fabric: native UI update (main/UI thread)
 - js OTA: <s>codepush</s> expo eas)
 - js VM: debug: V8, prod: JSC/(Static)Hermes/any
-- TurboModule: lazy
 
 # 2017 Flutter _Google_
 
