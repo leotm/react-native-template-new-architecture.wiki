@@ -4,8 +4,7 @@
 * [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
   * `softwareupdate -l`
-* [brew](https://brew.sh/)
-  * _updates `.zprofile`_
+* [brew](https://brew.sh/) _updates `.zprofile`_
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
