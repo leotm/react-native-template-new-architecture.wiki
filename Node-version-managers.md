@@ -7,7 +7,9 @@
     * `volta install <pnpm/yarn/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * full uninstall
-    * 
+    * `rm -rf $HOME/.volta`
+    * revert `.zshenv`
+    * revert `.profile`
 * 2018 FNVM (Rust)
   * install
     * `brew install fnm`
