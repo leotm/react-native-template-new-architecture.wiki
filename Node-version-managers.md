@@ -9,7 +9,7 @@
     * `brew install fnm`
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
     * `fnm install --latest`
-    * `corepack enable`
+    * `corepack enable` (for yarn/npm/pnpm)
   * full uninstall
     * revert `fnm env` changes
     * revert shell config file (e.g. `.zshrc`)
