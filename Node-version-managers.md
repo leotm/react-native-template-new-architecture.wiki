@@ -1,4 +1,4 @@
-* 2010 NVM (Shell)
+* 2010 NVM (Shell) 🐌
 * 2018 FNVM (Rust)
   * install
     * `brew install fnm`
