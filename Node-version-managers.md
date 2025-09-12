@@ -16,7 +16,7 @@
     * `volta setup`
     * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
     * `volta install node@latest`
-    * `volta install <pnpm/yarn/bun>@latest`
+    * `volta install <npm/yarn/pnpm/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * full uninstall...
     * `rm -rf $HOME/.volta`
