@@ -5,7 +5,6 @@
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
   * `softwareupdate -l`
 * [brew](https://brew.sh/)
-  * _prepends to `$PATH`_
   * _updates `.zprofile`_
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
