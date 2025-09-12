@@ -14,7 +14,7 @@
 # 2015 React Native (RN) _Meta_
 
 - js/ts -> <s>bridge</s> new arch -> native
-  - build: JSI codegen TurboModule jsi::HostObject's
+  - build: JSI codegen TurboModule(lazy) jsi::HostObject's
   - js/ts TurboModule(APIs)/FabricComponent(UI) type spec (codegen) -> JSI(C++) -> native
   - (e.g. onPress) native UI event (main/UI thread) Fabric -> ...
   - (e.g. battery) native event sub (native thread) TurboModule -> ...
