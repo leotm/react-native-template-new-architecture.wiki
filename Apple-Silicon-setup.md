@@ -38,7 +38,7 @@
     * _installs via brew, creates ~/.volta/bin, updates .zshenv_
     * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
     * `volta install node@latest`
-    * `volta install yarn@latest`
+    * `volta install <pnpm/yarn/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * OR `curl -fsSL https://fnm.vercel.app/install | bash`
     * _installs via brew, [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)_
