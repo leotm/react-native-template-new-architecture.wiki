@@ -35,13 +35,11 @@
   * _if boot fail, revert/downgrade to prev canary_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502), [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk))
   * `curl https://get.volta.sh | bash`
-    * _installs via brew, creates ~/.volta/bin, updates .zshenv_
     * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
     * `volta install node@latest`
     * `volta install <pnpm/yarn/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
   * OR `curl -fsSL https://fnm.vercel.app/install | bash`
-    * _installs via brew, [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)_
     * `fnm install --latest`
     * `corepack enable`
   * ⚠️🔥 `brew install --cask zulu`
