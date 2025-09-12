@@ -1,15 +1,19 @@
 * 2010 NVM (Shell)
-  * `brew install volta`
+  * install  
+    * `brew install volta`
+    * `volta setup`
     * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
     * `volta install node@latest`
     * `volta install <pnpm/yarn/bun>@latest`
       * ⚠️ https://yarnpkg.com/corepack#volta
+  * full uninstall
+    * 
 * 2018 FNVM (Rust)
   * install
     * `brew install fnm`
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
     * `fnm install --latest`
-    * `corepack enable` (for yarn/npm/pnpm)
+    * `corepack enable`
   * full uninstall
     * revert `fnm env` changes...
     * revert shell config file (e.g. `.zshrc`)
