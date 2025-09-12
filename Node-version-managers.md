@@ -22,4 +22,3 @@
     * `rm -rf $HOME/.volta`
     * revert `.zshenv`
     * revert `.profile`
-* 2021 Corepack (JS)
