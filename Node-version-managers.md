@@ -1,15 +1,4 @@
 * 2010 NVM (Shell)
-  * install  
-    * `brew install volta`
-    * `volta setup`
-    * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
-    * `volta install node@latest`
-    * `volta install <pnpm/yarn/bun>@latest`
-      * ⚠️ https://yarnpkg.com/corepack#volta
-  * full uninstall...
-    * `rm -rf $HOME/.volta`
-    * revert `.zshenv`
-    * revert `.profile`
 * 2018 FNVM (Rust)
   * install
     * `brew install fnm`
@@ -22,4 +11,15 @@
     * `rm -rf $HOME/.local/state/fnm_multishells`
     * `rm -rf $HOME/.local/share/fnm`
 * 2019 Volta (Rust)
+  * install  
+    * `brew install volta`
+    * `volta setup`
+    * ⚠️ [_`volta uninstall` not supported_](https://github.com/volta-cli/volta/issues/327)
+    * `volta install node@latest`
+    * `volta install <pnpm/yarn/bun>@latest`
+      * ⚠️ https://yarnpkg.com/corepack#volta
+  * full uninstall...
+    * `rm -rf $HOME/.volta`
+    * revert `.zshenv`
+    * revert `.profile`
 * 2021 Corepack (JS)
