@@ -2,10 +2,12 @@
 
 * ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
+* ~~https://github.com/react-native-community/react-native-template-typescript~~
 * https://github.com/react-native-community/template
 * _https://github.com/facebook/react-native/tree/main/packages/rn-tester_
-* ~~https://github.com/react-native-community/react-native-template-typescript~~
 * ~~https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample~~
+* https://github.com/react-native-community/cli
+* _https://docs.expo.dev/workflow/expo-cli_
 
 # Storybook (ts)
 
@@ -43,6 +45,10 @@ https://github.com/thecodingmachine/react-native-boilerplate
 # solito (nextjs)
 
 https://github.com/nandorojo/solito
+
+# dooboo-cli (ts, js)
+
+* https://github.com/hyochan/dooboo-cli
 
 # JHipster (ejs, js)
 
