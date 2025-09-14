@@ -48,7 +48,7 @@ https://github.com/nandorojo/solito
 
 # dooboo-cli (ts, js)
 
-* https://github.com/hyochan/dooboo-cli
+https://github.com/hyochan/dooboo-cli
 
 # JHipster (ejs, js)
 
