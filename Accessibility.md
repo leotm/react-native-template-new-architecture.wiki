@@ -6,4 +6,4 @@
 + haptic feedback
 - web: WCAG, ARIA
 - iOS: UIAccessibility APIs, VoiceOver
-- Android: Accessibility Framework APIs, TalkBack, Switch Access
+- Android: Accessibility Framework APIs, TalkBack, Switch Access, Android Studio (Compose UI Check)
