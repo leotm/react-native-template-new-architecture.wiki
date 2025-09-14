@@ -4,6 +4,6 @@
 + eslint-plugin-react-native-a11y
 + translated labels
 + haptic feedback
-- web: [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/)
+- [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/)
 - [iOS](https://developer.apple.com/documentation/accessibility): [UIKit](https://developer.apple.com/documentation/uikit/accessibility-for-uikit), VoiceOver, Switch Control, Voice Control, AssistiveTouch, Guided Access (kids)...
 - [Android](https://support.google.com/accessibility/android/answer/6006564?hl=en-GB): Accessibility Framework APIs, TalkBack (or new accessibility service), Switch Access, Android Studio (Compose UI Check), check custom views...
