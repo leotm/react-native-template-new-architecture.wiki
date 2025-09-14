@@ -33,10 +33,6 @@ https://github.com/infinitered/ignite
 
 https://github.com/thecodingmachine/react-native-boilerplate
 
-# JHipster (ejs, cli)
-
-https://github.com/jhipster/generator-jhipster-react-native
-
 # Detox
 
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native
@@ -46,6 +42,10 @@ https://github.com/jhipster/generator-jhipster-react-native
 # solito (nextjs)
 
 https://github.com/nandorojo/solito
+
+# JHipster (ejs, cli)
+
+https://github.com/jhipster/generator-jhipster-react-native
 
 ---
 
