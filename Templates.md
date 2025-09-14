@@ -56,6 +56,7 @@ https://github.com/jhipster/generator-jhipster-react-native
 - https://github.com/rainbow-me/rainbow
 - https://github.com/artsy/eigen
 - https://github.com/Expensify/App
-- <s> https://github.com/barthap/expo-mega-demo </s>
+- ~~https://github.com/zulip/zulip-mobile~~
+- ~~https://github.com/barthap/expo-mega-demo~~
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
