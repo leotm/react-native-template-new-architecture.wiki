@@ -1,11 +1,9 @@
-+ 1st blockchain developed for [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoinwhitepaper.co/bitcoin.pdf) [(issue)](https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991)
-  + [Explained](https://bitcoin.co.uk/white-paper/)
+2008
+- shared ledger (decentralised)t
+  - originally for [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) [✅](https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991) [Explained](https://bitcoin.co.uk/white-paper/)
+- immutable (tampering hard/expensive/visible)
+- like singly linked list
+  - <s>pointer/ref to next node</s> crypto hash of prev block
 
-- distributed
-- tamper-proof
-  - immutable (tampering hard/exp/visible)
-- decentralised
-- _linked list, but -> hash fn_
-- [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
-
++ [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
 + [Alternative Uses for Blockchain - Computerphile](https://www.youtube.com/watch?v=qBAOsB6ETrY)
