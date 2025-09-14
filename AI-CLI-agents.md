@@ -10,6 +10,7 @@
 * 2025 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli): cloud (Google) [agentic/autonomous/multimodal] [$0-45/mo]
 * 2025 [cline/cline](https://github.com/cline/cline): local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [agentic/autonomous/multimodal]
 * 2025 [Cursor Agent CLI](https://cursor.com/en/cli): cloud (OpenAI/Anthropic/Google/xAI) or local (workaround) [agentic/autonomous]
+* 2025 [charmbracelet/crush](https://github.com/charmbracelet/crush): local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/Groq/OpenRouter) [agentic/multimodal] [$/token] 
 * 202? ❓⚡💡 _pretty saturated already_
 
 _cloud: $ per API call (key required)_
