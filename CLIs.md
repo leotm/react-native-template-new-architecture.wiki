@@ -20,8 +20,6 @@ https://github.com/infinitered/ignite
 
 https://github.com/nrwl/nx/tree/master/packages/react-native
 
-https://blog.nrwl.io
-
 # Dooboo
 
 https://github.com/dooboolab/dooboo-cli
