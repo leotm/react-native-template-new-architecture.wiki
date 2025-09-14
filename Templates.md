@@ -58,9 +58,3 @@ https://github.com/nandorojo/solito
 - <s> https://github.com/barthap/expo-mega-demo </s>
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
-
----
-
-# <s>Polaris (js)</s>
-
-https://github.com/nearform/polaris
