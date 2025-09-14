@@ -5,5 +5,5 @@
 + translated labels
 + haptic feedback
 - web: [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/), [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/)
-- iOS: [UIKit](https://developer.apple.com/documentation/uikit/accessibility-for-uikit), VoiceOver, Switch Control, Voice Control, AssistiveTouch, Guided Access (kids), [etc](https://developer.apple.com/documentation/accessibility)
-- Android: Accessibility Framework APIs, TalkBack (or new accessibility service), Switch Access, Android Studio (Compose UI Check), check custom views, [etc](https://support.google.com/accessibility/android/answer/6006564?hl=en-GB)
+- [iOS](https://developer.apple.com/documentation/accessibility): [UIKit](https://developer.apple.com/documentation/uikit/accessibility-for-uikit), VoiceOver, Switch Control, Voice Control, AssistiveTouch, Guided Access (kids)...
+- [Android](https://support.google.com/accessibility/android/answer/6006564?hl=en-GB): Accessibility Framework APIs, TalkBack (or new accessibility service), Switch Access, Android Studio (Compose UI Check), check custom views...
