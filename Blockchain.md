@@ -1,6 +1,5 @@
-1st blockchain developed for [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.modeapp.com/bitcoin-white-paper.pdf)
-+ [alt link](https://bitcoinwhitepaper.co/bitcoin.pdf) [(issue)](https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991)
-+ [Explained](https://bitcoin.co.uk/white-paper/)
++ 1st blockchain developed for [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoinwhitepaper.co/bitcoin.pdf) [(issue)](https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991)
+  + [Explained](https://bitcoin.co.uk/white-paper/)
 
 - distributed
 - tamper-proof
