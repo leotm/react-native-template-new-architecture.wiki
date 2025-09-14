@@ -4,8 +4,6 @@
 
 https://github.com/software-mansion/react-native-reanimated
 
-_Fabric support_
-
 # Lottie
 
 > ...parses Adobe After Effects animations exported as JSON with bodymovin and renders them natively on mobile!
