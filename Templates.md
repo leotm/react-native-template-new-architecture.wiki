@@ -1,15 +1,15 @@
 # Facebook (ts)
 
-* <s> https://github.com/facebook/react-native/tree/v0.71.19/template </s>
-* <s> https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template </s>
+* ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
+* ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
 * https://github.com/react-native-community/template
 * _https://github.com/facebook/react-native/tree/main/packages/rn-tester_
-* <s> https://github.com/react-native-community/react-native-template-typescript </s>
-* <s> https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample </s>
+* ~~https://github.com/react-native-community/react-native-template-typescript~~
+* ~~https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample~~
 
 # Storybook (ts)
 
-* <s> https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native </s>
+* ~~https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native~~
 * https://github.com/storybookjs/react-native/tree/next/examples/expo-example
 
 # Ignite (ts, cli)
@@ -18,9 +18,8 @@ https://github.com/infinitered/ignite
 
 # Nx (ts, cli)
 
-https://github.com/nrwl/nx/tree/master/packages/react-native
-
-<s>https://github.com/nrwl/nx-react-native</s>
+* <s> https://github.com/nrwl/nx-react-native </s>
+* https://github.com/nrwl/nx/tree/master/packages/react-native
 
 - Super verbose structure (each module own package.json/tsconfig/etc)
 - Typical simplified proj/repo
