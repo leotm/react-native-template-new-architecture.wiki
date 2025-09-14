@@ -3,7 +3,7 @@
 * <s> https://github.com/facebook/react-native/tree/v0.71.19/template </s>
 * <s> https://github.com/react-native-community/react-native-template-typescript </s>
 * https://github.com/react-native-community/template
-* _https://github.com/facebook/react-native/tree/main/packages/rn-tester js `ENV['USE_FRAMEWORKS']`_
+* _https://github.com/facebook/react-native/tree/main/packages/rn-tester_
 * _https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample js_
 
 # Ignite (ts, cli)
