@@ -12,7 +12,7 @@
 * ~~https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native~~
 * https://github.com/storybookjs/react-native/tree/next/examples/expo-example
 
-# Ignite (ts, ejs)
+# Ignite (ejs, ts)
 
 https://github.com/infinitered/ignite
 
@@ -43,7 +43,7 @@ https://github.com/thecodingmachine/react-native-boilerplate
 
 https://github.com/nandorojo/solito
 
-# JHipster (ejs)
+# JHipster (ejs, js)
 
 https://github.com/jhipster/generator-jhipster-react-native
 
