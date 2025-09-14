@@ -7,6 +7,11 @@
 * <s> https://github.com/react-native-community/react-native-template-typescript </s>
 * <s> https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample </s>
 
+# Storybook (ts)
+
+* <s> https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native </s>
+* https://github.com/storybookjs/react-native/tree/next/examples/expo-example
+
 # Ignite (ts, cli)
 
 https://github.com/infinitered/ignite
@@ -28,11 +33,6 @@ https://github.com/nrwl/nx/tree/master/packages/react-native
 > RN template for building solid apps
 
 https://github.com/thecodingmachine/react-native-boilerplate
-
-# Storybook (ts)
-
-* <s> https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native </s>
-* https://github.com/storybookjs/react-native/tree/next/examples/expo-example
 
 # JHipster (ejs, cli)
 
