@@ -31,7 +31,8 @@ https://github.com/thecodingmachine/react-native-boilerplate
 
 # Storybook (ts)
 
-https://github.com/storybookjs/react-native/tree/next-6.0/examples/native
+* <s> https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native </s>
+* https://github.com/storybookjs/react-native/tree/next/examples/expo-example
 
 # JHipster (ejs, cli)
 
