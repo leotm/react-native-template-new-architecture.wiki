@@ -4,3 +4,7 @@
 + eslint-plugin-react-native-a11y
 + translated labels
 + haptic feedback
+- WCAG
+- ARIA
+- UIAccessibility
+- Android Accessibility Framework
