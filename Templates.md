@@ -14,8 +14,8 @@
 
 # Ignite (ejs, ts)
 
-- [boilerplate](https://github.com/infinitered/ignite/tree/master/boilerplate)
-- [ignite-cli](https://github.com/infinitered/ignite/blob/master/src/cli.ts)
+- https://github.com/infinitered/ignite/tree/master/boilerplate
+- https://github.com/infinitered/ignite/blob/master/src/cli.ts
 
 # Nx (ts, cli)
 
