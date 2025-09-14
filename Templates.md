@@ -66,3 +66,7 @@ https://github.com/jhipster/generator-jhipster-react-native
 - ~~https://github.com/barthap/expo-mega-demo~~
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
+
+# Coming soon
+
+[1337 - CLI](https://github.com/leotm/react-native-template-new-architecture/projects/2)
