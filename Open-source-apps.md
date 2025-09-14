@@ -1,2 +1,0 @@
-- https://github.com/status-im/status-mobile
-- https://github.com/zulip/zulip-mobile
