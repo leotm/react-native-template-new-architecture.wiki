@@ -5,5 +5,5 @@
 + translated labels
 + haptic feedback
 - web: WCAG, ARIA
-- iOS: UIAccessibility, VoiceOver
-- Android: Accessibility Framework, TalkBack
+- iOS: UIAccessibility APIs, VoiceOver
+- Android: Accessibility Framework APIs, TalkBack, Switch Access
