@@ -55,7 +55,7 @@ https://github.com/nandorojo/solito
 - https://github.com/rainbow-me/rainbow
 - https://github.com/artsy/eigen
 - https://github.com/Expensify/App
-- https://github.com/barthap/expo-mega-demo
+- <s> https://github.com/barthap/expo-mega-demo </s>
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
 
