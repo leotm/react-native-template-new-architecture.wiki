@@ -1,3 +1,6 @@
+# React 16 (RN 0.50)
++ ~~[React v16.0](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)~~
+
 # React 17 (RN 0.64)
 + ~~[React v17.0](https://legacy.reactjs.org/blog/2020/10/20/react-v17.html)~~
 - ~~[Adopting Concurrent Mode (Experimental)](https://17.reactjs.org/docs/concurrent-mode-adoption.html)~~
