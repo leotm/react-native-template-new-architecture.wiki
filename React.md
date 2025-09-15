@@ -7,7 +7,7 @@
 - ~~[Adopting Concurrent Mode (Experimental)](https://reactjs.org/docs/concurrent-mode-adoption.html)~~
 - ~~[Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)~~
 
-# React 18
+# React 18 (RN 69)
 + [React 18 Announcement](https://reactjs.org/blog/2022/03/29/react-v18.html)
 + [React Conf 2021 Videos](https://reactjs.org/blog/2021/12/17/react-conf-2021-recap.html)
 
