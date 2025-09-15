@@ -50,4 +50,4 @@ https://github.com/craftzdog/react-native-sqlite-2
 
 * https://knexjs.org
 * https://vincit.github.io/objection.js
-- https://sequelize.org
+* https://sequelize.org
