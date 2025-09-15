@@ -16,6 +16,8 @@
 - ~~[React.useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) reference~~
 - ~~[React.useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue) reference~~
 
+* React Native New Architecture (RN 0.76)
+
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - [Suspense](https://react.dev/reference/react/Suspense) component
