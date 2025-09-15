@@ -18,7 +18,7 @@
 
 ---
 
-React Native New Architecture (RN 0.76)
+React Native New Architecture (RN 0.76) ✨
 
 ---
 
