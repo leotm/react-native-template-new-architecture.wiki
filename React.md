@@ -1,4 +1,4 @@
-# React 17
+# React 17 (RN 64)
 - ~~[Building Great User Experiences with Concurrent Mode and Suspense](https://reactjs.org/blog/2019/11/06/building-great-user-experiences-with-concurrent-mode-and-suspense.html)~~
 - ~~[Adopting Concurrent Mode (Experimental)](https://17.reactjs.org/docs/concurrent-mode-adoption.html)~~
 - ~~[Introducing Concurrent Mode (Experimental)](https://reactjs.org/docs/concurrent-mode-intro.html)~~
