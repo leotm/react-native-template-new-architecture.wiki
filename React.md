@@ -17,6 +17,7 @@
 - ~~[React.useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue) reference~~
 
 # React 19 (RN 0.78)
+- [React v19](https://react.dev/blog/2024/12/05/react-19)
 - [Suspense](https://react.dev/reference/react/Suspense) component
 - [startTransition](https://react.dev/reference/react/startTransition) API
 - [useTransition](https://react.dev/reference/react/useTransition) hook
