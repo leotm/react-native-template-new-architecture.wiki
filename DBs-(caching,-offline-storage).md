@@ -45,3 +45,9 @@ https://github.com/andpor/react-native-sqlite-storage
 ## react-native-sqlite-2
 
 https://github.com/craftzdog/react-native-sqlite-2
+
+---
+
+https://knexjs.org
+https://sequelize.org
+https://vincit.github.io/objection.js
