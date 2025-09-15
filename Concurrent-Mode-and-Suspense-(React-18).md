@@ -15,7 +15,6 @@
 
 + [React 18 Announcement](https://reactjs.org/blog/2022/03/29/react-v18.html)
 + [React Conf 2021 Videos](https://reactjs.org/blog/2021/12/17/react-conf-2021-recap.html)
-+ For details about concurrent APIs in React 18, refer to:
 
 - [React.Suspense](https://reactjs.org/docs/react-api.html#reactsuspense) reference
 - [React.startTransition](https://reactjs.org/docs/react-api.html#starttransition) reference
