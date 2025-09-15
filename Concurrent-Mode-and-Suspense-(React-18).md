@@ -14,7 +14,6 @@
 - ~~[Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)~~
 
 + [React 18 Announcement](https://reactjs.org/blog/2022/03/29/react-v18.html)
-+ [Upgrading to React 18](https://reactjs.org/blog/2022/03/08/react-18-upgrade-guide.html)
 + [React Conf 2021 Videos](https://reactjs.org/blog/2021/12/17/react-conf-2021-recap.html)
 + For details about concurrent APIs in React 18, refer to:
 
