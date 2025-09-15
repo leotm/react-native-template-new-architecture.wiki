@@ -8,7 +8,7 @@
 - ~~[Concurrent Mode API Reference (Experimental)](https://reactjs.org/docs/concurrent-mode-reference.html)~~
 
 # React 18 (RN 0.69)
-+ [React 18 Announcement](https://reactjs.org/blog/2022/03/29/react-v18.html)
++ [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 + [React Conf 2021 Videos](https://reactjs.org/blog/2021/12/17/react-conf-2021-recap.html)
 
 - ~~[React.Suspense](https://reactjs.org/docs/react-api.html#reactsuspense) reference~~
