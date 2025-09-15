@@ -20,8 +20,11 @@
 - [useTransition](https://react.dev/reference/react/useTransition) hook
 - [useDeferredValue](https://react.dev/reference/react/useDeferredValue) hook
 
+# React RC
+- [React Compiler RC](https://react.dev/blog/2025/04/21/react-compiler-rc)
+
 # React Experimental
-- 
+- [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
 
 ---
 
