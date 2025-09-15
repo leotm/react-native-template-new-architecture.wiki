@@ -48,6 +48,6 @@ https://github.com/craftzdog/react-native-sqlite-2
 
 ---
 
-https://knexjs.org
-https://sequelize.org
-https://vincit.github.io/objection.js
+* https://knexjs.org
+* https://sequelize.org
+* https://vincit.github.io/objection.js
