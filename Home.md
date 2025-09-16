@@ -38,7 +38,7 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 ---
 
-[The React Native Community Map](https://lifeiswhat.notion.site/The-React-Native-Community-Map-07f3221c294d4c8ab65a13cf1dee6901)
+[React Native Community Map](https://github.com/kelset/react-native-community-map)
 
 ---
 
