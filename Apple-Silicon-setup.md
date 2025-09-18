@@ -4,7 +4,14 @@
 * [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
 * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
   * `softwareupdate -l`
-* [brew](https://brew.sh/) _updates `.zprofile`_
+* [brew](https://brew.sh/) 
+  - _adds `eval "$(/opt/homebrew/bin/brew shellenv)"` to `.zprofile`_
+    - i.e. shell setup prepending `$HOMEBREW_PREFIX` both `/bin` and `/sbin` dirs to `$PATH`
+      - i.e. to manage in isolation to
+        - `/usr/local/bin`
+        - `/System/Cryptexes/App/usr/bin`
+  `/usr/bin` and `/bin` and `/usr/sbin` and `/sbin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin` and `/Library/Apple/usr/bin`
+
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
