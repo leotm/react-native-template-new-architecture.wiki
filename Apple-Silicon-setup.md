@@ -10,8 +10,12 @@
       - i.e. to manage in isolation to
         - `/usr/local/bin`
         - `/System/Cryptexes/App/usr/bin`
-  `/usr/bin` and `/bin` and `/usr/sbin` and `/sbin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin` and `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin` and `/Library/Apple/usr/bin`
-
+        - `/usr/{bin,sbin}`
+        - `/{bin,sbin}`
+        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin`
+        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin`
+        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin`
+        - `/Library/Apple/usr/bin`
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
