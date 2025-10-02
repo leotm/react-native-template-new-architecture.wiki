@@ -1,16 +1,29 @@
 # Metrics
 - release
-  - [adoption]
-  - [crash-free sessions]
-  - crashes/errors (handled/unhandled)
-- kno: device/sourcemaps/breadcrumbs
-- fps (js/native), ram (js/native/leaks), nested views (cached)
+  - adoption
+  - crash-free sessions
+  - retention
+  - reviews/rating
+- tti
+- errors
+  - (un)handled
+  - stacktrace (sourcemaps)
+  - events (analytics)
+- ram (js/native)
+  - mem leak
+- fps (js/native)
+  - stutter (tearing)
+  - rerenders
+  - nested views
 - network downtime/rtt e2e (be<->fe)
-- ci/cd e2e screens/vids
-- issues(regressions)/PRs/commits
-- bundle size
+- size
+  - apk/ipa
+  - js bundle
 - analytics
+  - events (single, series)
+  - users (data, groups)
 - [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
+- e2e screens/vids
 
 # Tools
 
