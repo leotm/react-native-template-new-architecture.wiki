@@ -1,6 +1,6 @@
 # Metrics
 - release
-  - adoption
+  - rollout adoption
   - crash-free sessions
   - retention
   - reviews/rating
