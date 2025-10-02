@@ -2,7 +2,7 @@
 - release
   - rollout adoption
   - crash-free sessions
-  - retention
+  - unique/retained/resurrected  users
   - reviews/rating
 - tti
 - errors
