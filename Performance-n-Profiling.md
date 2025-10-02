@@ -6,8 +6,8 @@
 - ci/cd e2e screens/vids
 - issues(regressions)/PRs/commits
 - analytics...
-- [hill chart](https://basecamp.com/features/hill-charts)
-  - NB: [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
+- bundle size
+- [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
 
 # Tools
 
