@@ -37,8 +37,8 @@ _App: `__DEV__` off - Release perf optimisations on_
   - breakpoints
   - Chrome profiler > React DevTools > Flame graph
 - iOS: Xcode > Instruments
-- Android: systrace
-  - Threads: UI, JS, Native Modules, Render
+- Android: Studio Profiler
+  - ~~Systrace~~ Perfetto
 
 # Libs
 
