@@ -16,8 +16,8 @@
   - rerenders
   - nested views
 - cpu
-  - battery
 - network downtime/rtt e2e (be<->fe)
+- battery
 - size
   - apk/ipa
   - js bundle
