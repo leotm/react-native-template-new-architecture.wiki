@@ -1,5 +1,5 @@
 # Metrics
-- release: adopt, health (crash-free sessions), handled/unhandled, issues (errors)
+- release: adoption, health (crash-free sessions), handled/unhandled, issues (errors)
 - kno: device/sourcemaps/breadcrumbs
 - fps (js/native), ram (js/native/leaks), nested views (cached)
 - network downtime/rtt e2e (be<->fe)
