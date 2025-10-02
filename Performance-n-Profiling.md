@@ -32,9 +32,10 @@
 _App: `__DEV__` off - Release perf optimisations on_
 
 - Debug menu > Perf Monitor
-- Chrome profiler > React DevTools > Flame graph
 - Hermes sampling profile
 - ~~Flipper~~ RN Debugger
+  - breakpoints
+  - Chrome profiler > React DevTools > Flame graph
 - iOS: Xcode > Instruments
 - Android: systrace
   - Threads: UI, JS, Native Modules, Render
