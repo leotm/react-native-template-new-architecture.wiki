@@ -22,7 +22,6 @@
   - stacktrace (sourcemaps)
   - events (analytics)
 - ram (js/native)
-  - mem leak
 - fps (js/native)
   - stutter (tearing)
   - rerenders
