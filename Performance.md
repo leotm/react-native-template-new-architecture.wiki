@@ -2,7 +2,7 @@
 - no boot
 - slow tti
 - crash
-- freeze
+- os freeze
 - hanging
 - slow response
 - slow rtt
