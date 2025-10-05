@@ -1,12 +1,13 @@
 # Problems
 - no boot
 - slow TTI
-- crash (un)handled
+- crash
 - freeze
+- error
 - stutter/(tearing)
 - high battery (cpu)
 - fat binary/bundle
-- high ram (leak/crash)
+- high/leaky ram
 
 # Metrics
 - release
