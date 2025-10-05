@@ -4,6 +4,7 @@
 - crash
 - freeze
 - slow response
+- slow rtt
 - stutter (fps)
 - error (un)handled
 - tearing (fps/hz)
