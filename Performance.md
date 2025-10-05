@@ -1,6 +1,6 @@
 # Problems
 - no boot
-- slow TTI
+- slow tti
 - crash
 - freeze
 - error
@@ -13,7 +13,7 @@
 - release
   - rollout adoption
   - crash-free sessions
-  - new/retained/resurrected/inactive  users
+  - new/retained/resurrected/inactive users
   - reviews/rating
 - tti
 - errors
