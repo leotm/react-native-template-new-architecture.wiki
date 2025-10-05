@@ -5,6 +5,7 @@
 - freeze
 - slow response
 - stutter (fps)
+- error (un)handled
 - tearing (fps/hz)
 - high battery (cpu)
 - fat binary/bundle
