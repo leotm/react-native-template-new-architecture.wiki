@@ -3,7 +3,7 @@
 - slow tti
 - crash
 - freeze
-- error (un)handled
+- slow response
 - stutter (fps)
 - tearing (fps/hz)
 - high battery (cpu)
