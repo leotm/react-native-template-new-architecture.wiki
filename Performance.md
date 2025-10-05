@@ -42,13 +42,14 @@
   - (un)handled
   - stacktrace (sourcemaps)
   - events (analytics)
+- renders
 - fps (js/native)
-  - stutter (tearing)
-  - rerenders
   - nested views
 - cpu
-- ram (js/native)
-- network downtime/rtt e2e (be<->fe)
+- ram
+- network
+  - rtt
+  - downtime
 - battery
 - size
   - apk/ipa
