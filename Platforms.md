@@ -1,5 +1,3 @@
-# Summary
-
 +   [2015mar] **React Native iOS**: The framework was first announced and open-sourced for iOS at the React.js Conf in March 2015.
 +   [2015sep] **React Native Android**: Official support for Android was released later in the same year, making it a cross-platform solution.
 
