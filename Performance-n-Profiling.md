@@ -1,7 +1,8 @@
 # Problems
 - no boot
 - slow TTI
-- crash/freeze
+- crash
+- freeze
 - stutter/(tearing)
 - high battery (cpu)
 - fat binary/bundle
