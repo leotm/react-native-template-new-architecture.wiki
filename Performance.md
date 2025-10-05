@@ -76,14 +76,12 @@ _App: `__DEV__` off - Release perf optimisations on_
 # Libs
 
 - 18: https://rnfirebase.io/perf/usage
-- Dec18: https://github.com/welldone-software/why-did-you-render
-- Feb21: https://github.com/oblador/react-native-performance
-- Mar21: https://github.com/getsentry/sentry-react-native
-- Mar21: https://github.com/DataDog/dd-sdk-reactnative
-- Jun22: https://github.com/Shopify/react-native-performance
-- Jul22: https://github.com/callstack/reassure
-- Sep22: https://github.com/bamlab/android-performance-profiler
-
----
+- 18Dec: https://github.com/welldone-software/why-did-you-render
+- 21Feb: https://github.com/oblador/react-native-performance
+- 21Mar: https://github.com/getsentry/sentry-react-native
+- 21Mar: https://github.com/DataDog/dd-sdk-reactnative
+- 22Jun: https://github.com/Shopify/react-native-performance
+- 22Jul: https://github.com/callstack/reassure
+- 22Sep: https://github.com/bamlab/android-performance-profiler
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
