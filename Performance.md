@@ -62,18 +62,6 @@ _App: `__DEV__` off - Release perf optimisations on_
 - Jul22: https://github.com/callstack/reassure
 - Sep22: https://github.com/bamlab/android-performance-profiler
 
-# Integrations (paid)
-
-mobile.dev
-
----
-
-[Ultimate Guide to React Native Optimization](https://www.callstack.com/campaigns/download-the-ultimate-guide-to-react-native-optimization)
-
----
-
-[The React Native Performance Compendium](https://www.notion.so/The-React-Native-Performance-Compendium-21d58f64292e4074afb73a10f760f303)
-
 ---
 
 [No Problem](https://youtu.be/Sss9aNbtEpA)
