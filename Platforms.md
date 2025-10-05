@@ -9,7 +9,7 @@
 -   [2018] React Native Turbolinks 🚫 A wrapper for building hybrid apps using Turbolinks 5. The project's first commit on GitHub was in 2018.
 -   [2020may] **React Native for Windows + macOS** 🤝 Microsoft released the first official preview of React Native for Windows and macOS, aligning with the release of React Native 0.62.
 -   [2020oct] **React Native tvOS** 🌍 Community support for tvOS, enabling apps for Apple TV and Android TV, existed by at least October 2020.
--   [2021dec] **React Native Skia** 🌍 The first alpha version was released, allowing React Native to use the Skia Graphics Engine as a renderer for 2D graphics.
+-   _[2021dec] **React Native Skia** 🌍 The first alpha version was released, allowing React Native to use the Skia Graphics Engine as a renderer for 2D graphics._
 -   [2022jun] Alita 🚫 A React framework for mobile apps based on umi.
 -   [2024jan] **React Native visionOS** 🤝 A dedicated community platform for Apple's visionOS began supporting new command-line interface (CLI) commands, just before the visionOS operating system's official release in February 2024.
 
