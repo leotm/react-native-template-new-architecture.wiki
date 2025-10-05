@@ -9,7 +9,8 @@
 - stutter (fps)
 - error (un)handled
 - tearing (fps/hz)
-- wrong data
+- missing/wrong data
+- naming
 - abnormal ui
 - high battery (cpu)
 - fat binary/bundle
@@ -17,10 +18,14 @@
 
 # Causes
 - source js
+  - caching
   - js lib
 - js engine
 - old arch
 - backend
+  - http (rest/gql)
+  - websockets (tcp)
+  - webrtc (p2p)
 - starvation
   - low battery
   - power save mode
