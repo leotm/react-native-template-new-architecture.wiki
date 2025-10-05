@@ -3,7 +3,7 @@
 
 -   [2015] **React Native Web** 🌍 Began as a project by Nicolas Gallagher to create web apps using React Native components for Twitter's Progressive Web App.
 -   [2016] React Native Qt 🚫 This project aimed to use Qt's QML to bring React Native to desktop environments, forked from the unmaintained React Native Ubuntu. GitHub repository activity suggests development around 2016 and 2017.
--   [2016apr] React Native Windows / UWP: Initial support for Microsoft's Universal Windows Platform (UWP) was released by Microsoft in April 2016.
+-   [2016apr] React Native Windows / UWP 🚫 Initial support for Microsoft's Universal Windows Platform (UWP) was released by Microsoft in April 2016.
 -   [2017] Valence Native 🚫 A community effort to bring the React Native developer experience to desktop apps using native tools instead of a full browser environment. Its repository shows commits dating from 2017.
 -   [2017] React Native DOM 🚫 An experimental, alternative web port of React Native, distinct from React Native for Web. Its repository shows commits from 2017.
 -   [2018] React Native Turbolinks 🚫 A wrapper for building hybrid apps using Turbolinks 5. The project's first commit on GitHub was in 2018.
