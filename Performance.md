@@ -3,6 +3,7 @@
 - slow tti
 - crash
 - freeze
+- hanging
 - slow response
 - slow rtt
 - stutter (fps)
