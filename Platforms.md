@@ -1,7 +1,7 @@
 # Summary
 
-+   [2015mar] **iOS**: The framework was first announced and open-sourced for iOS at the React.js Conf in March 2015.
-+   [2015sep] **Android**: Official support for Android was released later in the same year, making it a cross-platform solution.
++   [2015mar] **React Native iOS**: The framework was first announced and open-sourced for iOS at the React.js Conf in March 2015.
++   [2015sep] **React Native Android**: Official support for Android was released later in the same year, making it a cross-platform solution.
 
 -   [2015] **React Native Web** 🌍 Began as a project by Nicolas Gallagher to create web apps using React Native components for Twitter's Progressive Web App.
 -   [2016] React Native Qt 🚫 This project aimed to use Qt's QML to bring React Native to desktop environments, forked from the unmaintained React Native Ubuntu. GitHub repository activity suggests development around 2016 and 2017.
@@ -17,21 +17,21 @@
 
 # +
 
-### iOS [2015mar]
-*   **iOS SDK and UIKit**: React Native for iOS interacts with native UIKit components for rendering the user interface, resulting in a native look and feel.
-*   **Platform-specific APIs**: Developers can access iOS-specific APIs and features, such as ARKit or HealthKit, by writing custom native modules in Swift or Objective-C that bridge to the JavaScript code.
-*   **Hardware APIs**: Support for hardware features like the camera and GPS is provided through native modules.
-*   **Third-party libraries**: The framework supports the integration of external libraries and SDKs through CocoaPods for advanced functionalities.
-*   **Flexbox layout**: While not a native API itself, the Flexbox-based layout system translates to native UI layout capabilities on iOS, simplifying responsive design.
-*   **Performance tooling**: Access to native performance tools like Xcode's Instruments allows developers to identify and optimize bottlenecks.
+### React Native iOS [2015mar]
+*   **iOS SDK and UIKit**: RN iOS interacts w native UIKit components for rendering the UI for native look/feel
+*   **Platform-specific APIs**: access iOS-specific APIs/features like ARKit/HealthKit by writing custom native modules in Swift/Objective-C to bridge to JS code
+*   **Hardware APIs**: supports hardware features like cam/GPS/etc, provided via native modules
+*   **3rd-party libs**: supports integrating ext libs/SDKs via CocoaPods for advanced functionality
+*   **Flexbox layout**: while not a native API itself, the Flexbox-based layout system translates to native UI layout capabilities on iOS, simplifying responsive design
+*   **Performance tooling**: access native perf tools like Xcode Instruments to identify/optimize bottlenecks
 
-### Android [2015sep]
-*   **Android SDK**: React Native for Android renders native Android components, ensuring a native appearance and performance.
-*   **Platform-specific APIs**: Developers can use custom native modules written in Java or Kotlin to access Android-specific APIs for advanced or specialized features.
-*   **Hardware APIs**: Similar to iOS, access to hardware APIs like the camera and GPS is available.
-*   **Edge-to-edge support**: Recent versions of React Native automatically support the edge-to-edge display required by modern Android APIs.
-*   **Predictive back gesture**: The framework supports the Android 16 predictive back gesture by default, with an option to customize the behavior using the `BackHandler` API.
-*   **Performance tooling**: Access to native performance tools is available for performance analysis and optimization.
+### React Native Android [2015sep]
+*   **Android SDK**: RN Android renders native Android components for native appearance/perf
+*   **Platform-specific APIs**: access custom native modules written in Java/Kotlin to access Android-specific APIs for advanced or specialized features
+*   **Hardware APIs**: supports hardware features like cam/GPS/etc
+*   **Edge-to-edge support**: Recent RN vers automatically support the edge-to-edge display required by modern Android APIs
+*   **Predictive back gesture**: supports Android 16 predictive back gesture by default w option to customize behavior w `BackHandler` API
+*   **Performance tooling**: access native perf tools for perf analysis/optimization
 
 ### React Native Web 🌍 [2015]
 *   **React DOM**: React Native Web is a compatibility layer that renders components using React DOM, which in turn uses standard browser DOM APIs.
