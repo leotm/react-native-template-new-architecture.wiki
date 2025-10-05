@@ -19,8 +19,14 @@
 - source js
   - caching
   - js lib
+  - react compiler
+- rn (old/new) arch
 - js engine
-- old arch
+  - (webkit/android)jsc/v8/(static)hermes
+- renderer
+  - fabric/skia
+- modules
+  - (turbo/nitro)modules
 - backend
   - http (rest/gql)
   - websockets (tcp)
