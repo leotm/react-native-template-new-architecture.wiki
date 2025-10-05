@@ -2,13 +2,14 @@
 - no boot
 - slow tti
 - crash
-- os freeze
+- freeze
 - hanging
 - slow response
 - slow rtt
 - stutter (fps)
 - error (un)handled
 - tearing (fps/hz)
+- wrong data
 - high battery (cpu)
 - fat binary/bundle
 - high/leaky ram
