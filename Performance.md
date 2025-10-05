@@ -3,8 +3,9 @@
 - slow tti
 - crash
 - freeze
-- error
-- stutter/(tearing)
+- error (un)handled
+- stutter (fps)
+- tearing (fps/hz)
 - high battery (cpu)
 - fat binary/bundle
 - high/leaky ram
