@@ -19,7 +19,7 @@
 - source js
   - js lib
 - js engine
-- old/new arch
+- old arch
 - backend
 - starvation
   - low battery
