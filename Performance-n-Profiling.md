@@ -1,3 +1,12 @@
+# Problems
+- no boot
+- slow TTI
+- crash/freeze
+- stutter/(tearing)
+- high battery (cpu)
+- fat binary/bundle
+- high ram (leak/crash)
+
 # Metrics
 - release
   - rollout adoption
