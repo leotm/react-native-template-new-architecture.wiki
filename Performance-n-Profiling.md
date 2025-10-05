@@ -1,7 +1,7 @@
 # Problems
 - no boot
 - slow TTI
-- crash
+- crash (<un>handled)
 - freeze
 - stutter/(tearing)
 - high battery (cpu)
