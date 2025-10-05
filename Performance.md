@@ -15,6 +15,22 @@
 - fat binary/bundle
 - high/leaky ram
 
+# Causes
+- source js
+  - js lib
+- backend
+- starvation
+  - low battery
+  - power save mode
+- user agent
+  - blue light filter
+  - magnification
+- [threads]
+  - hogging main
+  - deadlock
+  - livelock
+  - race condition
+
 # Metrics
 - release
   - adoption
