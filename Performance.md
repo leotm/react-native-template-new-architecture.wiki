@@ -12,7 +12,7 @@
 
 # Metrics
 - release
-  - rollout adoption
+  - adoption
   - crash-free sessions
   - new/retained/resurrected/inactive users
   - reviews/rating
