@@ -7,3 +7,10 @@
 
 + [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
 + [Alternative Uses for Blockchain - Computerphile](https://www.youtube.com/watch?v=qBAOsB6ETrY)
+
+- e.g. transfer tokens
+  - portalbridge.com
+  - 1 ETH to SOL, connect MM/Phantom, approve
+  - ETH wormhole smart(core) contract: lock, emit msg payload
+  - 13/19 guardians verify/sign hash -> VAA, relayed
+  - SOL wormhole smart(core) contract: verify, mint wETH
