@@ -12,6 +12,8 @@
 -   _[2021dec] **React Native Skia** 🌍 The first alpha version was released, allowing React Native to use the Skia Graphics Engine as a renderer for 2D graphics._
 -   [2022jun] Alita 🚫 A React framework for mobile apps based on umi.
 -   [2024jan] **React Native visionOS** 🤝 A dedicated community platform for Apple's visionOS began supporting new command-line interface (CLI) commands, just before the visionOS operating system's official release in February 2024.
+-   [2025oct] React Native horizonOS: Meta Horizon OS
+-   [2025oct] React Native Vega OS: React Native-powered Linux OS
 
 # +
 
