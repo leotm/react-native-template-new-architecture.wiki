@@ -17,7 +17,7 @@ e.g. 1 ETH to SOL
   - SOL smart[wCore] contract: VAA relayed, verifyAndExecute, mint wETH
 
 e.g. 1 PROJECT to USDC
-  - swapchain.io[wConnect], connect MM/Phantom, approve
+  - mayan.finance[wConnect], connect MM/Phantom, approve
   - ETH smart[wCore] contract: [wNTT] burn 1 PROJECT + emit event + publishMessage, [wSettlement] validate/lock/emit intent + publishMessage
   - [wGuardians] 13/19 verify/sign hash -> 2x VAA
   - Solver: watch intents (wSettlement events), [wQueries] verify state, fulfil intent, wait reimbursement
