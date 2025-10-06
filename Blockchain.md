@@ -23,4 +23,4 @@ e.g. 1 PROJECT to USDC
   - Solver: watch intents (wSettlement events), [wQueries] verify state, fulfil intent, wait reimbursement
   - SOL smart[wCore] contract: VAA's relayed, [wMessaging] verify sigs, [wNTT] mint to solver, [Settlement] verify fulfilment, [CCTP] native USDC
 
-(w=wormhole, VAA=Verified Action Approval)
+(w=[wormhole](https://messari.io/report/understanding-wormhole-a-comprehensive-overview))
