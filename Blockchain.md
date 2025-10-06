@@ -11,7 +11,7 @@
 ---
 
 e.g. 1 ETH to SOL
-  - portalbridge.com[wConnect], connect MM/Phantom, approve
+  - portalbridge.com[[w](https://messari.io/report/understanding-wormhole-a-comprehensive-overview)Connect], connect MM/Phantom, approve
   - ETH smart[wCore] contract: lock 1 ETH, emit event, publishMessage
   - [wGuardians] 13/19 verify/sign hash -> VAA
   - SOL smart[wCore] contract: VAA relayed, verifyAndExecute, mint wETH
@@ -22,5 +22,3 @@ e.g. 1 PROJECT to USDC
   - [wGuardians] 13/19 verify/sign hash -> 2x VAA
   - Solver: watch intents (wSettlement events), [wQueries] verify state, fulfil intent, wait reimbursement
   - SOL smart[wCore] contract: VAA's relayed, [wMessaging] verify sigs, [wNTT] mint to solver, [Settlement] verify fulfilment, [CCTP] native USDC
-
-(w=[wormhole](https://messari.io/report/understanding-wormhole-a-comprehensive-overview))
