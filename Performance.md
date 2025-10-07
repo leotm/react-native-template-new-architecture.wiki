@@ -17,8 +17,8 @@
 
 # Causes
 - js
-  - code, caching, nested views
-  - libs (state manager, react compiler)
+  - logic/render, caching, nested views
+  - slow/exp lib, state man, react compiler
 - rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
