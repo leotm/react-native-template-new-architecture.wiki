@@ -30,3 +30,5 @@ DEXs: uniswap, pancakeswap, curve finance, dYdX, 1inch, raydium (sol)
 wallets (hot): metamask, trust, coinbase, exodus, phantom (sol), zengo, rainbow, backpack, [walletConnect]
 
 wallets (cold): ledger, trezor, tangem, safepal
+
+NFTs: opensea
