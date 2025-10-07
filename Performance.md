@@ -18,7 +18,7 @@
 # Causes
 - js
   - logic/render, caching, nested views
-  - slow/exp lib, state man, react compiler
+  - inefficient lib, state man, react compiler
 - rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
@@ -38,8 +38,7 @@
   - magnification
 - [threads]
   - hogging main
-  - deadlock
-  - livelock
+  - (dead/live)lock
   - race condition
 
 # Metrics
