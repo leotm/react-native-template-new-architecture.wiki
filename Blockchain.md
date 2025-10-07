@@ -1,5 +1,5 @@
 2008
-- shared ledger (decentralised)t
+- shared ledger (decentralised)
   - originally for [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) [✅](https://github.com/bitcoin-dot-org/Bitcoin.org/issues/3991) [Explained](https://bitcoin.co.uk/white-paper/)
 - immutable (tampering hard/expensive/visible)
 - like singly linked list
