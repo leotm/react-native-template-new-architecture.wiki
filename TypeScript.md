@@ -10,7 +10,7 @@ https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals
 
 ## DefinitelyTyped > RN
 
-https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-native
+~~https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-nativ~~ now in RN core
 
 _https://github.com/react-native-community/discussions-and-proposals/discussions/490_
 
