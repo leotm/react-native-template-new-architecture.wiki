@@ -1,4 +1,4 @@
-# Blog
+# Latest
 
 https://devblogs.microsoft.com/typescript/
 
