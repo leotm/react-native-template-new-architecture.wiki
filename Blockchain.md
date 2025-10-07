@@ -8,7 +8,21 @@
 + [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
 + [Alternative Uses for Blockchain - Computerphile](https://www.youtube.com/watch?v=qBAOsB6ETrY)
 
----
+**L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **AVAX**
+
+**L2**: 2020 **Polygon** (MATIC), 2021 **Arbitrum**, 2021 **StarkNet**, 2021 **Optimism**, 2023 **zkSync**, 2023 **Base**
+
+**Bridges**: 2020 Avalanche Bridge, 2020 Binance Bridge, 2020 (Wormhole) Portal Bridge, 2021 Celer cBridge, 2021 Synapse Protocol, 2021 Allbridge, 2021 Optimism Gateway, 2022 Axelar, 2022 Stargate Finance, 2022 Arbitrum Bridge, 2022 Hop Protocol, 2022 Polygon Bridge, 2023 Chainlink CCIP, 2023 Jumper.Exchange, 2023 zkBridge, 2024 Across Protocol, 2024 LayerZero (Stargate), 2024 deBridge, 2025 Hyperbridge
+
+**CEXs**: 2011 **Kraken**, 2012 **Coinbase**, 2016 **Crypto.com**, 2017 **Binance**
+
+**DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeWwap**, 2021 **Raydium** (SOL)
+
+**Wallets**: 2015 **Exodus**, 2016 **MetaMask**, 2017 **Trust** Wallet, 2017 **Coinbase** Wallet, 2018 **WalletConnect**, 2019 **ZenGo**, 2019 **Rainbow**, 2019 **Phantom** (SOL), 2022 **Backpack**
+
+**Wallets** (cold/hw): 2014 Trezor Model One, 2014 Ledger Nano, 2018 Tangem Wallet, 2018 SafePal
+
+**NFTs**: 2017dec **OpenSea**
 
 e.g. 1 ETH to SOL
   - portalbridge.com[[w](https://messari.io/report/understanding-wormhole-a-comprehensive-overview)Connect], connect MM/Phantom, approve
@@ -22,13 +36,3 @@ e.g. 1 PROJECT to USDC
   - [wGuardians] 13/19 verify/sign hash -> 2x VAA
   - Solver: watch intents (wSettlement events), [wQueries] verify state, fulfil intent, wait reimbursement
   - SOL smart[wCore] contract: VAA's relayed, [wMessaging] verify sigs, [wNTT] mint to solver, [Settlement] verify fulfilment, [CCTP] native USDC
-
-CEXs: binance, coinbase, kraken, crypto.com
-
-DEXs: uniswap, pancakeswap, curve finance, dYdX, 1inch, raydium (sol)
-
-wallets (hot): metamask, trust, coinbase, exodus, phantom (sol), zengo, rainbow, backpack, [walletConnect]
-
-wallets (cold): ledger, trezor, tangem, safepal
-
-NFTs: opensea
