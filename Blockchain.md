@@ -6,7 +6,6 @@
   - <s>pointer/ref to next node</s> crypto hash of prev block
 
 + [Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
-+ [Alternative Uses for Blockchain - Computerphile](https://www.youtube.com/watch?v=qBAOsB6ETrY)
 
 **L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **AVAX**
 
