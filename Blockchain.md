@@ -22,3 +22,11 @@ e.g. 1 PROJECT to USDC
   - [wGuardians] 13/19 verify/sign hash -> 2x VAA
   - Solver: watch intents (wSettlement events), [wQueries] verify state, fulfil intent, wait reimbursement
   - SOL smart[wCore] contract: VAA's relayed, [wMessaging] verify sigs, [wNTT] mint to solver, [Settlement] verify fulfilment, [CCTP] native USDC
+
+CEXs: binance, coinbase, kraken, crypto.com
+
+DEXs: uniswap, pancakeswap, curve finance, dYdX, 1inch, raydium (sol)
+
+wallets (hot): metamask, trust, coinbase, exodus, phantom (sol), zengo
+
+wallets (cold): ledger, trezor, tangem, safepal
