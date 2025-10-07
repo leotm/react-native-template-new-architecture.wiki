@@ -38,8 +38,8 @@
   - magnification
 - [threads]
   - hogging main
-  - deadlock (wait)
-  - livelock (state)
+  - deadlock
+  - livelock
   - race condition
 
 # Metrics
