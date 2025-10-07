@@ -16,10 +16,9 @@
 - high/leaky ram
 
 # Causes
-- source js
-  - caching
-  - js lib
-  - react compiler
+- js
+  - code, caching, nested views
+  - libs (state manager, react compiler)
 - rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
@@ -56,7 +55,6 @@
   - events (analytics)
 - renders
 - fps (js/native)
-  - nested views
 - cpu
 - ram
 - network
