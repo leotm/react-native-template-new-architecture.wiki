@@ -10,7 +10,7 @@
 - error (un)handled
 - tearing (fps/hz)
 - missing/wrong data
-- broken ui
+- buggy ui
 - high battery (cpu)
 - fat binary/bundle
 - high/leaky ram
