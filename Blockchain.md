@@ -27,7 +27,7 @@
 
 **WaaS**: 2020 DFNS
 
-**Neo banks**: 2015 Monzo, 2015 Revolut
+**Neo banks**: 2015 **Monzo**, 2015 **Revolut**
 
 **NFTs**: 2017dec **OpenSea**
 
