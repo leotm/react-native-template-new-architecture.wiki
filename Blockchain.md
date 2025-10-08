@@ -11,7 +11,7 @@
 
 **L2**: 2020 **Polygon** (MATIC), 2021 **Arbitrum**, 2021 **StarkNet**, 2021 **Optimism**, 2023 **zkSync**, 2023 **Base**, 2024 **Sophon**
 
-**Bridges**: 2020 Avalanche Bridge, 2020 Binance Bridge, 2020 (Wormhole) Portal Bridge, 2021 Celer cBridge, 2021 Synapse Protocol, 2021 Allbridge, 2021 Optimism Gateway, 2022 Axelar, 2022 Stargate Finance, 2022 Arbitrum Bridge, 2022 Hop Protocol, 2022 Polygon Bridge, 2023 Chainlink CCIP, 2023 Jumper.Exchange, 2023 zkBridge, 2024 Across Protocol, 2024 LayerZero, 2024 deBridge
+**Bridges**: 2020 Binance Bridge V1, 2020 Wormhole V1, 2021 Optimism Gateway, 2021 Avalanche-Ethereum Bridge (AEB), 2021 Hop, Protocol, 2021 Celer cBridge, 2021 Allbridge, 2021 Arbitrum Bridge, 2021 Synapse Protocol, 2022 Axelar, 2022 Stargate Finance, 2022 Across Protocol, 2023 zkBridge, 2023 Polygon Bridge, 2023 Chainlink CCIP, 2023 Jumper.Exchange, 2024 LayerZero, 2024 deBridge
 
 **Ai Bridges**: 2024 Defuselabs.org
 
