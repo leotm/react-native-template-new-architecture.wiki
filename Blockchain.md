@@ -21,6 +21,8 @@
 
 **Wallets** (cold/hw): 2014 Trezor Model One, 2014 Ledger Nano, 2018 Tangem Wallet, 2018 SafePal
 
+**Web3 Marketing**: Layer3.xyz (2021
+
 **NFTs**: 2017dec **OpenSea**
 
 e.g. 1 ETH to SOL
