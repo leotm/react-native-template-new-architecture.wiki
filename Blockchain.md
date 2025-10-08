@@ -13,6 +13,8 @@
 
 **Bridges**: 2020 Avalanche Bridge, 2020 Binance Bridge, 2020 (Wormhole) Portal Bridge, 2021 Celer cBridge, 2021 Synapse Protocol, 2021 Allbridge, 2021 Optimism Gateway, 2022 Axelar, 2022 Stargate Finance, 2022 Arbitrum Bridge, 2022 Hop Protocol, 2022 Polygon Bridge, 2023 Chainlink CCIP, 2023 Jumper.Exchange, 2023 zkBridge, 2024 Across Protocol, 2024 LayerZero (Stargate), 2024 deBridge, 2025 Hyperbridge
 
+**Ai Bridges**: 2024 Defuselabs.org
+
 **CEXs**: 2011 **Kraken**, 2012 **Coinbase**, 2016 **Crypto.com**, 2017 **Binance**
 
 **DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeWwap**, 2021 **Raydium** (SOL)
