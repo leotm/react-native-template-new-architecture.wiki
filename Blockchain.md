@@ -27,9 +27,11 @@
 
 **WaaS**: 2020 DFNS
 
-**Web3 Onboarding**: 2021 Layer3.xyz
+**Neo banks**: 2015 Monzo, 2015 Revolut
 
 **NFTs**: 2017dec **OpenSea**
+
+**Web3 Onboarding**: 2021 Layer3.xyz
 
 e.g. 1 ETH to SOL
   - portalbridge.com[[w](https://messari.io/report/understanding-wormhole-a-comprehensive-overview)Connect], connect MM/Phantom, approve
