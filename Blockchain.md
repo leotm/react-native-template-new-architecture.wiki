@@ -19,7 +19,7 @@
 
 **CEXs**: 2011 **Kraken**, 2012 **Coinbase**, 2016 **Crypto.com**, 2017 **Binance**
 
-**DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeWwap**, 2021 **Raydium** (SOL)
+**DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeSwap**, 2021 **Raydium** (SOL)
 
 **Wallets**: 2015 **Exodus**, 2016 **MetaMask**, 2017 **Trust** Wallet, 2017 **Coinbase** Wallet, 2018 **WalletConnect**, 2019 **ZenGo**, 2019 **Rainbow**, 2019 **Phantom** (SOL), 2022 **Backpack**, 2024 **Kraken** Wallet, 2025 **Layer3** Wallet
 
