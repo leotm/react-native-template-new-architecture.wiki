@@ -34,6 +34,7 @@
 * choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
 * choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
+  * `xcodebuild -version`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
   * `xcode-select --install` (CLI tools)
   * `sudo xcodebuild -license accept`
