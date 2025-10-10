@@ -66,7 +66,8 @@
 
 ###### ++
 
-* get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
+* brave-browser-nightly
+  * `open -a 'Brave Browser Nightly'`
 * fastlane
 * scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
