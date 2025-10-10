@@ -1,8 +1,8 @@
 # New machine
 
 * [beta.apple.com > Guide for Beta Software > macOS](https://beta.apple.com/en-GB/guide)
-* [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/guide)
-* [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) ⚠️🔥 (17 GB)
+* [beta.apple.com > Enrol Your Devices > macOS](https://beta.apple.com/en-GB/enroll-your-devices#macos)
+* [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) (17 GB) ⚠️🔥
   * `softwareupdate -l`
   * `softwareupdate -ia`
 * [brew](https://brew.sh/) 
@@ -31,7 +31,7 @@
   * choose framework or plugin manager
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
-* [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
+* [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) ⚠️🔥 _most Homebrew formulae need a compiler, a few need a full Xcode install_
   * `xcodebuild -version`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
   * `xcode-select --install` (CLI tools)
@@ -39,7 +39,7 @@
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
-* android-studio-preview@canary
+* android-studio-preview@canary ⚠️🔥
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
   * _if boot fails, revert/downgrade to prev canary_
 * choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
@@ -61,12 +61,12 @@
 * act
   * `act --container-architecture linux/amd64 -l`
   * `act --container-architecture linux/amd64 -P ubuntu-latest=catthehacker/ubuntu:js-latest -j test`
-* visual-studio-code@insiders
+* visual-studio-code@insiders ⚠️🔥
   * code-insiders
 
 ###### ++
 
-* brave-browser@nightly
+* brave-browser@nightly ⚠️🔥
   * `open -a 'Brave Browser Nightly'`
 * fastlane
 * scrcpy / vysor
