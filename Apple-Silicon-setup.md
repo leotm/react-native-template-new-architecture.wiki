@@ -38,7 +38,7 @@
   * `sudo xcodebuild -license accept`
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
-    * _iOS 26.0 Simulator (23A5326a) (arm64): (7.85 GB)_
+    * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
 * android-studio-preview@canary
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
   * _if boot fails, revert/downgrade to prev canary_
