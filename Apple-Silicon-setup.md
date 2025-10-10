@@ -60,7 +60,7 @@
 * docker (requires macOS Rosetta 2 for Intel emu)
 * act
   * `act --container-architecture linux/amd64 -l`
-  * `act --container-architecture linux/amd64 -j test`
+  * `act --container-architecture linux/amd64 -P ubuntu-latest=catthehacker/ubuntu:js-latest -j test`
 
 ###### ++
 
