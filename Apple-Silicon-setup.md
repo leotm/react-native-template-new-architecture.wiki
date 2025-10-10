@@ -58,7 +58,9 @@
   * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
   * `jenv versions`
 * docker (requires macOS Rosetta 2 for Intel emu)
-* `act --container-architecture linux/amd64`
+* act
+  * `act --container-architecture linux/amd64 -l`
+  * `act --container-architecture linux/amd64 -j test`
 
 ###### ++
 
