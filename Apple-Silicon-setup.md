@@ -60,6 +60,8 @@
 * docker (requires macOS Rosetta 2 for Intel emu)
 * `act --container-architecture linux/amd64`
 
+###### ++
+
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * fastlane
 * scrcpy / vysor
