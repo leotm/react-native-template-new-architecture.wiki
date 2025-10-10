@@ -66,7 +66,7 @@
 
 ###### ++
 
-* brave-browser-nightly
+* brave-browser@nightly
   * `open -a 'Brave Browser Nightly'`
 * fastlane
 * scrcpy / vysor
