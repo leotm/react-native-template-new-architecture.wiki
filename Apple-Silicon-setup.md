@@ -47,21 +47,24 @@
 * choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
   * ⚠️🔥 `brew install --cask zulu`
-    * `open /opt/homebrew/Caskroom/zulu/24.0.2,24.32.13` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
+    * `open /opt/homebrew/Caskroom/zulu/<ver>,<ver>` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
 
 ###### +
 
-* vpn
-* flux / night shift
+* night shift / (flux)
+* von
+* gitHub
+* jenv e.g.
+  * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
+  * `jenv versions`
+* docker (requires macOS Rosetta 2 for Intel emu)
+* `act --container-architecture linux/amd64`
+
 * get brave-browser-nightly, `open -a 'Brave Browser Nightly'` _then verify Apple auth_
 * fastlane
 * scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * negative
-* github
-* reactotron
-* jenv
-* act
 * OpenMTP/LocalSend/MacDroid
   * `brew install --cask <openmtp/localsend/macdroid>`
   * device: Settings>About>BuildNo (tap 7x)
