@@ -61,6 +61,8 @@
 * act
   * `act --container-architecture linux/amd64 -l`
   * `act --container-architecture linux/amd64 -P ubuntu-latest=catthehacker/ubuntu:js-latest -j test`
+* visual-studio-code@insiders
+  * code-insiders
 
 ###### ++
 
