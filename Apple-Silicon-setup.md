@@ -52,7 +52,7 @@
 ###### +
 
 * night shift / (flux)
-* von
+* vpn
 * gitHub
 * jenv e.g.
   * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
