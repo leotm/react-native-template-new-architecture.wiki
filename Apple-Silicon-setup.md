@@ -24,15 +24,13 @@
   > Please create pull requests instead of asking for help on Homebrew's GitHub,
   > Twitter or any other official channels. You are responsible for resolving any
   > issues you experience while you are running this pre-release version.
-* choose your [shell](https://github.com/leotm/react-native-template-new-architecture/wiki/Shells)
+* choose your [shell](https://github.com/leotm/react-native-template-new-architecture/wiki/Shells) e.g.
   * `brew install zsh`
   * `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
   * `chsh -s /opt/homebrew/bin/zsh` (or via GUI [System Settings](https://discussions.apple.com/docs/DOC-250004607))
   * choose framework or plugin manager
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
-* choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
-* choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) _most Homebrew formulae need a compiler, a few need a full Xcode install_
   * `xcodebuild -version`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
@@ -41,13 +39,15 @@
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.0 Simulator (23A5326a) (arm64): (7.85 GB)_
-* `brew install --cask android-studio-preview@canary`
+* android-studio-preview@canary
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
-  * _if boot fail, revert/downgrade to prev canary_
+  * _if boot fails, revert/downgrade to prev canary_
 * choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
+* choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS ([rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
   * ⚠️🔥 `brew install --cask zulu`
     * `open /opt/homebrew/Caskroom/zulu/<ver>,<ver>` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
+* choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 
 ###### +
 
