@@ -68,10 +68,10 @@
 
 * brave-browser@nightly ⚠️🔥
   * `open -a 'Brave Browser Nightly'`
-* fastlane
-* scrcpy / vysor
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * negative
+* fastlane
+* scrcpy / vysor
 * OpenMTP/LocalSend/MacDroid
   * `brew install --cask <openmtp/localsend/macdroid>`
   * device: Settings>About>BuildNo (tap 7x)
