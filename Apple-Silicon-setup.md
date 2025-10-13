@@ -43,7 +43,7 @@
   * _if boot fails, revert/downgrade to prev canary_
 * choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
 * choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
-* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) per OS
+* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per OS
   * ⚠️🔥 `brew install --cask zulu`
     * `open /opt/homebrew/Caskroom/zulu/<ver>,<ver>` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
   * [rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502)
