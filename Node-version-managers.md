@@ -1,5 +1,5 @@
 * 2010 NVM (Shell) 🐌
-* 2018 FNVM (Rust)
+* 2018 FNM (Rust)
   * install
     * `brew install fnm`
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
