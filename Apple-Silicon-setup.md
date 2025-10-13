@@ -7,7 +7,7 @@
     * `softwareupdate -ia`
 * [brew](https://brew.sh/) 
   - _adds `eval "$(/opt/homebrew/bin/brew shellenv)"` to `.zprofile`_
-    - i.e. shell setup prepending `$HOMEBREW_PREFIX` both `/bin` and `/sbin` dirs to `$PATH`
+    - i.e. shell setup prepending `$HOMEBREW_PREFIX` both `/bin` and `/sbin` to `$PATH`
       - i.e. to manage in isolation to
         - `/usr/local/bin`
         - `/System/Cryptexes/App/usr/bin`
