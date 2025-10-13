@@ -25,4 +25,6 @@ _⚠️ DO NOT: modify BUSL agents to work with other LLMs (even if free), funct
 
 _BUSL: Business Source License_
 
-TODO: test eastlondoner/vibe-tools and other multi tools
+TODO: check out
+- microsoft/autogen
+- eastlondoner/vibe-tools
