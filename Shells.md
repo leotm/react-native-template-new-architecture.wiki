@@ -51,6 +51,8 @@ BuildVersion:		25A5349a
 /bin/tcsh
 /bin/zsh
 
+# ---
+
 > sh --help            
 GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
 # ...
