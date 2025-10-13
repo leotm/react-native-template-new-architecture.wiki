@@ -90,7 +90,7 @@
 
 ---
 
-`npx clear-npx-cache` 🔫 [⚠️](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
+`npx clear-npx-cache` [warning](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
 
 `adb reverse tcp:8081 tcp:8081` Metro <-> Android
 
