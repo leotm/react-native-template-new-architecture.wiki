@@ -7,16 +7,15 @@
     * `softwareupdate -ia`
 * [brew](https://brew.sh/) 
   - _adds `eval "$(/opt/homebrew/bin/brew shellenv)"` to `.zprofile`_
-    - i.e. shell setup prepending `$HOMEBREW_PREFIX/{bin|sbin}` to `$PATH`
-      - i.e. to manage in isolation to
-        - `/usr/local/bin`
-        - `/System/Cryptexes/App/usr/bin`
-        - `/usr/{bin,sbin}`
-        - `/{bin,sbin}`
-        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin`
-        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin`
-        - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin`
-        - `/Library/Apple/usr/bin`
+    - i.e. shell setup prepending `$HOMEBREW_PREFIX/{bin|sbin}` to `$PATH` to manage in isolation to
+      - `/usr/local/bin`
+      - `/System/Cryptexes/App/usr/bin`
+      - `/usr/{bin,sbin}`
+      - `/{bin,sbin}`
+      - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin`
+      - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin`
+      - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin`
+      - `/Library/Apple/usr/bin`
   > You are using macOS 26.0.
   > We do not provide support for this pre-release version.
   > This installation may not succeed.
