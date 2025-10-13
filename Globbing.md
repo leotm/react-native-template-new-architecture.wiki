@@ -1,17 +1,11 @@
-# Multiple ext's
-
-## Example
+## Brace expansion
 
 ```sh
 # dependencies: [ '**/deep/*.prefix.{ts,tsx}' ]
 ```
 
-## Example 2
+## Extended globbing
 
 ```sh
 # dependencies: [ '**/deep/*.prefix.?(ts|tsx)' ]
 ```
-
-# Lib
-
-https://docs.python.org/3/library/fnmatch.html
