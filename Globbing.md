@@ -4,7 +4,7 @@
 # dependencies: [ '**/deep/*.prefix.{ts,tsx}' ]
 ```
 
-## Extended glowing
+## Extended globbing
 
 ```sh
 shopt -s extglob # enable in shell
