@@ -27,4 +27,4 @@ _BUSL: Business Source License_
 
 TODO: check out
 - [microsoft/autogen](https://github.com/microsoft/autogen)
-- eastlondoner/vibe-tools
+- [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
