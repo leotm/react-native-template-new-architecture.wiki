@@ -1,4 +1,4 @@
-* 2010 **npm** (JS)
+* 2010 **npm** (JS) 👴
 * 2014 bower (JS)
 * 2016 **pnpm** (TS/JS) _yearly releases_
   * _does NOT run in a yarn project_
