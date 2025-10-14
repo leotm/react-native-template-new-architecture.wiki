@@ -91,6 +91,6 @@ _App: `__DEV__` off - Release perf optimisations on_
 - 21Mar: [DataDog/dd-sdk-reactnative](https://github.com/DataDog/dd-sdk-reactnative)
 - 22Jun: [Shopify/react-native-performance](https://github.com/Shopify/react-native-performance)
 - 22Jul: [callstack/reassure](https://github.com/callstack/reassure)
-- 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler)
+- 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
