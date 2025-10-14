@@ -36,8 +36,8 @@
 - user agent
   - blue light filter
   - magnification
-- [threads]
-  - hogging main
+- concurrency (threads)
+  - hogging
   - (dead/live)lock
   - race condition
 
