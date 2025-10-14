@@ -93,6 +93,7 @@
 ```shell
 > uname -v # M2 Pro
 # Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020
+# WTF is XNU? https://github.com/apple-oss-distributions/xnu
 
 > sw_vers
 # ProductName:		macOS
