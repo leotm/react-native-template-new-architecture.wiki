@@ -9,7 +9,7 @@
 
 **L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **AVAX**, 2021 **Agoric** (BLD), 2025 **Plasma** (XPL)
 
-**L2**: 2020 **Polygon** (MATIC), 2021 **Arbitrum**, 2021 **StarkNet**, 2021 **Optimism**, 2023 **zkSync**, 2023 **Base**, 2024 **Sophon**
+**L2**: 2020 **Polygon** (MATIC), 2021 **Arbitrum**, 2021 **StarkNet**, 2021 **Optimism**, 2023 **zkSync**, 2023 **Base**, 2023 **Linea**, 2024 **Sophon**
 
 **Bridges**: 2020 Binance Bridge V1, 2020 Wormhole V1, 2021 Optimism Gateway, 2021 Avalanche-Ethereum Bridge (AEB), 2021 Hop, Protocol, 2021 Celer cBridge, 2021 Allbridge, 2021 Arbitrum Bridge, 2021 Synapse Protocol, 2022 Axelar, 2022 Stargate Finance, 2022 Across Protocol, 2023 zkBridge, 2023 Polygon Bridge, 2023 Chainlink CCIP, 2023 Jumper.Exchange, 2024 LayerZero, 2024 deBridge
 
