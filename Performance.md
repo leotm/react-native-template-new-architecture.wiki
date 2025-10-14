@@ -48,6 +48,8 @@
   - new/retained/resurrected/inactive users
   - reviews/rating
 - tti
+  - tfcp
+  - tfmp
 - errors
   - (un)handled
   - stacktrace (sourcemaps)
