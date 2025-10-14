@@ -84,7 +84,7 @@ _App: `__DEV__` off - Release perf optimisations on_
 
 # Libs
 
-- 18Oct: https://rnfirebase.io/perf/usage
+- 18Oct: [rnfirebase>perf](https://rnfirebase.io/perf/usage)
 - 18Dec: [welldone-software/why-did-you-render](https://github.com/welldone-software/why-did-you-render)
 - 21Feb: [oblador/react-native-performance](https://github.com/oblador/react-native-performance)
 - 21Mar: [getsentry/sentry-react-native](https://github.com/getsentry/sentry-react-native)
