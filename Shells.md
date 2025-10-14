@@ -14,13 +14,14 @@
   * .bash_profile
 * 1990 **Z shell** (C) macOS (new) [comparisons](https://zsh.sourceforge.io/FAQ/zshfaq02.html)
   - .zshenv → .zprofile → .zshrc → .zlogin
-  - Oh My Zsh (Shell) [why](https://github.com/ohmyzsh/ohmyzsh/wiki/FAQ#what-is-oh-my-zsh-and-what-does-it-have-to-do-with-zsh)
-  - Starship (Rust)
-  - Antigen (Shell, Perl)
-  - Prezto
-  - zplug
-  - zen
-  - Antidote (Shell)
+  - frameworks
+    - Oh My Zsh (Shell) [why](https://github.com/ohmyzsh/ohmyzsh/wiki/FAQ#what-is-oh-my-zsh-and-what-does-it-have-to-do-with-zsh)
+    - Starship (Rust)
+    - Antigen (Shell, Perl)
+    - Prezto
+    - zplug
+    - zen
+    - Antidote (Shell)
 * 1993 **Command Prompt** aka cmd.exe (C, C++) Windows (old)
 * 1997 Debian Almquist Shell aka Dash (C)
 * 2005 Fish (Rust) 🐟
