@@ -114,6 +114,9 @@ ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
 ```shell
 # User login items
 sfltool dumpbtm # SharedFileList BackgroundTaskManagement
+
+# /Library/Launch{Daemons,Agents}
+# /System/Library/Launch{Daemons,Agents}
 ```
 
 `npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
