@@ -74,13 +74,14 @@
 
 # Tools
 
-_Release build_
-
 - Debug menu > Perf Monitor
 - Hermes sampling profile
 - ~~Flipper~~ RN Debugger
   - breakpoints
   - Chrome profiler > React DevTools > Flame graph
+
+_Release build_
+
 - iOS: Xcode > Instruments
 - Android: Studio Profiler
   - ~~Systrace~~ Perfetto
