@@ -102,6 +102,6 @@ _Release build_
 - 23May: Expo dev menu
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
-- 24Oct: RN DevTools (Hermes Debugger)
+- 24Oct: [facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend)
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
