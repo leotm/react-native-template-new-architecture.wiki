@@ -33,15 +33,7 @@
 * 202? ❓⚡💡
 
 ```shell
-# M2 Pro
-
-> uname -v
-Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020
-
-> sw_vers
-ProductName:		macOS
-ProductVersion:		26.0
-BuildVersion:		25A5349a
+# M2 Pro, Darwin 25, macOS 26
 
 > cat /etc/shells                   
 # List of acceptable shells for chpass(1).
