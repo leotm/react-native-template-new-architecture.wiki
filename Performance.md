@@ -103,5 +103,6 @@ _Release build_
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
 - 24Oct: [facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend)
+- 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
