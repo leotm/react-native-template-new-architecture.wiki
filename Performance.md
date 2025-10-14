@@ -52,8 +52,9 @@
   - (un)handled
   - stacktrace (sourcemaps)
   - events (analytics)
-- renders
-- fps (js/native)
+- ui
+  - fps (js/native)
+  - renders
 - cpu
 - ram
 - network
