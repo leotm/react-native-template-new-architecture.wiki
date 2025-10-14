@@ -100,7 +100,6 @@ _Release build_
 - 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
 - 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
 - 23May: Expo Dev Menu
-- 23Jul: Expo EAS Update Debugging
 - 24May: Expo Atlas
 - 24Oct: Expo dev tools plugins
 - 24Oct: RN DevTools (Hermes Debugger)
