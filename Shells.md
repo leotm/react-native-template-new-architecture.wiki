@@ -11,7 +11,7 @@
 * 1989 Almquist shell (C)
 * 1989 rc Unix shell (Hare) 🐇
 * 1989 Bourne Again shell aka **Bash** 📦 (C) Linux, macOS (old), Windows (WSL, Git for Windows) [Bash vs Bourne](https://www.gnu.org/software/bash/manual/html_node/Major-Differences-From-The-Bourne-Shell.html)
-  * .bash_profile
+  * .bash_profile, .bashrc
 * 1990 **Z shell** (C) macOS (new) [comparisons](https://zsh.sourceforge.io/FAQ/zshfaq02.html)
   - .zshenv → .zprofile → .zshrc → .zlogin → .zlogout
   - frameworks
