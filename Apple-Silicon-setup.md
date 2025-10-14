@@ -110,6 +110,11 @@ ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
 /usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin
 ```
 
+```shell
+# User login items
+sfltool dumpbtm # SharedFileList BackgroundTaskManagement
+```
+
 `npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
 
 `adb reverse tcp:8081 tcp:8081` Metro <-> Android
