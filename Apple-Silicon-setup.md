@@ -90,11 +90,10 @@
 
 ---
 
-`npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
-
-`adb reverse tcp:8081 tcp:8081` Metro <-> Android
-
-`brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` 🔥
+```
+# Default bins
+ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
+```
 
 ```
 # Default $PATH
@@ -102,8 +101,19 @@
 ```
 
 ```
-# System default bins
-ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
+> uname -v
+Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020 # M2 Pro
+
+> sw_vers
+ProductName:		macOS
+ProductVersion:		26.0
+BuildVersion:		25A5349a
 ```
+
+`npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
+
+`adb reverse tcp:8081 tcp:8081` Metro <-> Android
+
+`brew update && brew outdated --greedy && brew upgrade --greedy && brew cleanup` 🔥
 
 `whereis` ignores `$PATH`
