@@ -90,24 +90,24 @@
 
 ---
 
+```shell
+> uname -v # M2 Pro
+# Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020
+
+> sw_vers
+# ProductName:		macOS
+# ProductVersion:		26.0
+# BuildVersion:		25A5349a
 ```
+
+```shell
 # Default bins
 ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
 ```
 
-```
+```shell
 # Default $PATH
 /usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin
-```
-
-```
-> uname -v
-Darwin Kernel Version 25.0.0: Thu Aug 14 22:03:32 PDT 2025; root:xnu-12377.1.8~5/RELEASE_ARM64_T6020 # M2 Pro
-
-> sw_vers
-ProductName:		macOS
-ProductVersion:		26.0
-BuildVersion:		25A5349a
 ```
 
 `npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
