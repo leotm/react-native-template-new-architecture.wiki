@@ -17,8 +17,8 @@
 
 # Causes
 - js
-  - logic/render, caching, nested views
-  - inefficient lib, state man, react compiler
+  - logic/render, caching, ScrollView, nested views
+  - lib, state man, react: compiler/suspense
 - rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
@@ -90,11 +90,18 @@ _Release build_
 
 - 18Oct: [rnfirebase>perf](https://rnfirebase.io/perf/usage) 💵
 - 18Dec: [welldone-software/why-did-you-render](https://github.com/welldone-software/why-did-you-render)
+- 20Feb: ~~[facebook/flipper](https://github.com/facebook/flipper)~~
 - 21Feb: [oblador/react-native-performance](https://github.com/oblador/react-native-performance)
 - 21Mar: [getsentry/sentry-react-native](https://github.com/getsentry/sentry-react-native) 💵
 - 21Mar: [DataDog/dd-sdk-reactnative](https://github.com/DataDog/dd-sdk-reactnative) 💵
 - 22Jun: [Shopify/react-native-performance](https://github.com/Shopify/react-native-performance)
 - 22Jul: [callstack/reassure](https://github.com/callstack/reassure)
 - 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
+- 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
+- 23May: Expo Dev Menu
+- 23Jul: Expo EAS Update Debugging
+- 24May: Expo Atlas (available since SDK 51) 
+- 24Oct: Expo dev tools plugins
+- 24Oct: RN DevTools (Hermes Debugger)
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
