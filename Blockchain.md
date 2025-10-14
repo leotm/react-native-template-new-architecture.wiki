@@ -33,6 +33,8 @@
 
 **Web3 Onboarding**: 2021 Layer3.xyz
 
+**Infra**: 2019 **Infura**, 2025 **Teku**
+
 e.g. 1 ETH to SOL
   - portalbridge.com[[w](https://messari.io/report/understanding-wormhole-a-comprehensive-overview)Connect], connect MM/Phantom, approve
   - ETH smart[wCore] contract: lock 1 ETH, emit event, publishMessage
