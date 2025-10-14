@@ -1,3 +1,6 @@
+- (non)login
+- (non)interactive
+
 * 1971 Thompson shell 
 * 1975 PWB (aka Mashey) shell
 * 1978 C shell (C)
