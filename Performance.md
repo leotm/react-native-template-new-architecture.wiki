@@ -18,7 +18,7 @@
 # Causes
 - js
   - logic/render, caching, ScrollView, nested views
-  - lib, state man, react: compiler/suspense
+  - lib, state man, react 19
 - rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
