@@ -31,7 +31,7 @@
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) ⚠️🔥 _most Homebrew formulae need a compiler, a few need a full Xcode install_
-  * `xcodebuild -version`
+  * `xcodebuild -version && lipo -archs $(which xcodebuild)`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
   * `xcode-select --install` (CLI tools)
   * `sudo xcodebuild -license accept`
