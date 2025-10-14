@@ -74,7 +74,7 @@
 
 # Tools
 
-_App: `__DEV__` off - Release perf optimisations on_
+_Release build_
 
 - Debug menu > Perf Monitor
 - Hermes sampling profile
