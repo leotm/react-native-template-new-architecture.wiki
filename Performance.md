@@ -99,9 +99,9 @@ _Release build_
 - 22Jul: [callstack/reassure](https://github.com/callstack/reassure)
 - 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
 - 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
-- 23May: Expo Dev Menu
+- 23May: Expo dev menu
 - 24May: Expo Atlas
-- 24Oct: Expo dev tools plugins
+- 24Oct: Expo dev tools (menu) plugins
 - 24Oct: RN DevTools (Hermes Debugger)
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
