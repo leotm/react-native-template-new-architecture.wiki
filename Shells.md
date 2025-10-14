@@ -6,6 +6,7 @@
 * 1980 COMMAND.COM (x86 assembly)
 * 1981 TENEX C shell (C)
 * 1983 Korn shell (C)
+  * .bash_profile
 * 1988 Hamilton C shell (C)
 * 1989 Almquist shell (C)
 * 1989 rc Unix shell (Hare) 🐇
