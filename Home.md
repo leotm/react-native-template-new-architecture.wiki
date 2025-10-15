@@ -1,5 +1,11 @@
 :finnadie: nightly / dev :feelsgood: milestone / exp :goberserk: canary / next :rage4: alpha :rage3: beta :rage2: rc :rage1: lts / stable :hurtrealbad: 1337 / [gm](https://www.youtube.com/watch?v=CH4w7UZV3NA) :godmode:
 
+---
+
+[Fresh Apple Silicon](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple-Silicon-setup)
+
+---
+
 > The most important decision you make is to be in a good mood
 
 _Curation and history of cross-platform architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
