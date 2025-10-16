@@ -1,6 +1,6 @@
 * 2010 [nvm](https://github.com/nvm-sh/nvm) (Shell) 🐌
 * 2014 [asdf](https://github.com/asdf-vm/asdf) (Go, Shell)
-* 2018 [fnm](https://github.com/Schniz/fnm) (Rust)
+* 2018 [fnm](https://github.com/Schniz/fnm) (Rust) ⚡
   * install
     * `brew install fnm`
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
@@ -11,7 +11,7 @@
     * revert shell config file (e.g. `.zshrc`)
     * `rm -rf $HOME/.local/state/fnm_multishells`
     * `rm -rf $HOME/.local/share/fnm`
-* 2019 [volta](https://github.com/volta-cli/volta) (Rust)
+* 2019 [volta](https://github.com/volta-cli/volta) (Rust) ⚡
   * install  
     * `brew install volta`
     * `volta setup`
