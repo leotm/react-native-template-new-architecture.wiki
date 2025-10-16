@@ -39,6 +39,9 @@
   * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
   * `jenv versions`
 * choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
+* android-studio-preview@canary ⚠️🔥
+  * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
+  * _if boot fails, revert/downgrade to prev canary_
 * [Xcode (stable/rc/beta)](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple:-iOS,-Xcode,-macOS#xcode-beta) ⚠️🔥 _most Homebrew formulae need a compiler, a few need a full Xcode install_
   * `xcodebuild -version && lipo -archs $(which xcodebuild)`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
@@ -47,9 +50,6 @@
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
-* android-studio-preview@canary ⚠️🔥
-  * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
-  * _if boot fails, revert/downgrade to prev canary_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per OS
 
 ###### +
