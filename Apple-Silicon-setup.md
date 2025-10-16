@@ -99,6 +99,9 @@
 # ProductName:		macOS
 # ProductVersion:		26.0
 # BuildVersion:		25A5349a
+
+> ruby -v
+ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin25]
 ```
 
 ```shell
