@@ -1,4 +1,4 @@
-* 2010 NVM (Shell) 🐌
+* 2010 [nvm](https://github.com/nvm-sh/nvm) (Shell) 🐌
 * 2014 [asdf](https://github.com/asdf-vm/asdf) (Go, Shell)
 * 2018 FNM (Rust)
   * install
