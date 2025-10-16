@@ -2,8 +2,6 @@
 
 _aka client/UI state_
 
-[React Concurrent Mode and Suspense (Nov19) <s>Experimental</s>](https://github.com/leotm/react-native-template-new-architecture/wiki/Concurrent-Mode-and-Suspense-(React-18))
-
 # Architecture
 
 - Pub-sub
