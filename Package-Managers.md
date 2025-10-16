@@ -9,6 +9,7 @@
 * 2021 _corepack_ (TS) _pkg manager_
 * 2022 **[oven-sh/bun](https://github.com/oven-sh/bun)** (Zig)
 * 2023 **yarn4** (TS)
+* 2023 [pnpm/pacquet](https://github.com/pnpm/pacquet) (Rust)
 * 202? ❓⚡💡
 
 bonus: sandbox with [LavaMoat/kipuka](https://github.com/LavaMoat/kipuka) 🔥 (bun untested)
