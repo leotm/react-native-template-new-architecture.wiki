@@ -3,7 +3,8 @@
 * 2016 **pnpm** (TS/JS) _yearly releases_
   * _does NOT run in a yarn project_
 * 2016 yarn (JS)
-* 2020 yarn2 (TS) _berry_
+* 2020 yarn2 (TS)
+  - [yarnpkg/berry](https://github.com/yarnpkg/berry)
 * 2021 yarn3 (TS)
 * 2021 _corepack_ (TS) _pkg manager_
 * 2022 **bun** (Zig)
