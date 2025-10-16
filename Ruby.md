@@ -2,4 +2,4 @@
 - 2011 [**rbenv**](https://github.com/rbenv/rbenv) (Shell)
 - 2012 [chruby](https://github.com/postmodern/chruby) (Shell) _updated 2 years ago_
 - 2014 [**asdf**](https://github.com/asdf-vm/asdf) (Go, Shell)
-- 2019 [TaKO8Ki/frum](https://github.com/TaKO8Ki/frum) (Rust) _updated 4 years ago_
+- 2019 [frum](https://github.com/TaKO8Ki/frum) (Rust) _updated 4 years ago_
