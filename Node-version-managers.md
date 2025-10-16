@@ -21,5 +21,5 @@
       * ⚠️ https://yarnpkg.com/corepack#volta
   * full uninstall...
     * `rm -rf $HOME/.volta`
-    * revert `.zshenv`
-    * revert `.profile`
+    * revert e.g. `.zshenv`
+    * revert e.g. `.profile`
