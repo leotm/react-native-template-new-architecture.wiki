@@ -1,5 +1,5 @@
-- 2007 [rvm/rvm](https://github.com/rvm/rvm) (Shell)
-- 2011 [rbenv/rbenv](https://github.com/rbenv/rbenv) (Shell)
-- 2012 [chruby](https://github.com/postmodern/chruby) (Shell)
-- 2014 [asdf-vm/asdf](https://github.com/asdf-vm/asdf) (Go, Shell)
-- 2019 [TaKO8Ki/frum](https://github.com/TaKO8Ki/frum) (Rust)
+- 2007 [**rvm**](https://github.com/rvm/rvm) (Shell)
+- 2011 [**rbenv**](https://github.com/rbenv/rbenv) (Shell)
+- 2012 [chruby](https://github.com/postmodern/chruby) (Shell) _updated 2 years ago_
+- 2014 [**asdf**](https://github.com/asdf-vm/asdf) (Go, Shell)
+- 2019 [TaKO8Ki/frum](https://github.com/TaKO8Ki/frum) (Rust) _updated 4 years ago_
