@@ -1,4 +1,5 @@
 * 2010 NVM (Shell) 🐌
+* 2014 [asdf-vm/asdf](https://github.com/asdf-vm/asdf) (Go, Shell)
 * 2018 FNM (Rust)
   * install
     * `brew install fnm`
