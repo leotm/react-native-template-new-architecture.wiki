@@ -1,0 +1,5 @@
+- 2007 [rvm/rvm](https://github.com/rvm/rvm) (Shell)
+- 2011 rbenv
+- 2012 shrubby
+- 2014 asdf
+- 2019 frum (Rust)
