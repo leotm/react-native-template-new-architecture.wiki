@@ -17,8 +17,6 @@ _aka client/UI state_
 - Code Structure
 - Project specs/size
 
-_And so it begins..._
-
 # <s>this.setState (13)</s>
 
 - Read-Update's
