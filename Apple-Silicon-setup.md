@@ -41,8 +41,9 @@
 * android-studio-preview@canary ⚠️🔥
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
   * _if boot fails, revert/downgrade to prev canary_
-* choose your [Node version manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
+* choose your [node manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
 * choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
+* choose your [ruby manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Ruby)
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per OS
   * `brew install --cask zulu` ⚠️🔥
     * `open /opt/homebrew/Caskroom/zulu/<ver>,<ver>` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
