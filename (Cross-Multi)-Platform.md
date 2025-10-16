@@ -47,6 +47,10 @@
 - C#, XAML -> native(+Windows/macOS)
 - 2022 official
 
+# 2025 LynxJS _ByteDance_
+
+- TODO
+
 ---
 
 # More
