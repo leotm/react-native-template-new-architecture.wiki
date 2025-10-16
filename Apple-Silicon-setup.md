@@ -44,6 +44,9 @@
 * choose your [node manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
 * choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
 * choose your [ruby manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Ruby) (e.g. [rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
+* choose your java manager e.g. env
+  * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
+  * `jenv versions`
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per OS
   * `brew install --cask zulu` ⚠️🔥
     * `open /opt/homebrew/Caskroom/zulu/<ver>,<ver>` install [JDK](https://github.com/leotm/react-native-template-new-architecture/wiki/Android#jdk)
@@ -54,9 +57,6 @@
 * night shift / (flux)
 * [vpn](https://docs.google.com/spreadsheets/d/1ijfqfLrJWLUVBfJZ_YalVpstWsjw-JGzkvMd6u2jqEk)
 * github
-* jenv e.g.
-  * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
-  * `jenv versions`
 * docker (requires macOS Rosetta 2 for Intel emu)
 * act
   * `act --container-architecture linux/amd64 -l`
