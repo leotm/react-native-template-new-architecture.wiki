@@ -7,7 +7,7 @@
   - [yarnpkg/berry](https://github.com/yarnpkg/berry)
 * 2021 yarn3 (TS)
 * 2021 _corepack_ (TS) _pkg manager_
-* 2022 **bun** (Zig)
+* 2022 **[oven-sh/bun](https://github.com/oven-sh/bun)** (Zig)
 * 2023 **yarn4** (TS)
 * 202? ❓⚡💡
 
