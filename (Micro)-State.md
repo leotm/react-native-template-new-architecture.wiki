@@ -52,7 +52,7 @@ _aka client/UI state_
 
 > Since React-Redux needs to work in both ReactDOM and React Native environments, we've taken care of importing this API from the correct renderer at build time for our own use
 
-```
+```ts
 import { batch } from 'react-redux'
 
 function myThunk() {
