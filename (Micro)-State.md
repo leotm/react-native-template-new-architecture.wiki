@@ -10,7 +10,6 @@ _aka client/UI state_
 - Reactive / unidirectional (top-down, bottom-up) / bidirectional
 - Persistence (offline)
 - Mutability
-- [Progressive Hydration](https://www.patterns.dev/posts/progressive-hydration) ([more](https://www.patterns.dev/posts))
 - Memoising / React DOM re-rendering/updating
   - Comparison/Reconciliation
 - (Skipped) React lifecycle
