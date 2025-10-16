@@ -1,6 +1,6 @@
 * 2010 [nvm](https://github.com/nvm-sh/nvm) (Shell) 🐌
 * 2014 [asdf](https://github.com/asdf-vm/asdf) (Go, Shell)
-* 2018 FNM (Rust)
+* 2018 [fnm](https://github.com/Schniz/fnm) (Rust)
   * install
     * `brew install fnm`
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
