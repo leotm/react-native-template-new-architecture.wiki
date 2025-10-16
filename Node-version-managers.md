@@ -11,7 +11,7 @@
     * revert shell config file (e.g. `.zshrc`)
     * `rm -rf $HOME/.local/state/fnm_multishells`
     * `rm -rf $HOME/.local/share/fnm`
-* 2019 Volta (Rust)
+* 2019 [volta](https://github.com/volta-cli/volta) (Rust)
   * install  
     * `brew install volta`
     * `volta setup`
