@@ -1,6 +1,6 @@
 * 2010 **npm** (JS) 👴
 * 2014 bower (JS)
-* 2016 **pnpm** (TS/JS) _yearly releases_
+* 2016 **[pnpm/pnpm](https://github.com/pnpm/pnpm)** (TS/JS) _yearly releases_
   * _does NOT run in a yarn project_
 * 2016 yarn (JS)
 * 2020 yarn2 (TS)
