@@ -46,6 +46,7 @@
   * `xcodebuild -version && lipo -archs $(which xcodebuild)`
   * `sudo xcode-select --switch /Applications/Xcode-beta.app`
   * `xcode-select --install` (CLI tools)
+    * `/Library/Developer/CommandLineTools/usr/bin/` including: git, compilers (clang/gcc), make, xcrun
   * `sudo xcodebuild -license accept`
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
