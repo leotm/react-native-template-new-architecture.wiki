@@ -35,7 +35,7 @@
 
 **Web3 super apps**: 2025 (Coin)Base.app
 
-**Infra**: 2019 **Infura**, 2025 **Teku**
+**Infra**: 2016 **Aragon** (DAOs), 2019 **Infura**, 2025 **Teku**
 
 e.g. 1 ETH to SOL
   - portalbridge.com[[w](https://messari.io/report/understanding-wormhole-a-comprehensive-overview)Connect], connect MM/Phantom, approve
