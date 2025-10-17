@@ -21,7 +21,7 @@
 
 **DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeSwap**, 2021 **Raydium** (SOL)
 
-**Wallets**: 2015 **Exodus**, 2016 **MetaMask**, 2017 **Trust** Wallet, 2017 ~~**Coinbase** Wallet~~, 2018 **WalletConnect**, 2019 **ZenGo**, 2019 **Rainbow**, 2019 **Phantom** (SOL), 2022 **Backpack**, 2024 Kraken Wallet, 2025 **Tuyo**, 2025 **Layer3** Wallet
+**Wallets**: 2015 **Exodus**, 2016 **MetaMask**, 2017 **Trust** (+creditCards), 2017 ~~**Coinbase**~~, 2018 **WalletConnect**, 2019 **ZenGo** (+creditCards), 2019 **Rainbow**, 2019 **Phantom** (SOL), 2022 **Backpack**, 2024 Kraken, 2025 **Tuyo**, 2025 **Layer3** Wallet
 
 **Wallets** (cold/hw): 2014 Trezor Model One, 2014 Ledger Nano, 2018 Tangem Wallet, 2018 SafePal
 
