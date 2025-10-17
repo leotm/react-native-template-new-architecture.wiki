@@ -58,6 +58,7 @@
 
 * night shift / (flux)
 * [vpn](https://docs.google.com/spreadsheets/d/1ijfqfLrJWLUVBfJZ_YalVpstWsjw-JGzkvMd6u2jqEk)
+* git
 * github
 * docker (requires macOS Rosetta 2 for Intel emu)
 * act
