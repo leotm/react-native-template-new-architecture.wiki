@@ -12,6 +12,8 @@
   - `brew install libyaml`
   - `frum install 3 --with-libyaml-dir=$(brew --prefix libyaml)` success
   - `gem install cocoapods` break
+  - 
+  - `gem install cocoapods` break
   - `frum uninstall 3`
   - `frum install 3 --with-libyaml-dir=$(brew --prefix libyaml) --with-openssl-dir=$(brew --prefix openssl)` success
   - `gem install cocoapods` success
