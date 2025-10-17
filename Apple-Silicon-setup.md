@@ -80,6 +80,10 @@
 
 ---
 
+# Backing up
+  - macOS > Time Machine
+  - Carbon Copy Cloner
+
 # Erasing
 
 - [What to do before you sell, give away, or trade in your Mac
