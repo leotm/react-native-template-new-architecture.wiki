@@ -14,4 +14,4 @@
   - `sudo gem install cocoapods` break
   - `frum uninstall 3`
   - `frum install 3 --with-libyaml-dir=$(brew --prefix libyaml) --with-openssl-dir=$(brew --prefix openssl)` success
-  - `sudo gem install cocoapods` ...
+  - `sudo gem install cocoapods` success
