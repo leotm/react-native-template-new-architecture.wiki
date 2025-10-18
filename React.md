@@ -45,7 +45,7 @@ React Native New Architecture (RN 0.76) ✨
 - use() context
 - components: [Suspense](https://react.dev/reference/react/Suspense), [Activity](https://react.dev/reference/react/Activity)
 - api: [startTransition](https://react.dev/reference/react/startTransition)
-- hooks: [useTransition](https://react.dev/reference/react/useTransition), [useDeferredValue](https://react.dev/reference/react/useDeferredValue)
+- hooks: [useTransition](https://react.dev/reference/react/useTransition), [useDeferredValue](https://react.dev/reference/react/useDeferredValue), [useEffectEvent](https://react.dev/reference/react/useEffectEvent)
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
