@@ -43,11 +43,9 @@ React Native New Architecture (RN 0.76) ✨
 - [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
 - Server Components
 - Server Actions
-- New hooks (useFormStatus, useActionState) mutate data
-- use() context
+- new hooks: useActionState, useFormStatus, useOptimistic, use, 
 - components: [Suspense](https://react.dev/reference/react/Suspense), [Activity](https://react.dev/reference/react/Activity)
-- api: [startTransition](https://react.dev/reference/react/startTransition)
-- hooks: [useTransition](https://react.dev/reference/react/useTransition), [useDeferredValue](https://react.dev/reference/react/useDeferredValue), [useEffectEvent](https://react.dev/reference/react/useEffectEvent)
+- api: [startTransition](https://react.dev/reference/react/startTransition), use, useEffectEvent
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
