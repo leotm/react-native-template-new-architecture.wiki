@@ -46,6 +46,7 @@ React Native New Architecture (RN 0.76) ✨
 - _[startTransition](https://react.dev/reference/react/startTransition) API_
 - _[useTransition](https://react.dev/reference/react/useTransition) hook_
 - _[useDeferredValue](https://react.dev/reference/react/useDeferredValue) hook_
+- ~~condition~~ [<Activity>](https://react.dev/reference/react/Activity)
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
