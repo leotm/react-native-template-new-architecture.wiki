@@ -22,11 +22,15 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 # React 18 (RN 0.69)
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
+  - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~
+  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~
+  - ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~
+  - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
+  - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
+  - ~~[useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)~~
+  - ~~[useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)~~
+  - 
 - Automatic batching
-- ~~[React.Suspense](https://reactjs.org/docs/react-api.html#reactsuspense) reference~~
-- ~~[React.startTransition](https://reactjs.org/docs/react-api.html#starttransition) reference~~
-- ~~[React.useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) reference~~
-- ~~[React.useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue) reference~~
 
 ---
 
