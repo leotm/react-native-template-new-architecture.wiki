@@ -44,7 +44,7 @@ React Native New Architecture (RN 0.76) ✨
 - New hooks (useFormStatus, useActionState) mutate data
 - use() context
 - components: [Suspense](https://react.dev/reference/react/Suspense), [Activity](https://react.dev/reference/react/Activity)
-- api: _[startTransition](https://react.dev/reference/react/startTransition)
+- api: [startTransition](https://react.dev/reference/react/startTransition)
 - hooks: [useTransition](https://react.dev/reference/react/useTransition), [useDeferredValue](https://react.dev/reference/react/useDeferredValue)
 
 # React Experimental 🧪
