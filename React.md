@@ -23,8 +23,6 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
 - Automatic batching
-- Transitions
-- Suspense (server)
 - ~~[React.Suspense](https://reactjs.org/docs/react-api.html#reactsuspense) reference~~
 - ~~[React.startTransition](https://reactjs.org/docs/react-api.html#starttransition) reference~~
 - ~~[React.useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) reference~~
