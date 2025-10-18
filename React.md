@@ -8,6 +8,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 - Error boundaries
 - Fragments
 - Portals
+- use{State,Effect,Context,Reducer,Ref,ImperativeHandle,LayoutEffect}
 
 # React 17 (RN 0.64)
 + ~~[React v17.0](https://legacy.reactjs.org/blog/2020/10/20/react-v17.html)~~
