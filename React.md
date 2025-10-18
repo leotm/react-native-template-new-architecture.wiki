@@ -44,7 +44,7 @@ React Native New Architecture (RN 0.76) ✨
 - Server Components
 - Server Actions
 - new hooks: useActionState, useFormStatus, useOptimistic, use, 
-- components: [Suspense](https://react.dev/reference/react/Suspense), [Activity](https://react.dev/reference/react/Activity)
+- new components: [Activity](https://react.dev/reference/react/Activity)
 - api: [startTransition](https://react.dev/reference/react/startTransition), use, useEffectEvent
 
 # React Experimental 🧪
