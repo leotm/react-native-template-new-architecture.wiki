@@ -33,8 +33,7 @@ React Native New Architecture (RN 0.76) ✨
 
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
-- [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1)
-  - [discussions](https://github.com/reactwg/react-compiler/discussions)
+- [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
 - Server Components
 - Server Actions
 - New hooks (useFormStatus, useActionState) mutate data
