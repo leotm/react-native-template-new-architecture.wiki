@@ -29,7 +29,6 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
   - ~~[useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)~~
   - ~~[useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)~~
-  - 
 - Automatic batching
 
 ---
