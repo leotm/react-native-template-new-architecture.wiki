@@ -20,7 +20,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 
 # React 18 (RN 0.69)
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
-- Concurrent rendering
+- Concurrent rendering (default)
 - Automatic batching
 - Transitions
 - Suspense (server)
