@@ -1,3 +1,7 @@
+https://reactnative.dev/docs/next/performance
+
+https://react.dev/reference/dev-tools/react-performance-tracks
+
 # Problems
 - no boot
 - slow tti
