@@ -33,7 +33,7 @@ React Native New Architecture (RN 0.76) ✨
 
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
-- React Compiler
+- [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1)
 - Server Components
 - Server Actions
 - New hooks (useFormStatus, useActionState) mutate data
@@ -42,9 +42,6 @@ React Native New Architecture (RN 0.76) ✨
 - _[startTransition](https://react.dev/reference/react/startTransition) API_
 - _[useTransition](https://react.dev/reference/react/useTransition) hook_
 - _[useDeferredValue](https://react.dev/reference/react/useDeferredValue) hook_
-
-# React RC 🚀
-- [React Compiler RC](https://react.dev/blog/2025/04/21/react-compiler-rc)
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
