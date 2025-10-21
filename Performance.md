@@ -23,9 +23,9 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - js
   - logic/render, caching, ScrollView, nested views
   - lib (anim/nav/etc), state man, react 19
-- rn (old/new) arch
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
+- rn (old/new) arch
 - renderer
   - fabric/skia
 - modules
