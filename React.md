@@ -4,12 +4,9 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 
 # React 16 (RN 0.50)
 + ~~[React v16.0](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)~~
-- Fiber
-- Error boundaries
-- Fragments
-- Portals
 - use{State,Effect,Context,Reducer,Callback,Memo,Ref,ImperativeHandle,LayoutEffect}
-- Suspense, StrictMode
+- Fragments, Suspense, StrictMode, Profiler, Portals, getDerivedStateFromError/componentDidCatch
+- Fiber
 
 # React 17 (RN 0.64)
 + ~~[React v17.0](https://legacy.reactjs.org/blog/2020/10/20/react-v17.html)~~
