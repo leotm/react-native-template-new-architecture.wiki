@@ -8,8 +8,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - crash
 - freeze/lock
 - hanging
-- slow response
-- slow rtt
+- slow response (ui/rtt)
 - stutter (fps)
 - error (un)handled
 - tearing (ui:fps/hz, data)
