@@ -6,7 +6,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - no boot
 - slow tti
 - crash
-- freeze
+- freeze/lock
 - hanging
 - slow response
 - slow rtt
