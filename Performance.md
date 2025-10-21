@@ -108,7 +108,7 @@ Release builds (perf)
 - 24Oct: React Native DevTools ([docs](https://reactnative-archive-august-2025.netlify.app/docs/0.76/react-native-devtools), [Issues and Feedback](https://github.com/react-native-community/discussions-and-proposals/discussions/819))
   - [@react-native/debugger-frontend](https://github.com/facebook/react-native/tree/main/packages/debugger-frontend) ([facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend))
     - [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware)
-  - [facebook/react-native/packages/react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
+  - [react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 
 <img width="836" height="313" alt="image" src="https://github.com/user-attachments/assets/8bececb8-a04a-4345-ad59-8e0a53d9d7d0" />
