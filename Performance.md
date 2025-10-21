@@ -105,7 +105,7 @@ Release builds (perf)
 - 23May: Expo dev menu
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
-- 24Oct: React Native DevTools
+- 24Oct: React Native DevTools ([Issues and Feedback](https://github.com/react-native-community/discussions-and-proposals/discussions/819))
   - [@react-native/debugger-frontend](https://github.com/facebook/react-native/tree/main/packages/debugger-frontend) ([facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend))
     - [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware)
   - [facebook/react-native/packages/react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
