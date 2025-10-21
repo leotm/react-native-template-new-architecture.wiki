@@ -14,7 +14,7 @@ _aka client/UI state_
   - Comparison/Reconciliation
 - (Skipped) React lifecycle
 - Code Structure
-- Project specs/size
+- Project size/spec
 
 # <s>this.setState (13)</s>
 
