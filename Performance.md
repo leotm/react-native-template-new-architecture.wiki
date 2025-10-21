@@ -25,7 +25,9 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - lib (reanimated/nav/etc), state man, react 19 (compiler/useSyncExternalStore/etc)
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
-- rn (old/new) arch
+- rn arch
+  - old 60ps
+  - new(jsi) 120fps
 - renderer
   - fabric/skia
 - modules
