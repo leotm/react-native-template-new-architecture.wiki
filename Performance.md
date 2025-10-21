@@ -12,7 +12,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - slow rtt
 - stutter (fps)
 - error (un)handled
-- tearing (fps/hz)
+- tearing (fps/hz, ui/data)
 - missing/wrong data
 - broken ui
 - high battery (cpu)
