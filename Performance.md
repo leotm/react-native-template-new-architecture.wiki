@@ -92,6 +92,7 @@ _Release build_
 
 # Libs
 
+reactotron
 - 15Mar: ~~Chrome DevTools (Remote JS Debugging)~~
 - 18Oct: [rnfirebase>perf](https://rnfirebase.io/perf/usage) 💵
 - 18Dec: [welldone-software/why-did-you-render](https://github.com/welldone-software/why-did-you-render)
@@ -106,7 +107,10 @@ _Release build_
 - 23May: Expo dev menu
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
-- 24Oct: [facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend)
+- 24Oct: React Native DevTools
+  - [@react-native/debugger-frontend](https://github.com/facebook/react-native/tree/main/packages/debugger-frontend) ([facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend))
+    - [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware)
+  - [facebook/react-native/packages/react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
