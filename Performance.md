@@ -22,7 +22,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 # Causes
 - js
   - logic/render, caching, ScrollView, nested views
-  - lib (anim/nav/etc), state man, react 19
+  - lib (anim/nav/etc), state man, react 19 (compiler/useSyncExternalStore/etc)
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
 - rn (old/new) arch
