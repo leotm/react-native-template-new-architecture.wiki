@@ -78,13 +78,11 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 
 # Tools
 
-- Debug menu > Perf Monitor
-- Hermes sampling profile
-- ~~Flipper~~ RN Debugger
-  - breakpoints
-  - Chrome profiler > React DevTools > Flame graph
+Dev mode (errors/warnings)
+- ~~Flipper~~ React Native DevTools
+  - Perf Monitor
 
-_Release build_
+Release builds (perf)
 
 - iOS: Xcode > Instruments
 - Android: Studio Profiler
@@ -112,5 +110,7 @@ _Release build_
     - [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware)
   - [facebook/react-native/packages/react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
+
+<img width="836" height="313" alt="image" src="https://github.com/user-attachments/assets/8bececb8-a04a-4345-ad59-8e0a53d9d7d0" />
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
