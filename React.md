@@ -45,7 +45,7 @@ React Native New Architecture (RN 0.76) ✨
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (inferred dep arrays)
   - can still `"use no memo"`
-- DevTools: perf tracks
+- DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
