@@ -26,6 +26,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
   - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking/interruptible)
     - `const [isPending, startTransition] = useTransition()`
     - `<button disabled={pending} onClick={() => { startTransition(async () => { await fetchData() }) }} >`
+    - wrap w ErrorBoundary>Suspense>Component as usual
   - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
     - `const todos = useSyncExternalStore(todosStore.subscribe, todosStore.getSnapshot)`
@@ -42,6 +43,7 @@ React Native New Architecture (RN 0.76) ✨
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - ~~useEffect+useState~~ use(fetchData), ~~useContext~~ use(Context)
+  - wrap w ErrorBoundary>Suspense>Component as usual
 - Actions: useActionState, useFormStatus, useOptimistic
 - Server Components
 - background [Activity](https://react.dev/reference/react/Activity)
