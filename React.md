@@ -41,7 +41,7 @@ React Native New Architecture (RN 0.76) ✨
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - ~~useEffect+useState+try/catch/finally~~ use(fetchData)+`<Suspense>`, ~~useContext~~ use(Context)
   - auto: loading (wrap w Suspense) / error catching (!res.ok throw Error('rip')) / data
-- Actions: useActionState, useFormStatus, useOptimistic, useEffectEvent
+- Actions: useActionState, useFormStatus, useOptimistic
 - Server Components
 - [Activity](https://react.dev/reference/react/Activity)
   - ~~`{isShowingSidebar && (<Sidebar />)}`~~
@@ -49,6 +49,7 @@ React Native New Architecture (RN 0.76) ✨
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (+inferred dep arrays)
   - can still `"use no memo"`
+- useEffectEvent
 - DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
 - eslint-plugin-react-hooks upg
 
