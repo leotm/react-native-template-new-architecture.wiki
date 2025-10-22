@@ -17,7 +17,7 @@
 
 **Fiat Bridges**: 2019 MoonPay
 
-**CEXs**: 2011 Kraken, 2012 **Coinbase**, 2016 **Crypto.com**, 2017 **Binance**
+**CEXs** (+hosted wallets): 2011 Kraken, 2012 **Coinbase**, 2016 **Crypto.com**, 2017 **Binance**
 
 **DEXs**: 2018 **Uniswap**, 2019 **1inch**, 2020 **Curve Finance**, 2020 **dYdX**, 2020 **PancakeSwap**, 2021 **Raydium** (SOL)
 
