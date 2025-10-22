@@ -21,10 +21,12 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
   - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~
-  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~
-  - ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~
+    - `<Suspense fallback={<Loading />}> <Component /> </Suspense>`
+  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~
+    - `const [isPending, startTransition] = useTransition()`
   - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
+    - `const todos = useSyncExternalStore(todosStore.subscribe, todosStore.getSnapshot)`
   - ~~[useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)~~
   - ~~[useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)~~
 - Auto batching
