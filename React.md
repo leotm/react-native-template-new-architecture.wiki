@@ -21,7 +21,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
   - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~
-    - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </Suspense> </ErrorBoundary>`
+    - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </...> </...>`
   - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking/interruptible)
     - `const [isPending, startTransition] = useTransition()`
     - `<button disabled={pending} onClick={() => { startTransition(async () => { await fetchData() }) }} >`
