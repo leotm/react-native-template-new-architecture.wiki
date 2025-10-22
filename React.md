@@ -47,7 +47,7 @@ React Native New Architecture (RN 0.76) ✨
   - ~~`{isShowingSidebar && (<Sidebar />)}`~~
   - `<Activity mode={isShowingSidebar ? "visible" : "hidden"}> <Sidebar /> </Activity>`
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
-  - auto useCallback/useMemo (inferred dep arrays)
+  - auto useCallback/useMemo (+inferred dep arrays)
   - can still `"use no memo"`
 - DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
 - eslint-plugin-react-hooks upg
