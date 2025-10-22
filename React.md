@@ -23,7 +23,8 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
   - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~
     - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </Suspense> </ErrorBoundary>`
   - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking/interruptible)
-    - `const [isPending, startTransition] = useTransition(cb)`
+    - `const [isPending, startTransition] = useTransition()`
+    - `<button disabled={pending} onClick={() => { startTransition(async () => { await asyncFn() }) }} >`
   - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
     - `const todos = useSyncExternalStore(todosStore.subscribe, todosStore.getSnapshot)`
