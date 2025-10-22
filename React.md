@@ -40,7 +40,7 @@ React Native New Architecture (RN 0.76) ✨
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - ~~useEffect+useState+try/catch/finally~~ use(fetchData)+`<Suspense>`, ~~useContext~~ use(Context)
-  - auto: loading (use Suspense) / error catching (!res.ok throw Error('rip')) / data
+  - auto: loading (wrap w Suspense) / error catching (!res.ok throw Error('rip')) / data
 - Actions: useActionState, useFormStatus, useOptimistic, useEffectEvent
 - Server Components
 - [Activity](https://react.dev/reference/react/Activity)
