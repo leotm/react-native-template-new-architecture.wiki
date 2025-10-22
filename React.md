@@ -5,8 +5,10 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 # React 16 (RN 0.50)
 + ~~[React v16.0](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)~~
 - use{State,Effect,Context,Reducer,Callback,Memo,Ref,ImperativeHandle,LayoutEffect}
-- Fragments, Suspense, StrictMode, Profiler, Portals, getDerivedStateFromError/componentDidCatch, ErrorBoundary, lazy
+- Fragment, Suspense, StrictMode, Profiler
+- Portals, ErrorBoundary(react-error-boundary), lazy
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
+- getDerivedStateFromError, componentDidCatch
 - ~~[Stack](https://legacy.reactjs.org/docs/implementation-notes.html)~~ [Fiber](https://legacy.reactjs.org/docs/codebase-overview.html#fiber-reconciler)  Reconciler
 
 # React 17 (RN 0.64)
