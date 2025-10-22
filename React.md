@@ -40,7 +40,7 @@ React Native New Architecture (RN 0.76) ✨
 - useActionState, useFormStatus, useOptimistic, use, useEffectEvent
 - Server Components/Actions
 - [Activity](https://react.dev/reference/react/Activity)
-- [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
+- ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
