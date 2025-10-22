@@ -43,7 +43,9 @@ React Native New Architecture (RN 0.76) ✨
   - auto: loading (use Suspense) / error catching (!res.ok throw Error('rip')) / data
 - Actions: useActionState, useFormStatus, useOptimistic, useEffectEvent
 - Server Components
-- ~~conditional rendering destruction~~ [Activity](https://react.dev/reference/react/Activity)
+- [Activity](https://react.dev/reference/react/Activity)
+  - ~~`{isShowingSidebar && (<Sidebar />)}`~~
+  - `<Activity mode={isShowingSidebar ? "visible" : "hidden"}> <Sidebar /> </Activity>`
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (inferred dep arrays)
   - can still `"use no memo"`
