@@ -27,7 +27,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
   - ~~[useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)~~
   - ~~[useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)~~
-- Automatic batching
+- Auto batching
 
 ---
 
@@ -45,6 +45,7 @@ React Native New Architecture (RN 0.76) ✨
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (inferred dep arrays)
   - can still `"use no memo"`
+- DevTools: perf tracks
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
