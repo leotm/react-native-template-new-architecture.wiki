@@ -43,7 +43,7 @@ React Native New Architecture (RN 0.76) ✨
   - auto: loading (wrap w Suspense) / error catching (!res.ok throw Error('rip')) / data
 - Actions: useActionState, useFormStatus, useOptimistic
 - Server Components
-- [Activity](https://react.dev/reference/react/Activity)
+- background [Activity](https://react.dev/reference/react/Activity)
   - ~~`{isShowingSidebar && (<Sidebar />)}`~~
   - `<Activity mode={isShowingSidebar ? "visible" : "hidden"}> <Sidebar /> </Activity>`
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
