@@ -39,13 +39,14 @@ React Native New Architecture (RN 0.76) ✨
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - ~~useEffect+useState+try/catch/finally~~ use(fetchData)+`<Suspense>`, ~~useContext~~ use(Context)
   - auto: loading (use Suspense) / error catching (!res.ok throw Error('rip')) / data
-- useActionState, useFormStatus, useOptimistic, useEffectEvent
-- Server Components/Actions
+- Actions: useActionState, useFormStatus, useOptimistic, useEffectEvent
+- Server Components
 - ~~conditional rendering destruction~~ [Activity](https://react.dev/reference/react/Activity)
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (inferred dep arrays)
   - can still `"use no memo"`
 - DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
+- eslint-plugin-react-hooks upg
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
