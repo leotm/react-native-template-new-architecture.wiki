@@ -39,7 +39,7 @@ React Native New Architecture (RN 0.76) ✨
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - useActionState, useFormStatus, useOptimistic, use, useEffectEvent
 - Server Components/Actions
-- [Activity](https://react.dev/reference/react/Activity)
+- ~~conditional rendering destruction~~ [Activity](https://react.dev/reference/react/Activity)
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
   - auto useCallback/useMemo (inferred dep arrays)
   - can still `"use no memo"`
