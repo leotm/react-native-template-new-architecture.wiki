@@ -41,7 +41,8 @@ React Native New Architecture (RN 0.76) ✨
 - Server Components/Actions
 - [Activity](https://react.dev/reference/react/Activity)
 - ~~React Forget~~ [React Compiler](https://react.dev/blog/2025/10/07/react-compiler-1) ([discussions](https://github.com/reactwg/react-compiler/discussions))
-  - `"use no memo"`
+  - auto useCallback/useMemo (inferred dep arrays)
+  - can still `"use no memo"`
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
