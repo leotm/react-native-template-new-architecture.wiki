@@ -8,7 +8,6 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 - Fragment, Suspense, StrictMode, Profiler
 - Portals, ErrorBoundary(react-error-boundary), lazy
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
-- getDerivedStateFromError, componentDidCatch
 - ~~[Stack](https://legacy.reactjs.org/docs/implementation-notes.html)~~ [Fiber](https://legacy.reactjs.org/docs/codebase-overview.html#fiber-reconciler)  Reconciler
 
 # React 17 (RN 0.64)
