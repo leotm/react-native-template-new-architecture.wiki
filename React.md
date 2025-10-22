@@ -24,7 +24,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 - Concurrent rendering (default)
   - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~ wait for children
     - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </...> </...>`
-  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking/interruptible by user)
+  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking update, old ui still visiable/interactive)
     - `const [isPending, startTransition] = useTransition()`
     - `<button disabled={pending} onClick={() => { startTransition(async () => { await fetchData() }) }} >`
     - wrap w ErrorBoundary>Suspense>Component as usual
