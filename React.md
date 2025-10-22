@@ -22,7 +22,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 - Concurrent rendering (default)
   - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~
     - `<Suspense fallback={<Loading />}> <Component /> </Suspense>`
-  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~
+  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (non-urgent/interruptible)
     - `const [isPending, startTransition] = useTransition()`
   - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
   - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
