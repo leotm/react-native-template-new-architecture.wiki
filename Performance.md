@@ -86,6 +86,7 @@ Dev mode (errors/warnings)
 Release builds (perf)
 
 - iOS: Xcode > Instruments
+  - `xcrun` ~~`instruments`~~ `xctrace`
 - Android: Studio Profiler
   - ~~Systrace~~ Perfetto
 
