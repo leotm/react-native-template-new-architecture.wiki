@@ -32,9 +32,10 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - modules
   - (turbo/nitro)modules
 - backend
-  - http (rest/gql)
-  - websockets (tcp)
-  - webrtc (p2p)
+  - http/rest
+  - gql
+  - sockets
+  - webrtc
 - starvation
   - 5% battery
   - power save mode
