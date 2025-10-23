@@ -6,6 +6,7 @@ see also:
 - [(Server)-State-query-clients](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
 - [Micro-Frontends](https://github.com/leotm/react-native-template-new-architecture/wiki/Micro-Frontends)
 - [React](https://github.com/leotm/react-native-template-new-architecture/wiki/React)
+- [GraphQL](https://github.com/leotm/react-native-template-new-architecture/wiki/GraphQL-(GQL))
 
 # Architecture
 
