@@ -31,11 +31,6 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - fabric/skia
 - modules
   - (turbo/nitro)modules
-- backend
-  - http/rest
-  - gql
-  - sockets
-  - webrtc
 - starvation
   - 5% power saver mode (cpu)
   - 99% used (disk)
@@ -47,6 +42,11 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - hogging
   - (dead/live)lock
   - race condition
+- backend
+  - http/rest
+  - gql
+  - sockets
+  - webrtc
 
 # Metrics
 - release
