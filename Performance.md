@@ -39,6 +39,8 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - 5% battery
   - power save mode
   - storage 99% used
+  - offline
+  - 3G
 - user agent
   - blue light filter
   - magnification
