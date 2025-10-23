@@ -15,8 +15,8 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - missing/wrong data
 - broken ui
 - high battery (cpu)
-- fat binary/bundle
 - high/leaky ram
+- fat binary/bundle
 
 # Causes
 - js
