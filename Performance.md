@@ -36,7 +36,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - websockets (tcp)
   - webrtc (p2p)
 - starvation
-  - low battery
+  - 5% battery
   - power save mode
 - user agent
   - blue light filter
