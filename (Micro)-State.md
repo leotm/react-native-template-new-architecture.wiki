@@ -2,6 +2,11 @@
 
 _aka client/UI state_
 
+see also:
+- [(Server)-State-query-clients](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
+- [Micro-Frontends](https://github.com/leotm/react-native-template-new-architecture/wiki/Micro-Frontends)
+- [React](https://github.com/leotm/react-native-template-new-architecture/wiki/React)
+
 # Architecture
 
 - Pub-sub
@@ -134,7 +139,7 @@ const DeepChild = () => {
 
 - Read-Update's
 - component UI state, render initial state/props and changes
-- use [Server State]( https://github.com/leotm/react-native-template-typescript/wiki/Server-State) lib instead for fetching/loading/error state or GraphQL client 
+- use a [Server State](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients) lib instead for fetching/loading/error state or GraphQL client or React 19 (ErrorBoundary>Suspense>Component, use(promise), useTransition())
 
 ```tsx
 const Counter = ({ initialCount }) => {
