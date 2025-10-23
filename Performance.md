@@ -38,7 +38,7 @@ https://react.dev/reference/dev-tools/react-performance-tracks
 - starvation
   - 5% battery
   - power save mode
-  - storage 99%
+  - storage 99% used
 - user agent
   - blue light filter
   - magnification
