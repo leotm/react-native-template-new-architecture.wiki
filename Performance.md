@@ -37,11 +37,9 @@ https://react.dev/reference/dev-tools/react-performance-tracks
   - sockets
   - webrtc
 - starvation
-  - 5% battery
-  - power save mode
-  - storage 99% used
-  - offline
-  - 3G
+  - 5% power saver mode (cpu)
+  - 99% used (disk)
+  - offline / 3G (network)
 - user agent
   - blue light filter
   - magnification
