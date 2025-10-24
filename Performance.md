@@ -67,7 +67,8 @@
 - battery
 - size
   - apk/ipa
-  - js/hbc bundle
+  - js bundle (txt)
+  - hbc (bin)
 - analytics
   - events (single, series)
   - users (data, groups)
