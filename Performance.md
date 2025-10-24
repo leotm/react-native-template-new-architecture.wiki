@@ -4,7 +4,7 @@
 - crash
 - freeze/lock
 - hanging
-- slow response (ui/rtt)
+- slow res (ui/rtt)
 - stutter (fps)
 - error (un)handled
 - tearing (ui:fps/hz, [data](https://github.com/reactwg/react-18/discussions/69))
