@@ -11,7 +11,7 @@
 - broken ui
 - high battery (cpu)
 - high/leaky ram
-- fat binary/bundle
+- fat bundle/app
 
 # Causes
 - js
