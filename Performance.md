@@ -8,7 +8,6 @@
 - stutter (fps)
 - error (un)handled
 - tearing (ui:fps/hz, [data](https://github.com/reactwg/react-18/discussions/69))
-- missing/wrong data
 - broken ui
 - high battery (cpu)
 - high/leaky ram
