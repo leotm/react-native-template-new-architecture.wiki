@@ -72,8 +72,8 @@
 - analytics
   - events (single, series)
   - users (data, groups)
-- [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
 - e2e screens/vids
+- [The only metric that matters to me](https://world.hey.com/jason/the-only-metric-that-matters-to-me-ada11073)
 
 # Tools
 
