@@ -1,7 +1,6 @@
 # Problems
 - no boot
 - slow (cold/warm/hot) start
-- slow tti
 - crash
 - freeze/lock
 - hanging
