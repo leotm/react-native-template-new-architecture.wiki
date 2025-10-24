@@ -1,7 +1,3 @@
-https://reactnative.dev/docs/next/performance
-
-https://react.dev/reference/dev-tools/react-performance-tracks
-
 # Problems
 - no boot
 - slow tti
@@ -116,5 +112,9 @@ Release builds (perf)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 
 <img width="836" height="313" alt="image" src="https://github.com/user-attachments/assets/8bececb8-a04a-4345-ad59-8e0a53d9d7d0" />
+
+https://reactnative.dev/docs/next/performance
+
+https://react.dev/reference/dev-tools/react-performance-tracks
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
