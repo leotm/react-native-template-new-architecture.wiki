@@ -6,6 +6,7 @@
 * **https://github.com/react-native-community/template**
 * **https://github.com/facebook/react-native/tree/main/packages/rn-tester**
   * https://github.com/facebook/react-native/blob/main/.github/actions/test-ios-rntester/action.yml
+* **https://github.com/react-native-community/docker-android**
 * ~~https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample~~
 * https://github.com/react-native-community/cli
 * _https://docs.expo.dev/workflow/expo-cli_
