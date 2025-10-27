@@ -14,7 +14,7 @@
 # Storybook (ts)
 
 * ~~https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native~~
-* https://github.com/storybookjs/react-native/tree/next/examples/expo-example
+* **https://github.com/storybookjs/react-native/tree/next/examples/expo-example**
 
 # Ignite (ejs, ts)
 
