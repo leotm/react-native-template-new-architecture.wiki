@@ -16,6 +16,15 @@
 * ~~https://github.com/storybookjs/react-native/tree/v5.3.27/examples/native~~
 * **https://github.com/storybookjs/react-native/tree/next/examples/expo-example**
 
+# Examples
+
+- **https://github.com/MetaMask/metamask-mobile**
+- https://github.com/rainbow-me/rainbow
+- https://github.com/artsy/eigen
+- https://github.com/Expensify/App
+- ~~https://github.com/zulip/zulip-mobile~~
+- ~~https://github.com/barthap/expo-mega-demo~~
+
 # Ignite (ejs, ts)
 
 - https://github.com/infinitered/ignite/tree/master/boilerplate
@@ -57,15 +66,6 @@ https://github.com/hyochan/dooboo-cli
 https://github.com/jhipster/generator-jhipster-react-native
 
 ---
-
-# Examples
-
-- **https://github.com/MetaMask/metamask-mobile**
-- https://github.com/rainbow-me/rainbow
-- https://github.com/artsy/eigen
-- https://github.com/Expensify/App
-- ~~https://github.com/zulip/zulip-mobile~~
-- ~~https://github.com/barthap/expo-mega-demo~~
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/ClojureScript-(cljs)#examples
 
