@@ -30,7 +30,7 @@ see also:
 # Redux (15)
 
 - top-down
-- global store obj
+- central store
 - predictable (restrictive) state mutations
 - [immutable](https://redux.js.org/faq/immutable-data) state (emit actions of pure fn reducers)
 - low boilerplate (RTK 18)
@@ -214,6 +214,7 @@ const DeepChild = (props) => {
 # Zustand (19)
 
 - top-down
+- multiple stores
 - store/update outside React
 - immutable state
 - Redux devtools
