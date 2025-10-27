@@ -1,4 +1,4 @@
-# Facebook (ts)
+# Meta (ts)
 
 * ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
