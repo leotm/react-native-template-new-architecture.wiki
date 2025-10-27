@@ -60,7 +60,7 @@ https://github.com/jhipster/generator-jhipster-react-native
 
 # Examples
 
-- https://github.com/MetaMask/metamask-mobile
+- **https://github.com/MetaMask/metamask-mobile**
 - https://github.com/rainbow-me/rainbow
 - https://github.com/artsy/eigen
 - https://github.com/Expensify/App
