@@ -3,7 +3,7 @@
 * ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
 * ~~https://github.com/react-native-community/react-native-template-typescript~~
-* https://github.com/react-native-community/template
+* **https://github.com/react-native-community/template**
 * https://github.com/facebook/react-native/tree/main/packages/rn-tester
   * https://github.com/facebook/react-native/blob/main/.github/actions/test-ios-rntester/action.yml
 * ~~https://github.com/facebook/flipper/tree/main/react-native/ReactNativeFlipperExample~~
