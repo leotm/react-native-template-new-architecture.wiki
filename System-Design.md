@@ -48,12 +48,6 @@ BE
 - RTK-Query ✔️ Redux compat/interop, needs extra config
 - Apollo Client ✔️ (GQL) or [other client](https://github.com/leotm/react-native-template-new-architecture/wiki/GraphQL-(GQL))
 
-BE structure
-- fetcher (axios)
-- types (or interfaces)
-- APIs/services
-- ...
-
 FE state
 - global if: themes, languages, ...
 - redux ✔️ redux-persist w RN AsyncStorage support, RTK-Query compat
