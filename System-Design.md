@@ -41,13 +41,8 @@ Components
 - assumed: design system
 - vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
-FE state
-- global if: themes, languages, ...
-- redux ✔️ redux-persist w RN AsyncStorage support, RTK-Query compat
-- zustand ✔️ zustand/middleware persist
-- [etc](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
-
-- CI/CD/envs/releasing
+- envs
+- releasing
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
 
