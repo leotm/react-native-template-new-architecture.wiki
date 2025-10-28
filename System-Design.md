@@ -24,8 +24,8 @@
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), r-persist, rn-mmkv+ / Zustand, react-query / (apollo/urql) / WebSocket/socket.io-client / react-native-webrtc+
 - rn-fast-image+ / expo-image+
-- rn-video+(rn-video-cache) / expo-video+
-- rn-fs+ / expo-file-system+
+- {rn,expo}-video(rn-video-cache)
+- {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
 - OpenAI Codex / Claude Code
