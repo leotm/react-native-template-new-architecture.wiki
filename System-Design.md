@@ -11,10 +11,10 @@
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - RN / Ignite / Nx / Expo
 - RN 0.82 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
-- Hermes V1 / Hermes / JSC / V8
-- New arch / old arch
+- Hermes V1 / Hermes / (JSC) / (V8)
+- New arch / (old arch)
 - Nitro / Turbo
-- Metro / Re.Pack
+- Metro / (Re.Pack)
 - @lavamoat/react-native-lockdown
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
