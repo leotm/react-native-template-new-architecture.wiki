@@ -24,7 +24,7 @@
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), r-persist, rn-mmkv+ / Zustand, react-query / (apollo/urql) / WebSocket/socket.io-client / react-native-webrtc+
 - rn-fast-image+ / expo-image+
-- {rn,expo}-video(rn-video-cache)
+- {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
