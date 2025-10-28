@@ -46,6 +46,8 @@ Components
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
 
+https://react-native-community.github.io/nightly-tests
+
 - May18 buy Crypto on Revolut
 - 2019 Fantastec minting NFTs
 - Dec20 OpenSea (ETH) anyone mint for free
