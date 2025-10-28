@@ -23,10 +23,10 @@
 - ScrollView / FlatList / FlashList
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), r-persist, rn-mmkv+ / Zustand, react-query / (apollo/urql) / WebSocket/socket.io-client / react-native-webrtc+
-- react-native-fast-image+ / expo-image+
-- react-native-video+(react-native-video-cache) / expo-video+
-- react-native-fs+ / expo-file-system+
-- react-native-vision-camera+
+- rn-fast-image+ / expo-image+
+- rn-video+(rn-video-cache) / expo-video+
+- rn-fs+ / expo-file-system+
+- rn-vision-camera+
 - langchain / callstackincubator/ai+
 - OpenAI Codex / Claude Code
 - decision records
