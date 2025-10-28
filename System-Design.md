@@ -41,13 +41,6 @@ Components
 - assumed: design system
 - vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
-BE
-- all below w Cache Persistence
-- React Query ✔️ experimental, Offline Mutation Support
-- SWR ❌ Offline Caching no official support
-- RTK-Query ✔️ Redux compat/interop, needs extra config
-- Apollo Client ✔️ (GQL) or [other client](https://github.com/leotm/react-native-template-new-architecture/wiki/GraphQL-(GQL))
-
 FE state
 - global if: themes, languages, ...
 - redux ✔️ redux-persist w RN AsyncStorage support, RTK-Query compat
