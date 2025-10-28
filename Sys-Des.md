@@ -1,13 +1,27 @@
-### plan
-- (Qs)
-- priorities (fn, non-fn)
+- OSS
+- (non)functional requirements
+- no. users, team
+- perf tradeoffs, data extremities
+- [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
+  - Android / iOS
+  - macOS / Windows / visionOS
+  - tvOS / Web / (Skia)
+  - Android TV / horizonOS / VegaOS
+- RN / Ignite / Nx / Expo
+- RN 0.82 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
+- Hermes V1 / Hermes / JSC / V8
+- New arch / old arch
+- Nitro / Turbo
+- @lavamoat/allow-scripts
+- Yarn 4 / pnpm / bun
+- Metro / Re.Pack
+- @lavamoat/react-native-lockdown
+- StrictMode > Profiler > App
+- Storybook / Cosmos / Design Mode
+- @react-navigation/native-stack+(static/dynamic) / reanimated(worklets)+ / screens+ / safe-area-context
+- gesture-handler+ / pager-view+ / edge-to-edge
 
-### deep dives / tradeoffs
-
-- _limits: internet, battery, memory, etc_
-- _considerations: new arch, no. users, team, etc_
-
-_extremities: huge list perf_
+...
 
 UI
 - components
