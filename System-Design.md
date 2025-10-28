@@ -1,4 +1,4 @@
-- OSS
+- OSS / priv
 - (non)functional requirements
 - users, team
 - perf tradeoffs, data extremities
