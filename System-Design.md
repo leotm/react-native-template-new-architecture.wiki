@@ -7,48 +7,34 @@
   - macOS / Windows / visionOS
   - tvOS / Web / (Skia)
   - Android TV / horizonOS / VegaOS
+- @lavamoat/allow-scripts
+- Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - RN / Ignite / Nx / Expo
 - RN 0.82 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
 - Hermes V1 / Hermes / JSC / V8
 - New arch / old arch
 - Nitro / Turbo
-- @lavamoat/allow-scripts
-- Yarn 4 / pnpm / bun
 - Metro / Re.Pack
 - @lavamoat/react-native-lockdown
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
-- @react-navigation/native-stack+(static/dynamic) / reanimated(worklets)+ / screens+ / safe-area-context
-- gesture-handler+ / pager-view+ / edge-to-edge
-
-[FE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
-
-[BE state](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
-
-[offline caching](https://github.com/leotm/react-native-template-new-architecture/wiki/DBs-(caching,-offline-storage))
-
-Testing (7)
-
-CI/CD
-
-Extras
-
----
-
-**Priorities**
-
-RN
-- hermes
-- new arch
-
-Other
-- yarn workspaces
-- TS, ESLint
+- @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
+  - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge
+- ScrollView / FlatList / FlashList
+- fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
+- RTK(Query), r-persist, rn-mmkv+ / Zustand, react-query / (apollo/urql) / WebSocket/socket.io-client / react-native-webrtc+
+- react-native-fast-image+ / expo-image+
+- react-native-video+(react-native-video-cache) / expo-video+
+- react-native-fs+ / expo-file-system+
+- react-native-vision-camera+
+- langchain / callstackincubator/ai+
+- OpenAI Codex / Claude Code
+- decision records
 
 React Navigation
 - public/private stack
 - bottom tabs
-- consider deep links
+- deep links
 - or [other lib](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
 Components
@@ -74,22 +60,9 @@ FE state
 - zustand ✔️ zustand/middleware persist
 - [etc](https://github.com/leotm/react-native-template-new-architecture/wiki/(Micro)-State)
 
-Offline plan
-- BE/FE support
-
-Payment
-- ...
-
----
-
 - CI/CD/envs/releasing
-- [testing](https://github.com/leotm/react-native-template-new-architecture/wiki/Testing)
-
----
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
-
----
 
 - May18 buy Crypto on Revolut
 - 2019 Fantastec minting NFTs
