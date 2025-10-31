@@ -19,7 +19,7 @@
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
 - @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
-  - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge
+  - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-react-native+
 - ScrollView / FlatList / FlashList
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), rn-persist, rn-mmkv+ / Zustand, react-query / apollo/urql / WebSocket/socket.io-client / react-native-webrtc+
