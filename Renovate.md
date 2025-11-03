@@ -10,6 +10,25 @@
 - https://docs.renovatebot.com/presets-default
   - https://docs.renovatebot.com/configuration-options
 
+renovate.json5
+
+```shell
+npx json5 renovate.json5 >/dev/null 2>&1 && echo "✓ renovate.json5 syntax is valid" || echo "✗ renovate.json5 has syntax errors"
+```
+
+```shell
+docker run --rm \
+  -v "$(pwd):/mnt/renovate" \
+  -e RENOVATE_TOKEN=TOKEN \
+  -e RENOVATE_CONFIG_FILE=/mnt/renovate/renovate.json5 \
+  renovate/renovate:latest \
+  --base-dir=/mnt/renovate \
+  --autodiscover=false \
+  --print-config=true \
+  --dry-run=true \
+  leotm/react-native-template-new-architecture
+```
+
 # Dashboard
 
 <s>https://app.renovatebot.com/dashboard#github/leotm/react-native-template-typescript</s>
