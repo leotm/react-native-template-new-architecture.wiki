@@ -13,7 +13,7 @@
 renovate.json5
 
 ```shell
-npx json5 renovate.json5 >/dev/null 2>&1 && echo "✓ renovate.json5 syntax is valid" || echo "✗ renovate.json5 has syntax errors"
+npx json5 renovate.json5 >/dev/null 2>&1 && echo "✓ file is valid json5" || echo "✗ file has invalid json5 syntax"
 ```
 
 ```shell
