@@ -18,7 +18,7 @@ npx json5 renovate.json5 >/dev/null 2>&1 && echo "✓ file is valid json5" || ec
 
 ```shell
 # https://github.com/settings/tokens
-# Generate new token (classic), repo scope access only
+# Generate new token (classic), repo scope access only, expiration asap
 docker run --rm \
   -v "$(pwd):/mnt/renovate" \
   -e RENOVATE_TOKEN=TOKEN \
