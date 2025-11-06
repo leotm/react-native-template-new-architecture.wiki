@@ -2,11 +2,15 @@
 
 ---
 
-[Fresh Apple Silicon](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple-Silicon-setup)
+[**Fresh Apple Silicon**](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple-Silicon-setup)
 
 ---
 
 > The most important decision you make is to be in a good mood
+
+> Money cannot buy fulfilment
+
+> Logic will get you from A to Z; imagination will take you everywhere
 
 _Curation and history of cross-platform architecture/feature/dependency decisions, paving the way for tomorrow_ 🛣️
 
@@ -16,7 +20,7 @@ _Curation and history of cross-platform architecture/feature/dependency decision
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
 
-> Don't let perfect be the enemy of good
+> Do not let perfect be the enemy of good
 
 [![beginning](https://miro.medium.com/max/670/1*HFX5wVwGw5qYdsGunQNiVg.jpeg)](https://www.youtube.com/watch?v=uE-1RPDqJAY)
 
@@ -36,11 +40,19 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 ![EduHGojX0AEMxkn](https://user-images.githubusercontent.com/1881059/159165401-688cfff3-0afa-4963-a958-927f05ca8790.png)
 
-> It does not matter how slowly you go so long as you do not stop
+> A lack of transparency results in distrust and a deep sense of insecurity
+
+> It is the mark of an educated mind to be able to entertain a thought without accepting it
 
 > I only succeed when I help other people succeed. If I’m the only one to succeed, then I’m a failure
 
 > My most potent secret to productivity, satisfaction, and wellbeing: I sleep nine hours or more every night
+
+> The amount of energy necessary to refute bullshit is an order of magnitude bigger than to produce it
+
+> It does not matter how slowly you go so long as you do not stop
+
+> I am the wisest man alive, for I know one thing, and that is that I know nothing
 
 ---
 
