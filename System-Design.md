@@ -48,8 +48,8 @@ Components
 - assumed: design system
 - vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
-- envs
-- releasing
++ envs
++ releasing
 
 https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
 
