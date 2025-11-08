@@ -29,6 +29,7 @@
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
 - rn-vision-camera+
+- @react-native-firebase / OneSignal, invertase/notifee / wix/rn-notifications
 - Linking / Branch.io / AppsFlyer
 - langchain / callstackincubator/ai+
 - sentry-rn
