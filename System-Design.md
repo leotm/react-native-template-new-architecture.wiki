@@ -30,8 +30,9 @@
 - {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
-- sentry-rn
+- sentry-in
 - oblador/rn-perf / reassure / shopify/rn-perf
+- jest, maestro / detox / appium, react-native-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
 - OpenAI Codex / Claude Code
 - decision records
