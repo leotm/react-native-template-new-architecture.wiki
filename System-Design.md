@@ -1,5 +1,5 @@
-- OSS / priv
 - (non)functional requirements
+- OSS / priv
 - users, team
 - perf tradeoffs, data extremities
 - [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
