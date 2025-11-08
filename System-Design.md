@@ -29,6 +29,8 @@
 - {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
+- sentry-rn
+- oblador/rn-perf / reassure / shopify/rn-perf
 - renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
 - OpenAI Codex / Claude Code
 - decision records
