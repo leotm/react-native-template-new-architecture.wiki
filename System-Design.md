@@ -7,7 +7,7 @@
   - macOS / Windows / visionOS
   - tvOS / Web / (Skia)
   - Android TV / horizonOS / VegaOS
-- @lavamoat/allow-scripts(+can-i-ignore-scripts+bins)
+- @lavamoat/allow-scripts(+can-i-ignore-scripts,+bins)
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - RN / Ignite / Nx / Expo
 - RN 0.82 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
