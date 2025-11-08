@@ -29,8 +29,7 @@
 - {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
-- renovate / dependabot
-- ~~depcheck~~ / knip
+- renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
 - OpenAI Codex / Claude Code
 - decision records
 
