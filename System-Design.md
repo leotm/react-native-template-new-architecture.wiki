@@ -22,7 +22,8 @@
   - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-rn+
 - ScrollView / FlatList / FlashList
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
-- RTK(Query), rn-persist, rn-mmkv+ / Zustand, react-query / apollo/urql / WebSocket/socket.io-client/(gRPC) / rn-webRTCd+
+- RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo/urql
+- WebSocket/socket.io-client/(gRPC) / rn-webRTCd+
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
