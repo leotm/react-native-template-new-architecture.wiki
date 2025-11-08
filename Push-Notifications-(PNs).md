@@ -52,3 +52,6 @@
 > all native iOS notifications features supported
 
 https://github.com/wix/react-native-notifications
+
+# expo-notifications
+
