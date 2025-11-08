@@ -26,7 +26,7 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 
 [Example](https://github.com/react-navigation/react-navigation/tree/main/example)
 
-# [React Router Native](https://github.com/remix-run/react-router/tree/main/packages/react-router-native)
+# [~~React Router Native~~](https://github.com/remix-run/react-router/tree/main/packages/react-router-native)
 
 > Declarative routing for React
 
