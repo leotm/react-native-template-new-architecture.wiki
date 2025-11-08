@@ -6,3 +6,9 @@
 # RN Haptic Feedback
 
 https://github.com/junina-de/react-native-haptic-feedback
+
+# RN Nitro Haptics
+
+https://github.com/oblador/react-native-nitro-haptics
+
+> Low Latency Haptic Feedback with Worklet Support for React Native
