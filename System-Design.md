@@ -29,8 +29,9 @@
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
 - rn-vision-camera+
+- Linking / Branch.io / AppsFlyer
 - langchain / callstackincubator/ai+
-- sentry-in
+- sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
 - GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
