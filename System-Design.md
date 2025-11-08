@@ -28,6 +28,8 @@
 - {rn,expo}-fs+
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
+- renovate / dependabot
+- ~~depcheck~~ / knip
 - OpenAI Codex / Claude Code
 - decision records
 
