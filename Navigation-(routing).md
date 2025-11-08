@@ -30,8 +30,6 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 
 > Declarative routing for React
 
-[Quick Start](https://v5.reactrouter.com/native/guides/quick-start)
-
 # [Navigation](https://github.com/grahammendick/navigation)
 
 > Scene-Based Navigation for React and React Native
