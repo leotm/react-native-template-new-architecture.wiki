@@ -32,7 +32,7 @@
 - langchain / callstackincubator/ai+
 - sentry-in
 - oblador/rn-perf / reassure / shopify/rn-perf
-- GHA, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
+- GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - OpenAI Codex / Claude Code
