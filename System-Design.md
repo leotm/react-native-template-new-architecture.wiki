@@ -14,7 +14,7 @@
 - Hermes V1 / Hermes / (JSC) / (V8)
 - New arch / (old arch)
 - Nitro / Turbo
-- Metro / (Re.Pack)
+- Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
 - @lavamoat/react-native-lockdown
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
