@@ -30,6 +30,10 @@ _[react-native-navigation (Wix)](https://github.com/wix/react-native-navigation)
 
 > Declarative routing for React
 
+> The team mentioned on Discord that react-router-native is going to be removed and not supported anymore. The community never used RR on native and went with other routes that leverage native routes, so the team will focus on the web only.
+> 
+> With RSC coming to RN that may be a solution for data loading in RN apps.
+
 # [Navigation](https://github.com/grahammendick/navigation)
 
 > Scene-Based Navigation for React and React Native
