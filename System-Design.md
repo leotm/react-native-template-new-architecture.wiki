@@ -37,7 +37,7 @@
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
 - GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
-- renovate / dependabot, ~~depcheck~~ / knip, @lavamoat/git-safe-dependencies
+- renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - OpenAI Codex / Claude Code
 - decision records
