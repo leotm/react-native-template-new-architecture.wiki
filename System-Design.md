@@ -39,7 +39,7 @@
 - GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
-- GitHub Copilot / OpenAI Codex / Claude Code
+- GitHub Copilot / OpenAI Codex / Claude Code / Cursor / Windsurf
 - decision records
 
 React Navigation
