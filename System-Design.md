@@ -30,6 +30,7 @@
 - {rn,expo}-fs+
 - rn-vision-camera+
 - @react-native-firebase / OneSignal, invertase/notifee / wix/rn-notifications
+- @stripe/stripe-react-native+ / react-native-iap+
 - Linking / Branch.io / AppsFlyer
 - langchain / callstackincubator/ai+
 - sentry-rn
