@@ -28,10 +28,11 @@
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
-- rn-vision-camera+
+- ~~react-native-i18n~~ / react-i18next / react-native-localize / expo-localization
 - @react-native-firebase / OneSignal, invertase/notifee / wix/rn-notifications
 - @stripe/stripe-react-native+ / react-native-iap+
 - Linking / Branch.io / AppsFlyer
+- rn-vision-camera+
 - langchain / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
