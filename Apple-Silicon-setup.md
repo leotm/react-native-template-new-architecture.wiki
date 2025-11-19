@@ -56,7 +56,7 @@
   * `xcodebuild -runFirstLaunch`
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
-* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per OS
+* [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per Target OS 
 
 ###### +
 
