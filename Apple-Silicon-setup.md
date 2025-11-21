@@ -62,8 +62,7 @@
 
 * night shift / (flux)
 * [vpn](https://docs.google.com/spreadsheets/d/1ijfqfLrJWLUVBfJZ_YalVpstWsjw-JGzkvMd6u2jqEk)
-* git
-* github
+* git, github, gh
 * docker (requires macOS Rosetta 2 for Intel emu)
 * act
   * `act --container-architecture linux/amd64 -l`
