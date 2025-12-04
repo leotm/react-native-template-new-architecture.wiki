@@ -15,7 +15,7 @@
 - New arch / (old arch)
 - Nitro / Turbo
 - Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
-- @lavamoat/react-native-lockdown
+- @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
 - @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
@@ -28,15 +28,15 @@
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
-- ~~react-native-i18n~~ / react-i18next / react-native-localize / expo-localization
-- @react-native-firebase / OneSignal, invertase/notifee / wix/rn-notifications
-- @stripe/stripe-react-native+ / react-native-iap+
+- ~~rn-i18n~~ / react-i18next / rn-localize / expo-localization
+- @rn-firebase / OneSignal, invertase/notifee / wix/rn-notifications
+- @stripe/stripe-rn+ / rn-iap+
 - Linking / Branch.io / AppsFlyer
 - rn-vision-camera+
 - langchain / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
-- GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, react-native-owl / loki
+- GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor / Windsurf
