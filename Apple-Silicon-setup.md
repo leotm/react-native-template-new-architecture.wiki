@@ -57,6 +57,7 @@
     * _2025-12-04 11:12:50.746 simctl[96714:1357866] CoreSimulator detected version change.  Framework version (1051.17.7) does not match existing job version (1051.9.4).  Attempting to remove the stale service in order to add the expected version._
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
+    * _iOS 26.2 Simulator (23C52) (arm64): 8.39 GB_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per Target OS 
 
 ###### +
