@@ -53,7 +53,7 @@
     * `/Library/Developer/CommandLineTools/usr/bin/` e.g. git, clang, gcc, make, xcrun
     * `/usr/bin/` lightweight shims calling `xcrun`
   * `sudo xcodebuild -license accept`
-  * `xcodebuild -runFirstLaunch`
+  * `xcodebuild -runFirstLaunch` (then e.g. user biometric auth)
   * `xcodebuild -downloadPlatform iOS`
     * _iOS 26.1 Simulator (23B5059e) (arm64): 8.72 GB_
 * [Setting up the development environment](https://reactnative.dev/docs/next/set-up-your-environment) @next ⚠️🔥 per Target OS 
