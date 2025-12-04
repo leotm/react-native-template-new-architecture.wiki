@@ -71,6 +71,7 @@
   * `act --container-architecture linux/amd64 -P ubuntu-latest=catthehacker/ubuntu:js-latest -j test`
 * visual-studio-code@insiders ⚠️🔥
   * `git config --global core.editor "code-insiders --wait"`
+  * [_iteration plan_](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+label%3Aiteration-plan+)
 
 ###### ++
 
