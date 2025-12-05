@@ -5,7 +5,8 @@
     * `Installing CocoaPods dependencies` broken, works separately after
   * `npx react-native@0.72.17 init RN07217 --version 0.72.17` broken
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
-  * `npx @react-native-community/cli@0.74.7 init RN0747 --version 0.74.7` [docs](https://reactnative-archive-august-2025.netlify.app/docs/0.74/getting-started-without-a-framework#optional-using-a-specific-version-or-template)
+  * ~~`npx @react-native-community/cli@0.74.7 init RN0747 --version 0.74.7`~~ [docs](https://reactnative-archive-august-2025.netlify.app/docs/0.74/getting-started-without-a-framework#optional-using-a-specific-version-or-template)
+  * `npx @react-native-community/cli init RN0747 --version 0.74.7`
 * ~~https://github.com/react-native-community/react-native-template-typescript~~
 * **https://github.com/react-native-community/template**
   * https://github.com/react-native-community/cli
