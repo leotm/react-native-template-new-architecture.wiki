@@ -2,6 +2,7 @@
 
 * ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
   * `npx react-native@0.71.19 init RN07119 --version 0.71.19` [docs](https://reactnative-archive-august-2023.netlify.app/docs/0.71/environment-setup?guide=native&platform=android#optional-using-a-specific-version-or-template)
+    * `Installing CocoaPods dependencies` broken, works separately after
   * `npx react-native@0.72.17 init RN07217 --version 0.72.17` broken
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
   * `npx @react-native-community/cli@0.74.7 init RN0747 --version 0.74.7` [docs](https://reactnative-archive-august-2025.netlify.app/docs/0.74/getting-started-without-a-framework#optional-using-a-specific-version-or-template)
