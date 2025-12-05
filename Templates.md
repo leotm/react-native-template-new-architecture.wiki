@@ -1,7 +1,7 @@
 # Meta (ts)
 
 * ~~https://github.com/facebook/react-native/tree/v0.71.19/template~~
-  * `npx react-native@0.71.19 init RN07119 --version 0.71.19`
+  * `npx react-native@0.71.19 init RN07119 --version 0.71.19` [docs](https://reactnative-archive-august-2023.netlify.app/docs/0.71/environment-setup?guide=native&platform=ios#optional-using-a-specific-version-or-template)
 * ~~https://github.com/facebook/react-native/tree/v0.74.7/packages/react-native/template~~
 * ~~https://github.com/react-native-community/react-native-template-typescript~~
 * **https://github.com/react-native-community/template**
