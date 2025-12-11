@@ -133,6 +133,11 @@ sfltool dumpbtm # SharedFileList BackgroundTaskManagement
 
 # /Library/Launch{Daemons,Agents}
 # /System/Library/Launch{Daemons,Agents}
+
+> launchctl list
+PID	Status	Label
+-	0	com.apple.SafariHistoryServiceAgent
+-       etc     ...
 ```
 
 `npx clear-npx-cache` [nb](https://github.com/npm/cli/issues/4108#issuecomment-1003217893)
