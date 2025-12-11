@@ -77,5 +77,5 @@ GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
 
 # i.e. same but 2 diff files:
 # If Bash is invoked with the name sh, it tries to mimic the startup behavior of historical versions of sh as closely as possible, while conforming to the POSIX standard as well.
-https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html#Invoked-with-name-sh
+# https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html#Invoked-with-name-sh
 ```
