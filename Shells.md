@@ -67,13 +67,15 @@ GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
 > ls -i /bin/sh /bin/bash
 1152921500312554102 /bin/bash	1152921500312554156 /bin/sh
 
-> file -h /bin/sh
-/bin/sh: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
+file -h /bin/sh /bin/bash
+/bin/sh:   Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
 /bin/sh (for architecture x86_64):	Mach-O 64-bit executable x86_64
 /bin/sh (for architecture arm64e):	Mach-O 64-bit executable arm64e
-
-> file -h /bin/bash
 /bin/bash: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
 /bin/bash (for architecture x86_64):	Mach-O 64-bit executable x86_64
 /bin/bash (for architecture arm64e):	Mach-O 64-bit executable arm64e
+
+# i.e. same but 2 diff files:
+# If Bash is invoked with the name sh, it tries to mimic the startup behavior of historical versions of sh as closely as possible, while conforming to the POSIX standard as well.
+https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html#Invoked-with-name-sh
 ```
