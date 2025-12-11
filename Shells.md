@@ -5,7 +5,7 @@
 * 1975 PWB (aka Mashey) shell
 * 1978 C shell (C)
   * .login, .cshrc
-* 1979 **Bourne** shell (C, macros like ALGOL 68)
+* 1979 **Bourne** `sh`ell (C, macros like ALGOL 68)
   * .profile
 * 1980 COMMAND.COM (x86 assembly)
 * 1981 TENEX C shell (C)
