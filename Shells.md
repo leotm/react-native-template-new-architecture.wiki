@@ -67,7 +67,7 @@ GNU bash, version 3.2.57(1)-release-(arm64-apple-darwin25)
 > ls -i /bin/sh /bin/bash
 1152921500312554102 /bin/bash	1152921500312554156 /bin/sh
 
-file -h /bin/sh /bin/bash
+> file -h /bin/sh /bin/bash
 /bin/sh:   Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e:Mach-O 64-bit executable arm64e]
 /bin/sh (for architecture x86_64):	Mach-O 64-bit executable x86_64
 /bin/sh (for architecture arm64e):	Mach-O 64-bit executable arm64e
