@@ -128,8 +128,7 @@ ls -l /usr/bin /bin /usr/sbin /sbin /usr/libexec
 ```
 
 ```shell
-# User login items
-sfltool dumpbtm # SharedFileList BackgroundTaskManagement
+sfltool dumpbtm # SharedFileList BackgroundTaskManagement i.e. user login items
 
 # /Library/Launch{Daemons,Agents}
 # /System/Library/Launch{Daemons,Agents}
