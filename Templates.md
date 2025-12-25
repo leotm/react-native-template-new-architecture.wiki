@@ -62,6 +62,10 @@ https://github.com/thecodingmachine/react-native-boilerplate
 
 https://github.com/nandorojo/solito
 
+# Create Expo Stack CLI
+
+https://github.com/roninoss/create-expo-stack
+
 # dooboo-cli (ts, js)
 
 https://github.com/hyochan/dooboo-cli
