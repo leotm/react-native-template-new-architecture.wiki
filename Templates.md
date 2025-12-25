@@ -62,7 +62,7 @@ https://github.com/thecodingmachine/react-native-boilerplate
 
 https://github.com/nandorojo/solito
 
-# Create Expo Stack CLI
+# Create Expo Stack
 
 https://github.com/roninoss/create-expo-stack
 
