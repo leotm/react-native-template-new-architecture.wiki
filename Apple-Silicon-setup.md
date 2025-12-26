@@ -42,6 +42,7 @@
 * choose your java manager e.g. jenv
   * `jenv add /Library/Java/JavaVirtualMachines/zulu-25.jdk/Contents/Home`
   * `jenv versions`
+  * `jenv local 25`
 * choose your [AI CLI agent](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 * android-studio-preview@canary ⚠️🔥
   * _android-studio-2025.1.4.4-mac_arm.dmg (1.43GB)_
