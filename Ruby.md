@@ -17,3 +17,4 @@
   - `frum uninstall 3`
   - `frum install 3 --with-libyaml-dir=$(brew --prefix libyaml) --with-openssl-dir=$(brew --prefix openssl)` success
   - `gem install cocoapods` success
+  - but now use `bundle install && bundle exec pod install` instead
