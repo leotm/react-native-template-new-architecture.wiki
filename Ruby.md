@@ -9,7 +9,7 @@
 - 2019 [frum](https://github.com/TaKO8Ki/frum) (Rust) ⚡ _updated 4 years ago_
   - native pre-compiled executable
   - `frum install 3` break
-  - `brew install libyaml`
+  - `brew install libyaml` (and openssl?)
   - `frum install 3 --with-libyaml-dir=$(brew --prefix libyaml)` success
   - `gem install cocoapods` break
   - `sudo chown -R $USER:$GROUP ~/.frum`
