@@ -15,7 +15,7 @@
 -   [2025oct] React Native horizonOS: Meta Horizon OS
 -   [2025oct] React Native Vega OS: React Native-powered Linux OS
 
-# +
+# Native APIs
 
 ### React Native iOS [2015mar]
 *   **iOS SDK and UIKit**: RN iOS interacts w native UIKit components for rendering the UI for native look/feel
