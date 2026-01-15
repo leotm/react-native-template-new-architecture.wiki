@@ -12,9 +12,8 @@
 - lib ecosystem synergy
 - customisation / extendibility
 - devX?
-  - docs (quality)
-  - replies: issues / discussions
-  - example/template? last updated / RN ver
+  - docs: quality? issues? discussions?
+  - up-to-date example?
 - sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / businesses
 
 # Resolutions
