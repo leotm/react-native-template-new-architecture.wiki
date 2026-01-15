@@ -41,6 +41,6 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 - strict 1 to 1
 - hidden from `package.json`
 
-# Visualise a lib
+# Visualise dependencies
 
 https://npm.anvaka.com
