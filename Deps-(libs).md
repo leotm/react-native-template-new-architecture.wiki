@@ -40,6 +40,7 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 
 - strict 1 to 1
 - hidden from `package.json`
+- lost if you delete/regen lockfile
 
 # Visualise dependencies
 
