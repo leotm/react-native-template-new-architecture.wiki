@@ -51,5 +51,3 @@ TODO: envs, releasing, fastlane,
 [UI Components](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
 [Which lib?](https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which)
-
-https://react-native-community.github.io/nightly-tests
