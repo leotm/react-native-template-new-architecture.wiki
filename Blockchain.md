@@ -7,7 +7,7 @@
 
 + [[EU] Blockchain and the General Data Protection Regulation](https://www.europarl.europa.eu/RegData/etudes/STUD/2019/634445/EPRS_STU(2019)634445_EN.pdf)
 
-[History of Crypto](https://history.harrydenley.com/timeline/200810)
+[**History of Crypto**](https://history.harrydenley.com/timeline/200810)
 
 **L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2018 **Tezos**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **FLOW**, 2020 **AVAX**, 2021 **Agoric** (BLD), 2025 **Plasma** (XPL)
 
