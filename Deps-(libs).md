@@ -12,7 +12,7 @@
 - lib ecosystem synergy
 - customisation / extendibility
 - perf / size
-- dev experience?
+- devX?
   - docs (quality)
   - replies: issues / discussions
   - example/template? last updated / RN ver
