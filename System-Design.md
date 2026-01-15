@@ -51,3 +51,5 @@ _plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
 [Which lib?](https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which)
 
 [Dev machine setup](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple-Silicon-setup)
+
+[Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance)
