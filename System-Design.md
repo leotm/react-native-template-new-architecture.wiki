@@ -42,13 +42,14 @@
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor / Windsurf
 - decision records
 
+*+: [plus] means multi-threaded
+
+TODO: envs, releasing, fastlane, 
+
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
 [UI Components](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
 
 [Which lib?](https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which)
-
-+ envs
-+ releasing
 
 https://react-native-community.github.io/nightly-tests
