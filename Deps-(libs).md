@@ -6,7 +6,7 @@
 - RN SDK available? (devX)
 - perf: multithreaded? [nightly tests](https://react-native-community.github.io/nightly-tests) against RN?
 - maintained? (last updated? orphaned?)
-- reactnative.directory: recommended / quality
+- [reactnative.directory](https://reactnative.directory/): recommended / quality
 - popularity: stars / downloads / forks / contributors
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
 - lib ecosystem synergy
