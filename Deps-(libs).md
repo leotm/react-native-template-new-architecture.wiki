@@ -8,7 +8,7 @@
 - maintained? (last updated? orphaned?)
 - [reactnative.directory](https://reactnative.directory/): recommended / quality
 - popularity: stars / downloads / forks / contributors
-- [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
+- [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? nitromodules?
 - lib ecosystem synergy
 - customisation / extendibility
 - devX?
