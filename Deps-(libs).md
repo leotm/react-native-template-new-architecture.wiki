@@ -30,6 +30,7 @@
 
 - visible
 - many to one
+- Yarn v1 (classic)
 
 ## Yarn selective (yarn.lock)
 
@@ -39,8 +40,8 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 ```
 
 - strict 1 to 1
-- hidden from `package.json`
 - lost if you delete/regen lockfile (e.g. renovate lockfile maintenance)
+- Yarn v2+ (berry)
 
 # Visualise dependencies
 
