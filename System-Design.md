@@ -39,7 +39,7 @@
 - GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
-- GitHub Copilot / OpenAI Codex / Claude Code / Cursor / Windsurf
+- GitHub Copilot / OpenAI Codex / Claude Code / Cursor
 - decision records
 
 *+: [plus] means multi-threaded
