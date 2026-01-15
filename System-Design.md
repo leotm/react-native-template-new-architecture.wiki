@@ -42,20 +42,14 @@
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor / Windsurf
 - decision records
 
-React Navigation
-- public/private stack
-- bottom tabs
-- deep links
-- or [other lib](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
+[Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
-Components
-- assumed: design system
-- vanilla or [other](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
+[UI Components](https://github.com/leotm/react-native-template-new-architecture/wiki/UI)
+
+[Which lib?](https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which)
 
 + envs
 + releasing
-
-https://github.com/leotm/react-native-template-new-architecture/wiki/Deps-(libs)#which
 
 https://react-native-community.github.io/nightly-tests
 
