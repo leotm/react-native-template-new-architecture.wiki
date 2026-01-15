@@ -1,3 +1,5 @@
+_plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
+
 - (non)functional requirements
 - users, team, time, budget
 - OSS / priv
@@ -41,8 +43,6 @@
 - ~~CodePush~~ / Expo EAS
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor
 - decision records
-
-*+: [plus] means multi-threaded
 
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
