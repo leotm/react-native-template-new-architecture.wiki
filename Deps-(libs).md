@@ -17,11 +17,6 @@
   - example/template? last updated / RN ver
 - sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / businesses
 
-# [Security](https://github.com/leotm/react-native-template-typescript/security)
-
-- [dependabot](https://github.com/leotm/react-native-template-typescript/security/dependabot)
-- false positives from build tools annoying
-
 # Resolutions
 
 ## package.json
