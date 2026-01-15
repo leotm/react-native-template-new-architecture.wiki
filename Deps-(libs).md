@@ -3,6 +3,7 @@
 > Life is a matter of choices, and every choice you make makes you
 
 - RN SDK available?
+- multithreaded?
 - features (any feature-blocking issues?)
 - maintained? last updated
 - reactnative.directory? recommended / quality
@@ -11,11 +12,11 @@
 - lib ecosystem synergy
 - customisation / extendibility
 - perf / size
-- sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / businesses
 - dev experience?
   - docs (quality)
   - replies: issues / discussions
   - example/template? last updated / RN ver
+- sponsors? [opencollective](https://opencollective.com/search?tag=react-native) / businesses
 
 # [Security](https://github.com/leotm/react-native-template-typescript/security)
 
