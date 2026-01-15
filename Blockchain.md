@@ -32,7 +32,7 @@
 
 **NFTs**: 2017dec **OpenSea**
 
-**Web3 education gamified**: 2021 Layer3.xyz
+**Web3 education gamified**: 2021 Layer3.xyz, 2025 Chomp (Gator Labs)
 
 **Web3 super apps**: 2025 (Coin)Base.app
 
