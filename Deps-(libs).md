@@ -2,8 +2,8 @@
 
 > Life is a matter of choices, and every choice you make makes you
 
-- RN SDK available?
-- multithreaded?
+- RN SDK available? (devXP)
+- multithreaded? (performance)
 - features (any feature-blocking issues?)
 - maintained? last updated
 - reactnative.directory? recommended / quality
