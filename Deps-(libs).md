@@ -2,7 +2,7 @@
 
 > Life is a matter of choices, and every choice you make makes you
 
-- RN SDK available? (devXP)
+- RN SDK available? (devX)
 - multithreaded? (performance)
 - features (any feature-blocking issues?)
 - maintained? last updated
