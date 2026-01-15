@@ -4,7 +4,7 @@
 
 - features (any feature-blocking issues?)
 - RN SDK available? (devX)
-- perf: multithreaded? [nightly tests](https://react-native-community.github.io/nightly-tests) against RN?
+- perf: optimised? multithreaded? [nightly tests](https://react-native-community.github.io/nightly-tests) against RN?
 - maintained? (last updated? orphaned?)
 - [reactnative.directory](https://reactnative.directory/): recommended / quality
 - popularity: stars / downloads / forks / contributors
