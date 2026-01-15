@@ -36,15 +36,13 @@
 - langchain / TanStack/AI (Vercel AI SDK) / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
-- GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
+- GHA, BitRise / (fastlane), eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
 - renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor
 - decision records
 
 *+: [plus] means multi-threaded
-
-TODO: envs, releasing, fastlane, 
 
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
