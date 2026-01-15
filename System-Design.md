@@ -33,7 +33,7 @@
 - @stripe/stripe-rn+ / rn-iap+
 - Linking / Branch.io / AppsFlyer
 - rn-vision-camera+
-- langchain / callstackincubator/ai+
+- langchain / TanStack/AI (Vercel AI SDK) / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
 - GHA, BitRise, eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
