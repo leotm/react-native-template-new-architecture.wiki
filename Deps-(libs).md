@@ -5,7 +5,7 @@
 - RN SDK available? (devX)
 - multithreaded? (perf)
 - features (any feature-blocking issues?)
-- maintained? last updated
+- maintained? (last updated? orphaned?)
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
 - [new arch](https://github.com/reactwg/react-native-new-architecture/discussions/6)? fabric / turbomodules, hermes compat
