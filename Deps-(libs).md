@@ -2,7 +2,7 @@
 
 > Life is a matter of choices, and every choice you make makes you
 
-- features (any feature-blocking issues?)
+- features? (any feature-blocking issues?)
 - RN SDK available? (devX)
 - multithreaded? (perf)
 - maintained? (last updated? orphaned?)
