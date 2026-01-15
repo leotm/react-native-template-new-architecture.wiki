@@ -2,9 +2,9 @@
 
 > Life is a matter of choices, and every choice you make makes you
 
+- features (any feature-blocking issues?)
 - RN SDK available? (devX)
 - multithreaded? (perf)
-- features (any feature-blocking issues?)
 - maintained? (last updated? orphaned?)
 - reactnative.directory? recommended / quality
 - popularity: stars / downloads / forks / contributors
