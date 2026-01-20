@@ -30,6 +30,7 @@
 - https://github.com/rainbow-me/rainbow
 - https://github.com/artsy/eigen
 - https://github.com/wix/Detox/tree/master/examples/demo-react-native
+- https://github.com/HathorNetwork/hathor-wallet-mobile
 - ~~https://github.com/zulip/zulip-mobile~~
 - ~~https://github.com/barthap/expo-mega-demo~~
 
