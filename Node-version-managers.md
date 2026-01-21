@@ -7,6 +7,10 @@
     * [shell setup](https://github.com/Schniz/fnm?tab=readme-ov-file#shell-setup)
     * `fnm install --latest`
     * `corepack enable`
+  * under-the-hood
+    * /opt/homebrew/bin/fnm (binary)
+    * /Users/leo/.local/share/fnm (Node versions storage)
+    * /Users/leo/.local/state/fnm_multishells (shell state/paths, used for managing dynamic PATH modifications)
   * full uninstall...
     * revert `fnm env` changes...
     * revert shell config file (e.g. `.zshrc`)
