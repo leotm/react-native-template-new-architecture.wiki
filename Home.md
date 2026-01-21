@@ -60,4 +60,4 @@ _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot]
 
 ---
 
-[Epigrams in Programming](https://cpsc.yale.edu/epigrams-programming)
+[Epigrams in Programming](https://engineering.yale.edu/academic-study/departments/computer-science/about/epigrams-programming)
