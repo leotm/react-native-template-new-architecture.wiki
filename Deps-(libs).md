@@ -45,3 +45,9 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 # Visualise dependencies
 
 https://npm.anvaka.com
+
+# Patches
+
+## Yarn v2+ (berry)
+
+`yarn patch <lib>` stored in `.yarn/patches`
