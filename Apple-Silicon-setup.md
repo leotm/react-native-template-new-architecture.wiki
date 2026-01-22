@@ -80,6 +80,7 @@
   * `open -a 'Brave Browser Nightly'`
 * [ccache](https://github.com/reactwg/react-native-releases/discussions/21#discussioncomment-2883944)
 * negative
+* reactotron
 * fastlane
 * scrcpy / vysor
 * OpenMTP/LocalSend/MacDroid
