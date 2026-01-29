@@ -25,7 +25,7 @@ _plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
 - ScrollView / FlatList / FlashList
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo/urql
-- WebSocket/socket.io-client/(gRPC) / rn-webRTCd+
+- WebSocket/socket.io-client/(<g|ocap>RPC)/ / rn-webRTC+
 - WatermelonDB / Realm / PouchDB / (SQLite)
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
