@@ -16,6 +16,6 @@ https://web.archive.org/web/20061004031130/http://wiki.alu.org/The_Road_To_Lisp_
 
 https://www.defmacro.org/ramblings/lisp.html
 
---- 
+# The Tragedy of the Common Lisp: Why Large Languages Explode
 
-- _[Clojure(Script)](https://github.com/leotm/react-native-template-typescript/wiki/Clojure(Script))_
+https://erights.medium.com/the-tragedy-of-the-common-lisp-why-large-languages-explode-4e83096239b9
