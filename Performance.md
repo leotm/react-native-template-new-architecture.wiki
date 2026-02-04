@@ -20,8 +20,8 @@
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
 - rn arch
-  - old 60ps
-  - new(jsi) 120fps
+  - old(bridge) 60ps
+  - new(jsi) 120fps (soon Animated API)
 - renderer
   - fabric/skia
 - modules
