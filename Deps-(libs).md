@@ -46,8 +46,8 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 
 - https://npm.anvaka.com
 - https://github.com/LavaMoat/LavaMoat/tree/lavamoat-viz
-- npm list <dep>
-- yarn why <dep>
+- `npm list <dep>`
+- `yarn why <dep>`
 
 # Patches
 
