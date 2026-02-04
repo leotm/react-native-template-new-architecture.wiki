@@ -15,7 +15,7 @@
 
 # Causes
 - js
-  - logic/renders, caching, nested views, ScrollView
+  - logic/renders, caching, nested views, ScrollView, Animated API
   - native libs (reanimated/nav/flashlist/etc), state man arch, react 19 (compiler/useSyncExternalStore/etc)
 - js engine
   - (webkit/android)jsc/v8/(static)hermes
