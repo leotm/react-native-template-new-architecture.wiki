@@ -8,7 +8,7 @@ see also:
 
 # Architecture
 
-- Pub-sub
+- pub-sub
   - store (shared/global)
   - components (immutable React/JSX.element attribs/children)
 - unidirectional(reactive) (top-down, bottom-up) / (bidirectional)
