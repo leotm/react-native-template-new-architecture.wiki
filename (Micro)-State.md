@@ -11,7 +11,7 @@ see also:
 - Pub-sub
   - store (shared/global)
   - components (immutable React/JSX.element attribs/children)
-- Reactive / unidirectional (top-down, bottom-up) / bidirectional
+- Reactive / unidirectional (top-down, bottom-up) / (bidirectional)
 - Persistence (offline)
 - Mutability
 - Memoising / React DOM re-rendering/updating
