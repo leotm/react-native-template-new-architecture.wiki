@@ -1,5 +1,3 @@
-![Capture](https://media3.giphy.com/media/W944IrZMzq9Gwfm3gH/giphy.gif?cid=ecf05e47xybbusfxe9b67qkf4n0sk6hqbiqcnr0a25lknmp3&rid=giphy.gif&ct=g)
-
 _aka client/UI state_
 
 see also:
