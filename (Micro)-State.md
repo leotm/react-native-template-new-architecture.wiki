@@ -1,6 +1,6 @@
 _aka client/UI state_
 
-see also:
+note:
 - [(Server)-State-query-clients](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
 - [Micro-Frontends](https://github.com/leotm/react-native-template-new-architecture/wiki/Micro-Frontends)
 - [React](https://github.com/leotm/react-native-template-new-architecture/wiki/React)
