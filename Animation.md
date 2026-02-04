@@ -1,5 +1,9 @@
 Old arch (60 fps) -> New arch (120 faps)
 
+# Animated API
+
+https://reactnative.dev/docs/next/animations
+
 # Reanimated
 
 > ...[Animated](https://reactnative.dev/docs/animations) reimplemented
