@@ -12,13 +12,13 @@ see also:
   - store (shared/global)
   - components (immutable React/JSX.element attribs/children)
 - unidirectional(reactive) (top-down, bottom-up) / (bidirectional)
-- Persistence (offline)
-- Mutability
-- Memoising / React DOM re-rendering/updating
-  - Comparison/Reconciliation
+- persistence (offline)
+- mutability
+- memo / React DOM re-rendering/updating
+  - comparison/reconciliation
 - (Skipped) React lifecycle
-- Code Structure
-- Project size/spec
+- code Structure
+- proj size/spec
 
 # <s>this.setState (13)</s>
 
