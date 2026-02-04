@@ -18,7 +18,7 @@
   - logic/renders, caching, nested views, ScrollView, Animated API
   - native libs (reanimated/nav/flashlist/etc), state man arch, react 19 (compiler/useSyncExternalStore/etc)
 - js engine
-  - (webkit/android)jsc/v8/(static)hermes
+  - (webkit/android)jsc/v8/(static)hermes(v1)
 - rn arch
   - old(bridge) 60ps
   - new(jsi) 120fps (soon Animated API)
