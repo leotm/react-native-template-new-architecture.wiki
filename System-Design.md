@@ -16,7 +16,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 - ~~JSC~~ / ~~V8~~ / Hermes / (Hermes V1) / (Static Hermes)
 - ~~old arch~~ / new arch
 - Nitro / Turbo
-- Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
+- Metro / (Re.Pack) / (rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
 - Storybook / Cosmos / Design Mode
