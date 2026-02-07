@@ -26,7 +26,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo / urql
 - WebSocket(new/socket.io-client) / WebRTC(rn-) / RPC(t/o/g/json/ocap)
-- @rn-async-storage / rn-mmkv+, SQLite / WatermelonDB, / MongoDB Realm / PouchDB
+- @rn-async-storage / rn-mmkv+, SQLite / WatermelonDB, MongoDB Realm / PouchDB
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
