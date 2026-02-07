@@ -24,7 +24,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
   - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-rn+, {rn-nitro,expo}-haptics
 - ScrollView / FlatList / FlashList
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
-- RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo/urql
+- RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo / urql
 - WebSocket(new/socket.io-client) / WebRTC(rn-) / RPC(t/o/g/json/ocap)
 - WatermelonDB / Realm / PouchDB / (SQLite)
 - rn-fast-image+ / expo-image+
