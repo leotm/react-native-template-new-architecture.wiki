@@ -1,4 +1,4 @@
-_plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
+_lib+: multi-threaded, ~~lib~~: deprecated_
 
 - (non)functional requirements
 - users, team, time, budget
@@ -30,7 +30,7 @@ _plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
 - {rn,expo}-fs+
-- ~~rn-i18n~~ / react-i18next / rn-localize / expo-localization
+- ~~rn-i18n~~ / rn-localize / expo-localization, I18n-js / react-intl / react-i18next
 - @rn-firebase / OneSignal, invertase/notifee / wix/rn-notifications
 - @stripe/stripe-rn+ / rn-iap+
 - Linking / Branch.io / AppsFlyer
@@ -39,7 +39,7 @@ _plus(+): multi-threaded,  ~~strikethrough~~: deprecated_
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
 - GHA, BitRise / (fastlane), eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
-- renovate / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
+- renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor
 - decision records
