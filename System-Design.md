@@ -53,3 +53,5 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 [Dev machine setup](https://github.com/leotm/react-native-template-new-architecture/wiki/Apple-Silicon-setup)
 
 [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance)
+
+[AI-CLI-agents](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
