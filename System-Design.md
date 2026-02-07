@@ -13,7 +13,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - TypeScript, RN / Ignite / Nx / Expoe
 - RN 0.83 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
-- Hermes V1 / Hermes / (JSC) / (V8)
+- ~~JSC~~ / ~~V8~~ / Hermes / (Hermes V1)
 - ~~old arch~~ / new arch
 - Nitro / Turbo
 - Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
