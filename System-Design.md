@@ -15,7 +15,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 - RN 0.83 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
 - Hermes V1 / Hermes / (JSC) / (V8)
 - New arch / (old arch)
-- Nitro / Turbo
+- Nitro / Turbo (modules)
 - Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
