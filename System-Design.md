@@ -11,7 +11,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
   - Android TV / horizonOS / VegaOS
 - @lavamoat/allow-scripts(+can-i-ignore-scripts,+bins)
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
-- TypeScript, RN / Ignite / Nx / Expoe
+- TypeScript, RN / Ignite / Nx / Expo
 - RN 0.83 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
 - ~~JSC~~ / ~~V8~~ / Hermes / (Hermes V1) / (Static Hermes)
 - ~~old arch~~ / new arch
