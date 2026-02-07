@@ -11,11 +11,11 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
   - Android TV / horizonOS / VegaOS
 - @lavamoat/allow-scripts(+can-i-ignore-scripts,+bins)
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
-- TypeScript, RN / Ignite / Nx / Expo
+- TypeScript, RN / Ignite / Nx / Expoe
 - RN 0.83 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
 - Hermes V1 / Hermes / (JSC) / (V8)
-- New arch / (old arch)
-- Nitro / Turbo (modules)
+- ~~old arch~~ / new arch
+- Nitro / Turbo
 - Metro / (Re.Pack) / (eegeunhyeok/rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
