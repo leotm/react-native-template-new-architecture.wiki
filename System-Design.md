@@ -22,7 +22,7 @@ _lib+: multi-threaded, ~~lib~~: deprecated_
 - Storybook / Cosmos / Design Mode
 - @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
   - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-rn+, {rn-nitro,expo}-haptics
-- ScrollView / FlatList / FlashList
+- View / ScrollView, SectionList / FlatList, FlashList / LegendList / (ShadowList)
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), redux-persist, rn-mmkv+ / Zustand, react-query / Zustand, apollo / urql
 - WebSocket(new/socket.io-client) / WebRTC(rn-) / RPC(t/o/g/json/ocap)
