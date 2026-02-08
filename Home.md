@@ -16,6 +16,8 @@ _Curation and history of cross-platform architecture/feature/dependency decision
 
 > The farther backward you can look, the farther forward you are likely to see
 
+> You can't connect the dots looking forward; you can only connect them looking backward
+
 > Never memorise something you can look up
 
 _Soon to be aggregated/automated to avoid daily deprecation (thx [@renovate-bot](https://github.com/leotm/react-native-template-typescript/wiki/Renovate#mr-robot))_
