@@ -11,3 +11,6 @@ AOT\
 JIT
 
 src/bundle/byte/machine/micro(code)
+
+sync\
+async
