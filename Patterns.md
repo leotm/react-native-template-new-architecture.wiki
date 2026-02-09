@@ -1,2 +1,2 @@
-Imperative
+Imperative\
 Declarative
