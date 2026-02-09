@@ -27,4 +27,4 @@ build from src
 static\
 dynamic
 
-disk/memory/cpu
+disk/mem/cpu
