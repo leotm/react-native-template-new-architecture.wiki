@@ -17,3 +17,6 @@ async
 
 CJS\
 ESM
+
+prebuild\
+build from src
