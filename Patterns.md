@@ -46,3 +46,9 @@ vm
 
 admin/sudo\
 user
+
+pure\
+side effects
+
+relational
+noSQL
