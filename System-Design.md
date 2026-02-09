@@ -1,8 +1,10 @@
-- (non)functional requirements
-- users, team, time, budget
-- OSS / priv
-- perf tradeoffs, data extremities
-- [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
+- principles
+
++ (non)functional requirements
++ users, team, time, budget
++ OSS / priv
++ perf tradeoffs, data extremities
++ [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
   - Android / iOS
   - macOS / Windows / visionOS
   - tvOS / Web / (Skia)
