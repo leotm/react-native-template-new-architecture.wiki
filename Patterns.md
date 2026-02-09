@@ -10,6 +10,9 @@ run(time)
 AOT\
 JIT
 
+static\
+dynamic
+
 src/bundle/byte/machine/micro(code)
 
 sync\
@@ -20,3 +23,6 @@ ESM
 
 prebuild\
 build from src
+
+static\
+dynamic
