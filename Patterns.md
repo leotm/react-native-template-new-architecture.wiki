@@ -1,2 +1,5 @@
 Imperative\
 Declarative
+
+OO\
+Functional
