@@ -32,3 +32,5 @@ disk/mem/cpu
 state(ful/less)
 
 (non)deterministic
+
+(im)mutable
