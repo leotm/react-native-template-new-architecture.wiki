@@ -14,3 +14,6 @@ src/bundle/byte/machine/micro(code)
 
 sync\
 async
+
+CJS\
+ESM
