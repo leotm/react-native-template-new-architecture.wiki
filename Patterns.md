@@ -44,3 +44,5 @@ server
 machine\
 vm
 
+admin/sudo\
+user
