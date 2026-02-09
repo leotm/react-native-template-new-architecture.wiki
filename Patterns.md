@@ -37,3 +37,7 @@ state(ful/less)
 
 dev\
 prod
+
+client\
+server
+
