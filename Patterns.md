@@ -41,3 +41,6 @@ prod
 client\
 server
 
+machine\
+vm
+
