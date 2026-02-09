@@ -28,3 +28,6 @@ static\
 dynamic
 
 disk/mem/cpu
+
+state(ful/less)
+
