@@ -3,3 +3,6 @@ Declarative
 
 OO\
 Functional
+
+build\
+run
