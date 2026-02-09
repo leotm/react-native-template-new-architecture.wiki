@@ -30,3 +30,9 @@ https://github.com/pmndrs/react-three-fiber
 > RN (+ Web) animation library, powered by Reanimated 2
 
 https://github.com/nandorojo/moti
+
+# Legend-Motion
+
+> declarative animations lib for RN, to make it ezto transition between styles w/o managing animations
+
+https://github.com/LegendApp/legend-motion
