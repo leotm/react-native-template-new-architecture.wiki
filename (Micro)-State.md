@@ -296,7 +296,7 @@ https://github.com/dai-shi/use-context-selector
 - reactive 
 - 3kb, fast, ez
 - global/local (1 store or atoms)
-- persist
+- (auto)persist
 
 ---
 
