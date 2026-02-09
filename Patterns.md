@@ -4,5 +4,5 @@ Declarative
 OO\
 Functional
 
-build\
-run
+build(time)\
+run(time)
