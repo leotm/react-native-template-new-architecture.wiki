@@ -12,7 +12,7 @@
 - TypeScript, RN / Ignite / Nx / Expo
 - RN 0.83 ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
 - ~~JSC~~ / ~~V8~~ / Hermes / (Hermes V1) / (Static Hermes)
-- ~~old arch~~ / new arch
+- ~~old arch~~ / new arch ([libs](https://github.com/reactwg/react-native-new-architecture/discussions/6))
 - Nitro / Turbo
 - Metro / (Re.Pack) / (rn-esbuild)
 - @lavamoat/rn-lockdown
