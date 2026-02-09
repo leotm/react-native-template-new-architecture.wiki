@@ -1,5 +1,3 @@
-_lib+: multi-threaded, ~~lib~~: deprecated_
-
 - (non)functional requirements
 - users, team, time, budget
 - OSS / priv
