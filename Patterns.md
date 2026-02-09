@@ -50,5 +50,5 @@ user
 pure\
 side effects
 
-relational
+relational\
 noSQL
