@@ -8,7 +8,7 @@
 
 [**History of Crypto**](https://history.harrydenley.com/timeline/200810)
 
-**L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2018 **Tezos**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **FLOW**, 2020 **AVAX**, 2021 **Agoric** (BLD), 2025 **Plasma** (XPL)
+**L1**: 2009 **BTC**, 2015 **ETH**, 2017 **Cardano**, 2017 **BNB**, 2018 **Tezos**, 2019 Cosmos (**ATOM**), 2020 **SOL**, 2020 Polka**DOT**, 2020 **FLOW**, 2020 **AVAX**, 2021 **Agoric** (BLD), 2023 **Hyperliquid** ($HYPE), 2025 **Plasma** (XPL)
 
 **L2**: 2020 **Polygon** (MATIC), 2021 **Arbitrum**, 2021 **StarkNet**, 2021 **Optimism**, 2023 **zkSync**, 2023 (Coin)**Base**, 2023 **Linea**, 2024 **Sophon**
 
