@@ -5,7 +5,7 @@
 - freeze/lock
 - hanging
 - slow/delay resp (ui, rtt)
-- stutter (fps)
+- jank/stutter (fps)
 - error (un)handled (fe, be)
 - tearing (ui:fps/hz, [data](https://github.com/reactwg/react-18/discussions/69))
 - broken ui
