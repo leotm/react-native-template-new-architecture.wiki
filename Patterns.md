@@ -19,7 +19,7 @@ sync\
 async
 
 CJS\
-ESM
+ESM [fetch, parse, modrec] bind exec
 
 prebuild\
 build from src
