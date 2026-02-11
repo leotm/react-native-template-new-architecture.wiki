@@ -45,7 +45,7 @@ server
 
 human\
 machine\
-vm
+(vm)
 
 admin/sudo\
 user
