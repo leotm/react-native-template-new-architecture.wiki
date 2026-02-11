@@ -60,3 +60,5 @@ noSQL
 macro\
 micro
 
+unit\
+e2e
