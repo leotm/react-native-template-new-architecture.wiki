@@ -15,8 +15,7 @@ dynamic
 
 src/bundle/byte/machine/micro(code)
 
-sync\
-async
+(a)sync
 
 CJS\
 ESM [fetch, parse, modrec] bind exec
@@ -52,3 +51,5 @@ side effects
 
 relational\
 noSQL
+
+(un)handled
