@@ -43,6 +43,7 @@ prod
 client\
 server
 
+human\
 machine\
 vm
 
