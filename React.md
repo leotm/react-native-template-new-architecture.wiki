@@ -7,7 +7,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 - use{State,Effect,Context,Reducer,Callback,Memo,Ref,ImperativeHandle,LayoutEffect}
 - Fragment, Suspense, StrictMode, Profiler
 - ErrorBoundary(react-error-boundary)
-  - Async code, Event handlers, Timers: `const { showBoundary } = useErrorBoundary()`; `try { ... } catch (error) { showBoundary(error) }`
+  - Async code, Event handlers (e.g. Button onPress), Timers: `const { showBoundary } = useErrorBoundary()`; `try { ... } catch (error) { showBoundary(error) }`
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
 - ~~[Stack](https://legacy.reactjs.org/docs/implementation-notes.html)~~ [Fiber](https://legacy.reactjs.org/docs/codebase-overview.html#fiber-reconciler)  Reconciler
 - Portal
