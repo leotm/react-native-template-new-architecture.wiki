@@ -6,9 +6,12 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 + ~~[React v16.0](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)~~
 - use{State,Effect,Context,Reducer,Callback,Memo,Ref,ImperativeHandle,LayoutEffect}
 - Fragment, Suspense, StrictMode, Profiler
-- ErrorBoundary(react-error-boundary), Portal, lazy
+- ErrorBoundary(react-error-boundary)
+  - Async code, Event handlers, Timers: `const { showBoundary } = useErrorBoundary()`; `try { ... } catch (error) { showBoundary(error) }`
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
 - ~~[Stack](https://legacy.reactjs.org/docs/implementation-notes.html)~~ [Fiber](https://legacy.reactjs.org/docs/codebase-overview.html#fiber-reconciler)  Reconciler
+- Portal
+- lazy
 
 # React 17 (RN 0.64)
 + ~~[React v17.0](https://legacy.reactjs.org/blog/2020/10/20/react-v17.html)~~
