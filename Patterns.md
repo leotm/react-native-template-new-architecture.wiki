@@ -69,3 +69,6 @@ poly
 
 manifest\
 lockfile
+
+stable\
+nightly
