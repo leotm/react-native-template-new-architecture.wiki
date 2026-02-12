@@ -43,9 +43,7 @@ prod
 client \
 server
 
-human \
-machine \
-(vm)
+human/machine/(vm)
 
 admin/sudo \
 user
