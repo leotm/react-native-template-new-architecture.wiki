@@ -72,3 +72,6 @@ lockfile
 
 stable \
 nightly
+
+child \
+parent
