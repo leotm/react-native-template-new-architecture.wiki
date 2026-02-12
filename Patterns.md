@@ -1,19 +1,19 @@
-code\
+code \
 data
 
-Imperative\
+Imperative \
 Declarative
 
-OO\
+OO \
 Functional
 
-build(time)\
+build(time) \
 run(time)
 
-AOT\
+AOT \
 JIT
 
-static\
+static \
 dynamic
 
 src/bundle/byte/machine/micro(code)
@@ -23,10 +23,10 @@ src/bundle/byte/machine/micro(code)
 CJS\
 ESM [fetch, parse, modrec] bind exec
 
-prebuild\
+prebuild \
 build from src
 
-static\
+static \
 dynamic
 
 disk/mem/cpu
@@ -37,38 +37,38 @@ state(ful/less)
 
 (im)mutable
 
-dev\
+dev \
 prod
 
-client\
+client \
 server
 
-human\
-machine\
+human \
+machine \
 (vm)
 
-admin/sudo\
+admin/sudo \
 user
 
 pure\
 side effects
 
-relational\
+relational \
 noSQL
 
 (un)handled
 
-macro\
+macro \
 micro
 
-unit\
+unit \
 e2e
 
-mono\
+mono \
 poly
 
-manifest\
+manifest \
 lockfile
 
-stable\
+stable \
 nightly
