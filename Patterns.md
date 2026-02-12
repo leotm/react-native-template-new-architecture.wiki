@@ -66,3 +66,6 @@ e2e
 
 mono\
 poly
+
+manifest
+lockfile
