@@ -3,11 +3,11 @@ human/machine/(vm)
 code \
 data
 
-Imperative \
-Declarative
+imperative \
+declarative
 
 OO \
-Functional
+functional
 
 build(time) \
 run(time)
