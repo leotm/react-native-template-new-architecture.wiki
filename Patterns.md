@@ -1,5 +1,7 @@
 human/machine/(vm)
 
+minimal/good/perfect
+
 code \
 data
 
