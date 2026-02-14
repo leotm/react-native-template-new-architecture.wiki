@@ -37,6 +37,9 @@ disk/mem/cpu
 
 state(ful/less)
 
+persistent
+ephemeral
+
 (non)deterministic
 
 (im)mutable
