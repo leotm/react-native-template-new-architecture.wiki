@@ -23,7 +23,7 @@ contributions ideas
 * improve autonomy
 * add multimodal support
 
-_⚠️ DO NOT: modify BUSL agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products (my opinion)_
+_⚠️ DO NOT: modify BUSL agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
 _BUSL: Business Source License_
 
