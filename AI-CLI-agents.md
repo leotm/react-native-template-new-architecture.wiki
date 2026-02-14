@@ -28,4 +28,5 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 Orchestrators
 - [microsoft/autogen](https://github.com/microsoft/autogen)
 - [steveyegge/gastown](https://github.com/steveyegge/gastown)
+- [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
