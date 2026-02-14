@@ -5,6 +5,9 @@ minimal/good/perfect
 code \
 data
 
+logic \
+state
+
 imperative \
 declarative
 
