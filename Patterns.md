@@ -77,3 +77,6 @@ nightly
 
 child \
 parent
+
+manual \
+auto
