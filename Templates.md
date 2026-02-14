@@ -64,6 +64,14 @@ https://github.com/nandorojo/solito
 
 https://github.com/roninoss/create-expo-stack
 
+# Expo App Template
+
+https://github.com/nkzw-tech/expo-app-template
+
+# Obytes
+
+https://github.com/obytes/react-native-template-obytes
+
 # dooboo-cli (ts, js)
 
 https://github.com/hyochan/dooboo-cli
