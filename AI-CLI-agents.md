@@ -25,6 +25,7 @@ contributions ideas
 
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
-TODO: check out
+Orchestrators
 - [microsoft/autogen](https://github.com/microsoft/autogen)
+- [steveyegge/gastown](https://github.com/steveyegge/gastown)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
