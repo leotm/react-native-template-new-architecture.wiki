@@ -87,5 +87,5 @@ parent
 manual \
 auto
 
-stories \
-explanations
+storytell \
+explain
