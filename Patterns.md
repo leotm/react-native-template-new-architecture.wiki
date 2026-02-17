@@ -92,3 +92,6 @@ explain
 
 product \
 service
+
+generic \
+custom
