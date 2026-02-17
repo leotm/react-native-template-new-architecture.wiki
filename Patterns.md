@@ -86,3 +86,6 @@ parent
 
 manual \
 auto
+
+stories \
+explanations
