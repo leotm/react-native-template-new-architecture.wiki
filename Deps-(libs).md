@@ -1,7 +1,7 @@
 # Which?
 
 - features matching requirements (any feature-blocking issues?)
-- Lindy effect
+- Lindy effect (stable > transitioning > weak)
 - RN SDK available? (devX)
 - perf: optimised? multithreaded? [nightly tests](https://react-native-community.github.io/nightly-tests) against RN?
 - maintained? (last updated? orphaned?)
