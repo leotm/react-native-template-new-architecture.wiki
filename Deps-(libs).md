@@ -3,6 +3,7 @@
 > Life is a matter of choices, and every choice you make makes you
 
 - features (any feature-blocking issues?)
+- Lindy effect
 - RN SDK available? (devX)
 - perf: optimised? multithreaded? [nightly tests](https://react-native-community.github.io/nightly-tests) against RN?
 - maintained? (last updated? orphaned?)
