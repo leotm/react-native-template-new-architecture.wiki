@@ -106,6 +106,9 @@ jitter
 create \
 maintain
 
+plan \
+exec
+
 free \
 fee
 
