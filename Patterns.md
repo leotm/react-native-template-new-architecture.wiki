@@ -28,7 +28,7 @@ src/bundle/byte/machine/micro(code)
 (a)sync
 
 CJS\
-ESM [fetch, parse, modrec] bind exec
+ESM [fetch/parse/modrec] bind exec
 
 prebuild \
 build from src
