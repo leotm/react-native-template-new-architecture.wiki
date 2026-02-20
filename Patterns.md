@@ -53,7 +53,9 @@ prod
 client \
 server
 
-human/machine/(vm)
+human \
+machine/device \
+vm/sim/emu
 
 admin/sudo \
 user
