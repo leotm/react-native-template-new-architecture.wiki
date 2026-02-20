@@ -100,3 +100,7 @@ generic \
 custom
 
 (anti)fragile
+
+ping \
+jitter
+
