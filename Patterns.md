@@ -103,11 +103,14 @@ custom
 ping \
 jitter
 
-create \
-maintain
+research \
+dev
 
 plan \
 exec
+
+create \
+maintain
 
 free \
 fee
