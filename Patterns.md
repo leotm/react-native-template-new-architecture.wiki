@@ -78,9 +78,6 @@ poly
 manifest \
 lockfile
 
-stable \
-nightly
-
 child \
 parent
 
@@ -107,3 +104,10 @@ jitter
 (non)breaking
 
 opt(in/out)
+
+nightly/dev/exp/canary \
+alpha/beta/rc \
+current/active/maintenance \
+lts/stable \
+deprecated/legacy \
+EoL
