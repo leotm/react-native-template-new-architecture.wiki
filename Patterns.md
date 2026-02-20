@@ -98,3 +98,5 @@ UX
 
 generic \
 custom
+
+(anti)fragile
