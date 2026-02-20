@@ -104,6 +104,9 @@ jitter
 create \
 maintain
 
+free \
+fee
+
 (non)breaking
 
 opt(in/out)
