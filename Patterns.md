@@ -126,7 +126,7 @@ lts/stable \
 deprecated/legacy \
 EoL
 
-| Word Size | ISA (Execution State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
+| Word Size | ISA (Exec State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
 | :--- | :--- | :--- | :--- | :--- |
 | 64-bit | AArch64 / A64 | arm64-v8a | arm64 | Modern Device / M-Series Sim |
 | 64-bit | x86_64 | x86_64 | x86_64 | Intel Mac / PC / Simulator |
