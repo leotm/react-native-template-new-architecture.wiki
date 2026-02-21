@@ -128,7 +128,7 @@ EoL
 
 | Word Size | ISA (Exec State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
 | :--- | :--- | :--- | :--- | :--- |
-| 64-bit | AArch64 / A64 | arm64-v8a | arm64 | modern device / M1 sim/emu |
+| 64-bit | AArch64 / A64 | arm64-v8a | arm64 | device / M1 sim/emu |
 | 64-bit | x86_64 | x86_64 | x86_64 | Intel Mac / PC / sim/emu |
 | 32-bit | AArch32 / A32 | armeabi-v7a | armv7 / armv7s | old device |
 | 32-bit | x86 | x86 | i386 | old sim/emu |
