@@ -66,12 +66,7 @@ side effects
 named \
 anonymous
 
-(un)hoisted
-
-initialised
-TDZ
-
-(un)assigned
+hoist/init(tdz)/assign/exec
 
 relational \
 noSQL
