@@ -1,3 +1,5 @@
+_organic first principles decision matrix of arch (comp sci / swe) dichotomies_
+
 human/machine/(vm)
 
 minimal/good/perfect
