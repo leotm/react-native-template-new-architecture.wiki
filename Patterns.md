@@ -68,6 +68,11 @@ anonymous
 
 (un)hoisted
 
+initialised
+TDZ
+
+(un)assigned
+
 relational \
 noSQL
 
