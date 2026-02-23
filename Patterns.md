@@ -1,4 +1,4 @@
-_organic first principles decision matrix of arch (comp sci / swe) dichotomies_
+_organic first principles decision matrix (taxonomy) of arch (comp sci / swe) dichotomies_
 
 human/machine/(vm)
 
