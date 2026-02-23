@@ -108,6 +108,8 @@ custom
 
 (anti)fragile
 
+week(day/end)
+
 ping \
 jitter
 
@@ -122,6 +124,10 @@ maintain
 
 free \
 fee
+
+(high/low)priority
+
+(cold/warm/hot)start
 
 (non)breaking
 
