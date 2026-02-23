@@ -124,6 +124,8 @@ exec
 create \
 maintain
 
+CRUD
+
 free \
 fee
 
