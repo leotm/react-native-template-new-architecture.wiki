@@ -63,6 +63,9 @@ user
 pure\
 side effects
 
+named \
+anonymous
+
 relational \
 noSQL
 
