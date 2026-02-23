@@ -68,6 +68,9 @@ anonymous
 
 hoist/init(tdz)/assign/exec
 
+lifo \
+fifo
+
 relational \
 noSQL
 
