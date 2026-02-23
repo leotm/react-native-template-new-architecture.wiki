@@ -66,6 +66,8 @@ side effects
 named \
 anonymous
 
+(un)hoisted
+
 relational \
 noSQL
 
