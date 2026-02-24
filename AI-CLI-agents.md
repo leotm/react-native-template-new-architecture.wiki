@@ -26,6 +26,7 @@ contributions ideas
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
 Orchestrators
+- [n8n-io/n8n](https://github.com/n8n-io/n8n)
 - [langgenius/dify](https://github.com/langgenius/dify)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
