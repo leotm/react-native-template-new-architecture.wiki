@@ -32,6 +32,7 @@ Orchestrators
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
 - [langgenius/dify](https://github.com/langgenius/dify)
+- [anthropics/claude-code > agent teams](https://code.claude.com/docs/en/agent-teams)
 - [openai codex app](https://openai.com/codex/)
 - [warpdotdev oz](https://www.warp.dev/oz)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
