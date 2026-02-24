@@ -33,6 +33,7 @@ Orchestrators
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
 - [langgenius/dify](https://github.com/langgenius/dify)
 - [openai codex app](https://openai.com/codex/)
+- [warpdotdev oz](https://www.warp.dev/oz)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
 
 Documents
