@@ -26,7 +26,6 @@ contributions ideas
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
 Orchestrators
-- [microsoft/autogen](https://github.com/microsoft/autogen)
 - [steveyegge/gastown](https://github.com/steveyegge/gastown)
 - [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
@@ -35,6 +34,7 @@ Orchestrators
 - [anthropics/claude-code > agent teams](https://code.claude.com/docs/en/agent-teams)
 - [openai codex app](https://openai.com/codex/)
 - [warpdotdev oz](https://www.warp.dev/oz)
+- ~~[microsoft/autogen](https://github.com/microsoft/autogen)~~
 - ~~[eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)~~
 
 Documents
