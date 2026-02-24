@@ -29,4 +29,5 @@ Orchestrators
 - [microsoft/autogen](https://github.com/microsoft/autogen)
 - [steveyegge/gastown](https://github.com/steveyegge/gastown)
 - [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
