@@ -20,8 +20,8 @@ _cloud: $ per API call (key required)_
 contributions ideas
 * support additional local LLM runners
 * support additional LLM gateways
-* improve autonomy
 * add multimodal support
+* improve autonomy
 
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
