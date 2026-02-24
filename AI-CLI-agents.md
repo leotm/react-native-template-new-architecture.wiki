@@ -31,6 +31,7 @@ Orchestrators
 - [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
+- [langgenius/dify](https://github.com/langgenius/dify)
 - [openai codex app](https://openai.com/codex/)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
 
