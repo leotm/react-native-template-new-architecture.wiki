@@ -19,7 +19,7 @@
 - Metro / (Re.Pack) / (rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
-- Storybook(+loki) / Cosmos / Design Mode
+- Storybook(+~~loki~~) / Cosmos / Design Mode
 - @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
   - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-rn+, {rn-nitro,expo}-haptics
 - View / ScrollView, SectionList / FlatList, FlashList / LegendList / (ShadowList)
