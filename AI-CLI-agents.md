@@ -32,3 +32,6 @@ Orchestrators
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
+
+Documents
+- [run-llama/llama_index](https://github.com/run-llama/llama_index)
