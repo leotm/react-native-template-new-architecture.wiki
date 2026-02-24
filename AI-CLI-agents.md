@@ -30,4 +30,5 @@ Orchestrators
 - [steveyegge/gastown](https://github.com/steveyegge/gastown)
 - [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
 - [eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)
