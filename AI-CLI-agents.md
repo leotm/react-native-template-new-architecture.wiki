@@ -26,14 +26,14 @@ contributions ideas
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
 Orchestrators
-- [steveyegge/gastown](https://github.com/steveyegge/gastown)
-- [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
+- [langgenius/dify](https://github.com/langgenius/dify)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
-- [langgenius/dify](https://github.com/langgenius/dify)
+- [steveyegge/gastown](https://github.com/steveyegge/gastown)
 - [anthropics/claude-code > agent teams](https://code.claude.com/docs/en/agent-teams)
 - [openai codex app](https://openai.com/codex/)
 - [warpdotdev oz](https://www.warp.dev/oz)
+- [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
 - ~~[microsoft/autogen](https://github.com/microsoft/autogen)~~
 - ~~[eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)~~
 
