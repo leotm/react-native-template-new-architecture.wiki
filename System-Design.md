@@ -19,7 +19,7 @@
 - Metro / (Re.Pack) / (rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
-- Storybook / Cosmos / Design Mode
+- Storybook(+loki) / Cosmos / Design Mode
 - @react-navigation/native-stack+(static/dynamic), rn-reanimated(worklets)+, rn-screens+, rn-safe-area-context
   - rn-gesture-handler+, rn-pager-view+, rn-edge-to-edge, rive-rn+, {rn-nitro,expo}-haptics
 - View / ScrollView, SectionList / FlatList, FlashList / LegendList / (ShadowList)
@@ -38,7 +38,7 @@
 - langchain / TanStack AI (Vercel AI SDK) / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
-- GHA, BitRise / (fastlane), eslint, prettier, husky, jest, maestro / detox / appium, rn-owl / loki
+- GHA, BitRise / (fastlane), eslint(stylistic)+prettier / biome / oxc, lint-staged, husky, jest, maestro / detox / appium, rn-owl
 - renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - GitHub Copilot / OpenAI Codex / Claude Code / Cursor
