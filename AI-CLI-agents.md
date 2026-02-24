@@ -38,5 +38,21 @@ Orchestrators
 - ~~[microsoft/autogen](https://github.com/microsoft/autogen)~~
 - ~~[eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)~~
 
+| Tool | Category | Sandboxing | Risk | Core Strength |
+| :--- | :--- | :--- | :--- | :--- |
+| [Claude Web](https://code.claude.com) | Agentic App (Web) | Full (Ephemeral VM) | **Lowest** | Mobile-friendly remote tasks & 'teleportation' |
+| [Warp Oz](https://www.warp.dev) | Cloud Orchestrator | Full (Cloud Env) | **Lowest** | Managing multi-repo agents at scale |
+| [Gas Town](https://gastown.ai) | Agent Orchestrator | Full (Remote VM) | **Lowest** | Orchestrating parallel 'swarms' of agents |
+| [n8n](https://n8n.io) | Low-Code App | High (Server-side) | **Low** | Production business & AI workflows |
+| [OpenHands](https://docs.openhands.dev) | OSS Dev Agent | High (Docker) | **Low** | Autonomous PR/issue resolution |
+| [AutoGen](https://microsoft.github.io) | OSS Framework | High (Docker) | **Low** | Research & autonomous 'debates' |
+| [Claude Code](https://code.claude.com) | Agentic App (CLI) | Medium (Native) | **Medium** | Local refactoring via [OS isolation](https://code.claude.com) (unless `dangerouslyDisableSandbox` is used) |
+| [Goose](https://block.github.io) | Agentic App (CLI/GUI) | Medium (macOS Sandbox) | **Medium** | Extensible local engineering tasks |
+| [Codex App](https://openai.com) | Agentic App (GUI) | Partial (Worktrees) | **Medium** | Parallel feature-branch coding |
+| [Dify](https://dify.ai) | Low-Code App | Optional (Self-host) | **Medium** | Rapid UI-based agent prototyping |
+| [CrewAI](https://www.crewai.com) | OSS Framework | Optional (Manual) | **Variable** | Process-driven 'teams' of dev-bots |
+| [LangGraph](https://www.langchain.com) | OSS Framework | Optional (Manual) | **Variable** | High-precision enterprise agent loops |
+| [Cline](https://cline.bot) | IDE Extension | None (Local OS) | **High** | VS Code-native full-stack coding |
+
 Documents
 - [run-llama/llama_index](https://github.com/run-llama/llama_index)
