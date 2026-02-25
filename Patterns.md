@@ -68,6 +68,9 @@ human \
 machine/device \
 vm/sim/emu
 
+compiler \
+vm
+
 admin/sudo \
 user
 
