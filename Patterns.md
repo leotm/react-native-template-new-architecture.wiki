@@ -42,6 +42,8 @@ disk/mem/cpu
 
 state(ful/less)
 
+top-down/bottom-up
+
 persistent \
 ephemeral
 
