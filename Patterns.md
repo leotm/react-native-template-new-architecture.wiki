@@ -51,6 +51,8 @@ ephemeral
 
 (im)mutable
 
+(in)secure
+
 dev \
 prod
 
