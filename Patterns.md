@@ -2,6 +2,8 @@ _organic first principles decision matrix (taxonomy) of arch (comp sci / swe) di
 
 human/machine/(vm)
 
+hardware/kernel/software
+
 minimal/good/perfect
 
 code \
