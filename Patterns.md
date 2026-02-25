@@ -105,6 +105,9 @@ lockfile
 child \
 parent
 
+recursive \
+iterative
+
 manual \
 auto
 
