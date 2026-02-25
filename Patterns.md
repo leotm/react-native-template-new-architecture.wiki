@@ -124,7 +124,8 @@ plan \
 exec
 
 create \
-maintain
+maintain \
+scale
 
 CRUD
 
