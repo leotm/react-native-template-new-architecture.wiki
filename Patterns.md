@@ -61,6 +61,9 @@ prod
 client \
 server
 
+script \
+bin
+
 human \
 machine/device \
 vm/sim/emu
