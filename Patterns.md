@@ -15,6 +15,9 @@ state
 imperative \
 declarative
 
+technical \
+intent
+
 OO \
 functional
 
