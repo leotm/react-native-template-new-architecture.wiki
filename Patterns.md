@@ -18,6 +18,9 @@ declarative
 technical \
 intent
 
+direct \
+proxy
+
 OO \
 functional
 
