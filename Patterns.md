@@ -9,6 +9,9 @@ minimal/good/perfect
 code \
 data
 
+primitive/value \
+ref/obj
+
 logic \
 state
 
