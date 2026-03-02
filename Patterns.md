@@ -92,6 +92,8 @@ named \
 anonymous
 
 hoist/init(tdz)/assign/exec
+import/fn/var/(let/const)
+value/undefined/refError
 
 lifo \
 fifo
