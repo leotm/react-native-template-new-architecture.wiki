@@ -31,10 +31,10 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 | 2023 | [Shell-GPT](https://github.com) | Python | Local / CLI | Shell / One-shot / OS Control | Open Source (MIT) |
 | 2023 | [Smol Developer](https://github.com) | Python | Local / Cloud | Agentic / Scaffolding | Open Source (MIT) |
 | 2024 | [OpenHands](https://github.com) | Python | Docker / Cloud | Agentic / Full Sandbox | Open Source (MIT) |
-| 2024 | [Amazon Q Dev CLI](https://aws.amazon.com) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Pro) |
+| 2024 | [Amazon Q Dev CLI](https://aws.amazon.com) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Usage Caps) |
 | 2024 | [Cline](https://github.com) | TS | VS Code / Local | Agentic / Autonomous | Open Source (Apache 2.0) |
-| 2024 | [GitHub Copilot CLI](https://github.com) | TS | Cloud | Shell / Multi-model | $10 - $39/mo |
-| 2025 | [Claude Code](https://code.claude.com) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based + Subscription |
+| 2024 | [GitHub Copilot CLI](https://github.com) | TS | Cloud | Shell / Multi-model | $10+ / Metered Overage |
+| 2025 | [Claude Code](https://code.claude.com) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
 | 2025 | [Goose](https://github.com) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (Apache 2.0) |
 | 2025 | [OpenCode](https://github.com) | TS | Local / Cloud | Agentic / Multi-provider TUI | Open Source (MIT) |
 | 2025 | [Gemini CLI](https://github.com) | Go / TS | Cloud (Google) | Agentic / Long-context | Free / $20 - $45/mo |
