@@ -16,13 +16,6 @@
       - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin`
       - `/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin`
       - `/Library/Apple/usr/bin`
-  > You are using macOS 26.0.
-  > We do not provide support for this pre-release version.
-  > This installation may not succeed.
-  > After installation, you will encounter build failures with some formulae.
-  > Please create pull requests instead of asking for help on Homebrew's GitHub,
-  > Twitter or any other official channels. You are responsible for resolving any
-  > issues you experience while you are running this pre-release version.
 * choose your [shell](https://github.com/leotm/react-native-template-new-architecture/wiki/Shells) e.g. Z shell (default)
   * `brew install zsh`
   * `echo "$(brew --prefix)/bin/zsh" | sudo tee -a /etc/shells`
