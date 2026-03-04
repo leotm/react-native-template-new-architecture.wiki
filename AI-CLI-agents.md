@@ -26,20 +26,20 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 
 | Year | Tool / Repository | Language | Environment | Mode / Features | Pricing / License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2021 | [OpenAI Codex](https://openai.com) | Python | Cloud (API) | Autocomplete / Translation | Deprecated (API) |
-| 2023 | [Aider](https://aider.chat) | Python | Local / Git | Agentic / Git-Integrated | Open Source (Apache 2.0) |
-| 2023 | [Shell-GPT](https://github.com) | Python | Local / CLI | Shell / One-shot / OS Control | Open Source (MIT) |
-| 2023 | [Smol Developer](https://github.com) | Python | Local / Cloud | Agentic / Scaffolding | Open Source (MIT) |
-| 2024 | [OpenHands](https://github.com) | Python | Docker / Cloud | Agentic / Full Sandbox | Open Source (MIT) |
-| 2024 | [Amazon Q Dev CLI](https://aws.amazon.com) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Usage Caps) |
-| 2024 | [Cline](https://github.com) | TS | VS Code / Local | Agentic / Autonomous | Open Source (Apache 2.0) |
-| 2024 | [GitHub Copilot CLI](https://github.com) | TS | Cloud | Shell / Multi-model | $10+ / Metered Overage |
-| 2025 | [Claude Code](https://platform.claude.com/docs/en/release-notes/overview) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
-| 2025 | [Goose](https://github.com) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (MIT) |
-| 2025 | [OpenCode](https://github.com/opencode-ai/opencode) | Go | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
+| 2021 | [OpenAI Codex](https://github.com/openai/codex) | Python | Cloud (API) | Autocomplete / Translation | Deprecated (API) |
+| 2023 | [Aider](https://github.com/Aider-AI/aider) | Python | Local / Git | Agentic / Git-Integrated | Open Source (Apache 2.0) |
+| 2023 | [Shell-GPT](https://github.com/TheR1D/shell_gpt) | Python | Local / CLI | Shell / One-shot / OS Control | Open Source (MIT) |
+| 2023 | [Smol Developer](github.com/smol-ai/developer) | Python | Local / Cloud | Agentic / Scaffolding | Open Source (MIT) |
+| 2024 | [OpenHands](github.com/All-Hands-AI/OpenHands) | Python | Docker / Cloud | Agentic / Full Sandbox | Open Source (MIT) |
+| 2024 | [Amazon Q Dev CLI](github.com/aws/amazon-q-developer-cli) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Usage Caps) |
+| 2024 | [Cline](https://github.com/cline/cline) | TS | VS Code / Local | Agentic / Autonomous | Open Source (Apache 2.0) |
+| 2024 | [GitHub Copilot CLI](https://github.com/github/gh-copilot) | TS | Cloud | Shell / Multi-model | $10+ / Metered Overage |
+| 2025 | [Claude Code](github.com/anthropics/claude-code) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
+| 2025 | [Goose](https://github.com/block/goose) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (MIT) |
+| 2025 | [OpenCode](https://github.com/anomalyco/opencode) | Go | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
 | 2025 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | TS | Cloud (Google) | Agentic / Long-context | Free / Professional Tiers |
 | 2025 | [Cursor Agent CLI](https://www.cursor.com) | TS | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
-| 2025 | [Crush](https://github.com/anomalyco/opencode) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
+| 2025 | [Crush](https://github.com/charmbracelet/crush) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
 
 Orchestrators
 - [n8n-io/n8n](https://github.com/n8n-io/n8n)
