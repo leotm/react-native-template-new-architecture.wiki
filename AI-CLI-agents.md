@@ -36,7 +36,7 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 | 2024 | [GitHub Copilot CLI](https://github.com/github/gh-copilot) | TS | Cloud | Shell / Multi-model | $10+ / Metered Overage |
 | 2025 | [Claude Code](https://github.com/anthropics/claude-code) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
 | 2025 | [Goose](https://github.com/block/goose) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (MIT) |
-| 2025 | [OpenCode](https://github.com/anomalyco/opencode) | Go | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
+| 2025 | [OpenCode](https://github.com/anomalyco/opencode) | TS | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
 | 2025 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | TS | Cloud (Google) | Agentic / Long-context | Free / Professional Tiers |
 | 2025 | [Cursor Agent CLI](https://www.cursor.com) | TS | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
 | 2025 | [Crush](https://github.com/charmbracelet/crush) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
