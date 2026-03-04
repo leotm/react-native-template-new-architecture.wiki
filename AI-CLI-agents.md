@@ -24,6 +24,23 @@ contributions ideas
 
 _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other LLMs (even if free), functionality likely considered bypassing core functionality to work with competitive products_
 
+| Year | Tool / Repository | Language | Environment | Mode / Features | Pricing / License |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2021 | [OpenAI Codex](https://openai.com) | Python | Cloud (API) | Autocomplete / Translation | Usage-based API |
+| 2023 | [Aider](https://aider.chat) | Python | Local / Git | Agentic / Git-Integrated | Open Source (Apache 2.0) |
+| 2023 | [Shell-GPT](https://github.com) | Python | Local / OpenAI | Shell / One-shot / OS Control | Open Source (MIT) |
+| 2023 | [Smol Developer](https://github.com) | Python | Local / Cloud | Agentic / Scaffolding | Open Source (MIT) |
+| 2024 | [OpenHands](https://github.com) | Python | Docker / Cloud | Agentic / Full Sandbox | Open Source (MIT) |
+| 2024 | [Amazon Q Dev CLI](https://aws.amazon.com) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Pro) |
+| 2024 | [Cline](https://github.com) | TS | VS Code / Local | Agentic / Autonomous | Open Source (Apache 2.0) |
+| 2024 | [GitHub Copilot CLI](https://github.com) | TS | Cloud | Shell / Multi-model | $10 - $39/mo |
+| 2025 | [Claude Code](https://code.claude.com) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based ($0 - $200/mo) |
+| 2025 | [Goose](https://github.com) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (Apache 2.0) |
+| 2025 | [OpenCode](https://github.com) | TS | Local / Cloud | Agentic / Multi-provider TUI | Open Source (MIT) |
+| 2025 | [Gemini CLI](https://github.com) | TS | Cloud (Google) | Agentic / Long-context | Free / $20 - $45/mo |
+| 2025 | [Cursor Agent CLI](https://www.cursor.com) | TS | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
+| 2025 | [Crush](https://github.com) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
+
 Orchestrators
 - [n8n-io/n8n](https://github.com/n8n-io/n8n)
 - [langgenius/dify](https://github.com/langgenius/dify)
