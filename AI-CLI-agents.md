@@ -41,7 +41,7 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 | 2025 | [Cursor Agent CLI](https://www.cursor.com) | X | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
 | 2025 | [Crush](https://github.com/charmbracelet/crush) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
 
-Orchestrators
+# Orchestrators
 - [n8n-io/n8n](https://github.com/n8n-io/n8n)
 - [langgenius/dify](https://github.com/langgenius/dify)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
