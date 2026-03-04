@@ -26,7 +26,7 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 
 | Year | Tool / Repository | Language | Environment | Mode / Features | Pricing / License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2021 | [OpenAI Codex](https://github.com/openai/codex) | Python | Cloud (API) | Autocomplete / Translation | Deprecated (API) |
+| 2021 | [OpenAI Codex](https://github.com/openai/codex) | Rust | Cloud (API) | Autocomplete / Translation | Deprecated (API) |
 | 2023 | [Aider](https://github.com/Aider-AI/aider) | Python | Local / Git | Agentic / Git-Integrated | Open Source (Apache 2.0) |
 | 2023 | [Shell-GPT](https://github.com/TheR1D/shell_gpt) | Python | Local / CLI | Shell / One-shot / OS Control | Open Source (MIT) |
 | 2023 | [Smol Developer](https://github.com/smol-ai/developer) | Python | Local / Cloud | Agentic / Scaffolding | Open Source (MIT) |
