@@ -6,7 +6,7 @@
 * 2025 [smol-ai/developer](https://github.com/smol-ai/developer) [Python]: cloud (OpenAI/LiteLLM) or local (Ollama) [agentic/semi-autonomous/one-shot/multimodal]
 * 2025 [block/goose](https://github.com/block/goose) [Rust/TS]: local (Ollama/LiteLLM) or cloud (Anthropic/OpenAI/Google) [agentic/autonomous]
 * 2025 [**anomalyco/opencode**](https://github.com/anomalyco/opencode) [TS]: local (Ollama/LSP) or cloud (75+ providers/Zen) [agentic/autonomous/multimodal]
-* 2025 [**anthropics/claude-code**](https://github.com/anthropics/claude-code) [TS/PowerShell/Shell]: cloud (Anthropic) [agentic/autonomous/multi-modal] [$0-200/mo]
+* 2025 [**anthropics/claude-code**](https://github.com/anthropics/claude-code) [Shell/Python/TS]: cloud (Anthropic) [agentic/autonomous/multi-modal] [$0-200/mo]
 * 2025 [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) [Python]: local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [agentic/autonomous/multimodal]
 * 2025 [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) [TS]: cloud (Google) [agentic/autonomous/multimodal] [$0-45/mo]
 * 2025 [cline/cline](https://github.com/cline/cline) [TS]: local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [agentic/autonomous/multimodal]
@@ -33,12 +33,12 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 | 2024 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | Python | Docker / Cloud | Agentic / Full Sandbox | Open Source (MIT) |
 | 2024 | [Amazon Q Dev CLI](https://github.com/aws/amazon-q-developer-cli) | Rust | Cloud (AWS) | IDE Chat / Autocomplete | Free / $19/mo (Usage Caps) |
 | 2024 | [Cline](https://github.com/cline/cline) | TS | VS Code / Local | Agentic / Autonomous | Open Source (Apache 2.0) |
-| 2024 | [GitHub Copilot CLI](https://github.com/github/gh-copilot) | TS | Cloud | Shell / Multi-model | $10+ / Metered Overage |
-| 2025 | [Claude Code](https://github.com/anthropics/claude-code) | TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
-| 2025 | [Goose](https://github.com/block/goose) | Rust | Local / MCP | Agentic / Workflow Automation | Open Source (MIT) |
-| 2025 | [OpenCode](https://github.com/anomalyco/opencode) | TS | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
+| 2024 | [GitHub Copilot CLI](https://github.com/github/gh-copilot) | X | Cloud | Shell / Multi-model | $10+ / Metered Overage |
+| 2025 | [Claude Code](https://github.com/anthropics/claude-code) | Shell / Python / TS | Cloud (Anthropic) | Agentic / TUI / Autonomous | Usage-based (API Tokens) |
+| 2025 | [Goose](https://github.com/block/goose) | Rust / TS | Local / MCP | Agentic / Workflow Automation | Open Source (MIT) |
+| 2025 | [OpenCode](https://github.com/anomalyco/opencode) | TS / MDX | Local / TUI | Agentic / Multi-provider TUI | Open Source (MIT) |
 | 2025 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | TS | Cloud (Google) | Agentic / Long-context | Free / Professional Tiers |
-| 2025 | [Cursor Agent CLI](https://www.cursor.com) | TS | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
+| 2025 | [Cursor Agent CLI](https://www.cursor.com) | X | Cloud / Local | Agentic / Repository-wide | $0 - $40/mo |
 | 2025 | [Crush](https://github.com/charmbracelet/crush) | Go | Local / TUI | Agentic / Multimodal TUI | Open Source (MIT) |
 
 Orchestrators
