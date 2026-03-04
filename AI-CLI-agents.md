@@ -51,7 +51,7 @@ _⚠️ DO NOT: modify BUSL (Business Source License) agents to work with other 
 - [openai codex app](https://openai.com/codex/)
 - [warpdotdev oz](https://www.warp.dev/oz)
 - [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)
-- [microsoft/autogen](https://github.com/microsoft/autogen) [ag2ai/ag2](https://github.com/ag2ai/ag2)
+- ~~[microsoft/autogen](https://github.com/microsoft/autogen)~~ [ag2ai/ag2](https://github.com/ag2ai/ag2)
 - ~~[eastlondoner/vibe-tools](https://github.com/eastlondoner/vibe-tools)~~
 
 
