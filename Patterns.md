@@ -16,6 +16,9 @@ state
 imperative \
 declarative
 
+idiomatic \
+literal
+
 technical \
 intent
 
