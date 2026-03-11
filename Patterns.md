@@ -19,6 +19,9 @@ declarative
 idiomatic \
 literal
 
+verbose \
+terse
+
 technical \
 intent
 
