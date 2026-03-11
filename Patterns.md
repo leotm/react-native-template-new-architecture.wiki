@@ -13,6 +13,8 @@ ref/obj
 logic \
 state
 
+state(ful/less)
+
 imperative \
 declarative
 
@@ -54,8 +56,6 @@ static \
 dynamic
 
 disk/mem/cpu
-
-state(ful/less)
 
 top-down/bottom-up
 
