@@ -1,5 +1,3 @@
-_organic first principles decision matrix (taxonomy) of arch (comp sci / swe) dichotomies aka forks in the road_
-
 human/machine/(vm)
 
 hardware/kernel/software
@@ -179,3 +177,7 @@ EoL
 | 64-bit | x86_64 | x86_64 | x86_64 | Intel Mac/PC / sim/emu |
 | 32-bit | AArch32 / A32 | armeabi-v7a | armv7(s) | old device |
 | 32-bit | x86 | x86 | i386 | old sim/emu |
+
+---
+
+_organic first principles decision matrix (taxonomy) of arch (comp sci / swe) dichotomies aka forks in the road_
