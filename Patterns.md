@@ -162,6 +162,8 @@ CRUD
 free \
 fee
 
+activity/output/outcome
+
 (high/low)priority
 
 (cold/warm/hot)start
