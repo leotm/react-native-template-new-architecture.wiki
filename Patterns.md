@@ -22,8 +22,8 @@ intent
 direct \
 proxy
 
-OO \
-functional
+OOP \
+FP
 
 build(time) \
 run(time)
