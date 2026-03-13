@@ -68,6 +68,7 @@ gradle <command> -PreactNativeArchitectures=arm64-v8a
 - installs to `/Users/<user>/Library/Android/sdk/emulator`
 
 ```sh
+emulator -list-avds
 emulator -avd Pixel_3a_API_31_arm64-v8a -wipe-data
 ```
 
