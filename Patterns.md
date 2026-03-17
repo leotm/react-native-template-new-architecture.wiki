@@ -150,6 +150,9 @@ jitter
 latency \
 thruput
 
+debounce \
+throttle
+
 research \
 dev
 
