@@ -147,6 +147,9 @@ week(day/end)
 ping \
 jitter
 
+latency \
+thruput
+
 research \
 dev
 
