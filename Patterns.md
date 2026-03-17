@@ -92,6 +92,9 @@ user
 pure\
 side effects
 
+dirty \
+pristine
+
 named \
 anonymous
 
