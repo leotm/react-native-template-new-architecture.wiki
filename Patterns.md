@@ -176,6 +176,9 @@ activity/output/outcome
 relative \
 absolute
 
+glob \
+regex
+
 (high/low)priority
 
 (cold/warm/hot)start
