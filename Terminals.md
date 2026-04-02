@@ -14,5 +14,6 @@
 * 2022 Warp +IDE +agent(cloud:free/local:paid) 🤖
 * 2023 Tabby
 * 2023 Ghostty 👻
+  * 2026 cmux
 * 2024 Wave Terminal 🧪
 * 202? ❓⚡💡
