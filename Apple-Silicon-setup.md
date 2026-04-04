@@ -5,7 +5,7 @@
   * [macOS Tahoe 26 Developer Beta](https://github.com/user-attachments/assets/725ee5d3-2165-4fb7-bd38-8ee1510a594b) (17 GB) ⚠️🔥
     * `softwareupdate -l`
     * `softwareupdate -ia`
-* [brew](https://brew.sh/) 
+* choose your [OS package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/OS-package-managers) e.g. [brew](https://brew.sh/)
   - _adds `eval "$(/opt/homebrew/bin/brew shellenv)"` to shell config file_
     - i.e. shell setup prepending `$HOMEBREW_PREFIX/{bin,sbin}` to `$PATH` before
       - `/usr/local/bin`
