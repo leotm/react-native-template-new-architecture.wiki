@@ -24,7 +24,7 @@
 * choose your [terminal](https://github.com/leotm/react-native-template-new-architecture/wiki/Terminals)
 * choose your [window manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Window-managers)
 * choose your [node manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Node-version-managers)
-* choose your [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
+* choose your JS [package manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Package-Managers)
 * choose your [ruby manager](https://github.com/leotm/react-native-template-new-architecture/wiki/Ruby) (e.g. [rbenv](https://github.com/facebook/react-native/issues/35807#issuecomment-1378831502))
   * use project ruby version
   * per project ~~`gem install cocoapods`~~ `bundle install && bundle exec pod install`
