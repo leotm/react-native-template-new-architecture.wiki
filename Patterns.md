@@ -52,6 +52,8 @@ ESM [fetch/parse/modrec] bind exec
 prebuild \
 build from src
 
+cache
+
 static \
 dynamic
 
