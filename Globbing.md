@@ -1,3 +1,5 @@
+ANT-style patterns
+
 ## Brace expansion
 
 ```sh
