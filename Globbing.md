@@ -1,4 +1,4 @@
-Ant-style patterns
+Apache Ant-style patterns
 
 ## Brace expansion
 
