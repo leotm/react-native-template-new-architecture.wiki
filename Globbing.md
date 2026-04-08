@@ -1,4 +1,4 @@
-ANT-style patterns
+Ant-style patterns
 
 ## Brace expansion
 
