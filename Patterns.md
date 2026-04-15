@@ -183,6 +183,9 @@ regex
 
 (high/low)priority
 
+signal \
+noise
+
 (cold/warm/hot)start
 
 (non)breaking
