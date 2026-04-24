@@ -44,6 +44,9 @@ dynamic
 
 src/bundle/byte/machine/micro(code)
 
+minify \
+obfuscate
+
 (a)sync
 
 CJS\
