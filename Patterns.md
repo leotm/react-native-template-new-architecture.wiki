@@ -60,6 +60,9 @@ ESM [fetch/parse/modrec] bind exec
 stack \
 queue
 
+lifo \
+fifo
+
 prebuild \
 build from src
 
@@ -114,9 +117,6 @@ anonymous
 hoist/init(tdz)/assign/exec
 import/fn/var/(let/const)
 value/undefined/refError
-
-lifo \
-fifo
 
 relational \
 noSQL
