@@ -55,6 +55,8 @@ lossless
 CJS\
 ESM [fetch/parse/modrec] bind exec
 
+(v)DOM
+
 prebuild \
 build from src
 
