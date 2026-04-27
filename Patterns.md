@@ -63,6 +63,9 @@ queue
 lifo \
 fifo
 
+micro \
+macro
+
 prebuild \
 build from src
 
@@ -122,9 +125,6 @@ relational \
 noSQL
 
 (un)handled
-
-micro \
-macro
 
 unit \
 e2e
