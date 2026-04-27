@@ -57,6 +57,9 @@ ESM [fetch/parse/modrec] bind exec
 
 (v)DOM
 
+stack \
+queue
+
 prebuild \
 build from src
 
