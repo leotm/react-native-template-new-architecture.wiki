@@ -1,6 +1,9 @@
-https://cs.android.com
+https://developer.android.com/guide/platform
 
+https://developer.android.com/about/versions
 https://apilevels.com
+
+https://cs.android.com
 
 ---
 
