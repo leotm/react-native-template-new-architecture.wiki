@@ -135,6 +135,10 @@ e2e
 mono \
 poly
 
+model \
+harness \
+orchestrator
+
 manifest \
 lockfile
 
