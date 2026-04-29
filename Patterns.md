@@ -66,8 +66,8 @@ fifo
 micro \
 macro
 
-simplicity \
-complexity
+simple \
+complex
 
 prebuild \
 build from src
