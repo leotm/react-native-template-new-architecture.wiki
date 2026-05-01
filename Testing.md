@@ -14,7 +14,7 @@
 - e2e (Detox) native runtime
 - components ([RNTL](https://github.com/vanGalilea/react-native-testing))
 - units (Jest, Mocha, Chai)
-  - fn properties
+  - fn props
 - UI regressions (react-native-owl, Reg Suit, Loki, Jest snapshots)
 - src code mutations
 - cov: `<target>`%
