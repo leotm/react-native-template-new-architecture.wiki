@@ -18,6 +18,7 @@
 - src code mutations
 - cov: `<target>`%
   - CLI included for checking locally?
+- env: QA / prod
 
 # Reporting
 
