@@ -12,6 +12,8 @@
 # Tests
 
 - e2e (Detox) native runtime
+  - smoke (main)
+  - regression (nightly)
 - components ([RNTL](https://github.com/vanGalilea/react-native-testing))
 - units (Jest, Mocha, Chai)
   - fn props
