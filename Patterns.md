@@ -47,6 +47,9 @@ src/bundle/byte/machine/micro(code)
 minify \
 obfuscate
 
+tree shake \
+DCE
+
 lossy \
 lossless
 
