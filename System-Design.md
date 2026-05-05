@@ -40,7 +40,9 @@
 - langchain / TanStack AI (Vercel AI SDK) / callstackincubator/ai+
 - sentry-rn
 - oblador/rn-perf / reassure / shopify/rn-perf
-- GHA, BitRise / (fastlane), tsc, eslint(stylistic)+prettier / biome / oxc, lint-staged, husky, jest, maestro / detox / appium, rn-owl
+- GHA, BitRise / (fastlane)
+- tsc, eslint(stylistic)+prettier / biome / oxc, lint-staged, husky
+- jest, maestro / detox / appium, rn-owl
 - renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, SonarQube, CodeRabbit, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - ~~GitHub Copilot~~ / Claude Code / OpenAI Codex / Cursor
