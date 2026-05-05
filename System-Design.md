@@ -1,14 +1,14 @@
 - principles
-
-+ (non)functional requirements
-+ users, team, time, budget
-+ OSS / priv
-+ perf tradeoffs, data extremities
-+ [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
-  - Android / iOS
-  - macOS / Windows / visionOS
-  - tvOS / Web / (Skia)
-  - Android TV / horizonOS / VegaOS
+- PRD
+  - (non)functional requirements
+  - users, team, time, budget
+  - OSS / priv
+  - perf tradeoffs, data extremities
+  - [platforms](https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms)
+    - Android / iOS
+    - macOS / Windows / visionOS
+    - tvOS / Web / (Skia)
+    - Android TV / horizonOS / VegaOS
 - @lavamoat/allow-scripts
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - TypeScript, RN (Ignite / Nx / other) / Expo
