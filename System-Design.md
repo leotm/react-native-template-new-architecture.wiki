@@ -42,7 +42,7 @@
 - renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
 - ~~GitHub Copilot~~ / Claude Code / OpenAI Codex / Cursor
-- decision records
+- ADRs
 
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
 
