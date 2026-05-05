@@ -137,6 +137,8 @@ poly
 
 model \
 harness \
+context \
+prompt \
 orchestrator
 
 manifest \
