@@ -41,7 +41,7 @@
 - GHA, BitRise / (fastlane), eslint(stylistic)+prettier / biome / oxc, lint-staged, husky, jest, maestro / detox / appium, rn-owl
 - renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - ~~CodePush~~ / Expo EAS
-- GitHub Copilot / OpenAI Codex / Claude Code / Cursor
+- ~~GitHub Copilot~~ / OpenAI Codex / Claude Code / Cursor
 - decision records
 
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
