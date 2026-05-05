@@ -50,6 +50,8 @@ obfuscate
 lossy \
 lossless
 
+(de)serialise
+
 (a)sync
 
 CJS\
