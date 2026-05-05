@@ -36,6 +36,9 @@ OOP
 build(time) \
 run(time)
 
+concurrent \
+parallel
+
 AOT \
 JIT
 
