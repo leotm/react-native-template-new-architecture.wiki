@@ -63,8 +63,10 @@ ESM [fetch/parse/modrec] bind exec
 JS \
 HBC
 
-(v)DOM \
-shadow tree
+(v)DOM
+
+lazy \
+eager
 
 AST \
 IR
