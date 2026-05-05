@@ -9,6 +9,7 @@
     - macOS / Windows / visionOS
     - tvOS / Web / (Skia)
     - Android TV / horizonOS / VegaOS
+- RFC
 - ADR
 - @lavamoat/allow-scripts
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
