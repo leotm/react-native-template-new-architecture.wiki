@@ -30,8 +30,8 @@ intent
 direct \
 proxy
 
-OOP \
-FP
+FP \
+OOP
 
 build(time) \
 run(time)
