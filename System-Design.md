@@ -43,7 +43,8 @@
 - GHA, BitRise / (fastlane)
 - tsc, eslint(stylistic)+prettier / biome / oxc, lint-staged, husky
 - jest, maestro / detox / appium, rn-owl
-- renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, SonarQube, CodeRabbit, @lavamoat/git-safe-dependencies
+- renovate(pin) / dependabot, ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
+- SonarQube, CodeRabbit
 - ~~CodePush~~ / Expo EAS
 - ~~GitHub Copilot~~ / Claude Code / OpenAI Codex / Cursor
 - ADR
