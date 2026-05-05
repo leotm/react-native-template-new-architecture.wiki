@@ -144,6 +144,10 @@ context \
 prompt \
 orchestrator
 
+prompt \
+skill \
+ext
+
 manifest \
 lockfile
 
