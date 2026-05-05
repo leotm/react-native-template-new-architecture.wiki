@@ -50,7 +50,7 @@ obfuscate
 lossy \
 lossless
 
-(de)serialise
+(de)serialize
 
 (a)sync
 
