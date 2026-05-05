@@ -132,6 +132,9 @@ noSQL
 unit \
 e2e
 
+friction \
+guardrails
+
 mono \
 poly
 
