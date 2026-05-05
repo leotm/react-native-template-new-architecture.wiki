@@ -144,7 +144,7 @@ context \
 prompt \
 orchestrator
 
-prompt \
+sys prompt \
 skill \
 ext
 
