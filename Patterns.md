@@ -57,6 +57,9 @@ lossless
 CJS\
 ESM [fetch/parse/modrec] bind exec
 
+JS \
+HBC
+
 (v)DOM
 
 AST \
