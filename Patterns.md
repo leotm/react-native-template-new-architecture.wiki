@@ -202,7 +202,7 @@ absolute
 glob \
 regex
 
-(high/low)priority
+priority
 
 signal \
 noise
