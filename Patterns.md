@@ -258,3 +258,5 @@ EoL
 ---
 
 _organic first principles decision matrix (taxonomy) of (comp sci / swe) arch dichotomies_
+
+> develop the tools, refine the tools, then dissolve the tools
