@@ -241,6 +241,8 @@ noise
 
 opt(in/out)
 
+(green/brown)field
+
 nightly/dev/exp/canary \
 alpha/beta/rc \
 current/active/maintenance \
