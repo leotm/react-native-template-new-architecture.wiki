@@ -36,14 +36,14 @@ OOP
 build(time) \
 run(time)
 
-concurrent \
-parallel
-
 AOT \
 JIT
 
 static \
 dynamic
+
+concurrent \
+parallel
 
 src/bundle/byte/machine/micro(code)
 
