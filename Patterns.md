@@ -257,4 +257,4 @@ EoL
 
 ---
 
-_organic first principles decision matrix (taxonomy) of arch (comp sci / swe) dichotomies aka forks in the road_
+_organic first principles decision matrix (taxonomy) of arch (comp sci / swe) dichotomies_
