@@ -10,6 +10,7 @@
     - macOS / Windows / visionOS
     - tvOS / Web / (Skia)
     - Android TV / horizonOS / VegaOS
+  - validation contract
 - RFC
 - ADR
 - @lavamoat/allow-scripts
