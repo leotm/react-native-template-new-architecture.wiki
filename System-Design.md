@@ -1,6 +1,7 @@
 - principles
 - PRD
   - (non)functional requirements
+  - milestones
   - users, team, time, budget
   - OSS / priv
   - perf tradeoffs, data extremities
