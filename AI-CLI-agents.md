@@ -16,7 +16,7 @@
 * 2025 [**Cursor** Agent CLI](https://cursor.com/en/cli) [?]: cloud (OpenAI/Anthropic/Google/xAI) or local (workaround) [agentic/autonomous]
 * 2025 [charmbracelet/crush](https://github.com/charmbracelet/crush) [Go]: local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/Groq/OpenRouter) [agentic/multimodal]
 * 2025 [**badlogic/pi-mono/coding-agent**](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent) [TS]: local (Ollama/LMStudio/vLLM) or cloud (Anthropic/OpenAI/Google/Azure/Bedrock) [agentic/autonomous/multimodal]
-* 2026 [NousResearch/hermes-agent](https://github.com/nousresearch/hermes-agent) [Python]: local (Ollama/llama.cpp) or cloud (Nous Portal/OpenRouter/OpenAI/Anthropic) [agentic/autonomous/multimodal]
+* 2026 [**NousResearch/hermes-agent**](https://github.com/nousresearch/hermes-agent) [Python]: local (Ollama/llama.cpp) or cloud (Nous Portal/OpenRouter/OpenAI/Anthropic) [agentic/autonomous/multimodal]
 * 202? ❓⚡💡 _pretty saturated already_
 
 _cloud: $ per API call (key required)_
