@@ -9,7 +9,8 @@
 * 2025 [smol-ai/developer](https://github.com/smol-ai/developer) [Python]: cloud (OpenAI/LiteLLM) or local (Ollama) [agentic/semi-autonomous/one-shot/multimodal]
 * 2025 [block/goose](https://github.com/block/goose) [Rust/TS]: local (Ollama/LiteLLM) or cloud (Anthropic/OpenAI/Google) [agentic/autonomous]
 * 2025 [**anomalyco/opencode**](https://github.com/anomalyco/opencode) [TS]: local (Ollama/LSP) or cloud (75+ providers/Zen) [agentic/autonomous/multimodal]
-* 2025 [**anthropics/claude-code**](https://github.com/anthropics/claude-code) [Shell/Python/TS]: cloud (Anthropic) [agentic/autonomous/multi-modal] [$0-200/mo] LEAKED
+* 2025 [**anthropics/claude-code**](https://github.com/anthropics/claude-code) [Shell/Python/TS]: cloud (Anthropic) [agentic/autonomous/multi-modal] [$0-200/mo]
+  - vibe coded
 * 2025 [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) [Python]: local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [agentic/autonomous/multimodal]
 * 2025 [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) [TS]: cloud (Google) [agentic/autonomous/multimodal] [$0-45/mo]
 * 2025 [cline/cline](https://github.com/cline/cline) [TS]: local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [agentic/autonomous/multimodal]
