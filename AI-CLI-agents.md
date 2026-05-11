@@ -13,6 +13,7 @@
   - vibe coded
   - context bloat
   - v2.1.88 shipped Axios v1.14.1 (N.Korean Remote Access Trojan) live for 20 hours; Socket flagged this in 6 minutes...
+  - leaked own source code
 * 2025 [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) [Python]: local (LiteLLM) or cloud (Anthropic/Google/DeepSeek/OpenAI) [agentic/autonomous/multimodal]
 * 2025 [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) [TS]: cloud (Google) [agentic/autonomous/multimodal] [$0-45/mo]
 * 2025 [cline/cline](https://github.com/cline/cline) [TS]: local (Ollama/LMStudio) or cloud (Anthropic/OpenAI/xAI/Google) [agentic/autonomous/multimodal]
