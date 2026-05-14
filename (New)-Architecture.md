@@ -2,7 +2,7 @@
 
 > 2022 <s>is going to be</s> was the year of the New Architecture in open source
 
-Processes (single-threaded)
+App Process (threads)
 - UI (main): mount host (native) views
 - JS: logic -> render: React Elements (tree) -> React Shadow Nodes (C++) tree
 - Bg: calc (yoga) React Shadow Tree -> promote/mount to UI
@@ -43,7 +43,7 @@ https://github.com/facebook/hermes/tree/main/API/jsi/jsi
 - [Native Modules intro](https://reactnative.dev/docs/next/native-modules-intro) (then Android/iOS/npm)
 - Native Components (Android/iOS/Direct Manipulation)
 
-Processes (single-threaded)
+App Process (threads)
 - UI (main) ... JS ... Bg ...
 - RN modules: platform API (via 🌉)
 - [RN render (Android L 5.0 to draw UI w OpenGL)]
