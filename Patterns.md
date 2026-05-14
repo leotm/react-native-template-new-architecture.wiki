@@ -71,6 +71,14 @@ HBC
 lazy \
 eager
 
+script \
+bin
+
+codemod
+
+glob \
+regex
+
 AST \
 IR
 
@@ -114,9 +122,6 @@ prod
 
 client \
 server
-
-script \
-bin
 
 human \
 machine/device \
@@ -225,9 +230,6 @@ activity/output/outcome
 
 relative \
 absolute
-
-glob \
-regex
 
 priority \
 criticality
