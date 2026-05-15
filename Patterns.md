@@ -231,9 +231,6 @@ activity/output/outcome
 relative \
 absolute
 
-priority \
-criticality
-
 signal \
 noise
 
@@ -244,6 +241,9 @@ noise
 opt(in/out)
 
 (green/brown)field
+
+priority \
+criticality
 
 nightly/dev/exp/canary \
 alpha/beta/rc \
