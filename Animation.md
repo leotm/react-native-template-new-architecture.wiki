@@ -36,3 +36,10 @@ https://github.com/nandorojo/moti
 > declarative animations lib for RN, to make it ezto transition between styles w/o managing animations
 
 https://github.com/LegendApp/legend-motion
+
+# Rive
+
+> A runtime for interactive graphics and animations
+
+https://github.com/rive-app/rive-react-native
+https://github.com/rive-app/rive-nitro-react-native
