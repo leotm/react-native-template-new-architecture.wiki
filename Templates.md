@@ -8,6 +8,7 @@
   * ~~`npx @react-native-community/cli@0.74.7 init RN0747 --version 0.74.7`~~ [docs](https://reactnative-archive-august-2025.netlify.app/docs/0.74/getting-started-without-a-framework#optional-using-a-specific-version-or-template)
   * `npx @react-native-community/cli init RN0747 --version 0.74.7` ok
 * `npx @react-native-community/cli@latest init MyApp --version 0.86.0-rc.1`
+* `npx @react-native-community/cli@latest init MyApp --version 0.87.0-nightly-20260519-58cd1bf58`
 * `npx @react-native-community/cli@latest init MyApp --version nightly`
 * ~~https://github.com/react-native-community/react-native-template-typescript~~
 * **https://github.com/react-native-community/template**
