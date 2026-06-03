@@ -166,7 +166,7 @@ distributed
 model \
 harness \
 context \
-prompt \
+prompt(evals) \
 orchestrator
 
 sys prompt \
