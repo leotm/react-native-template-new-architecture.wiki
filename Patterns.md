@@ -253,6 +253,10 @@ lts/stable \
 deprecated/legacy \
 EoL
 
+branch cut \
+cherry-picks \
+release
+
 | Word Size | ISA (Exec State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
 | :--- | :--- | :--- | :--- | :--- |
 | 64-bit | AArch64 / A64 | arm64-v8a | arm64 | device / M1 sim/emu |
