@@ -109,7 +109,8 @@ top-down/bottom-up
 persistent \
 ephemeral
 
-(non)deterministic
+deterministic
+nondeterministic/probabilistic/stochastic
 
 (im)mutable
 
