@@ -51,7 +51,7 @@
 
 - TODO
 
-# 2025 the latest one
+# 2025 Valdi _SnapChat_
 
 - TODO
 
