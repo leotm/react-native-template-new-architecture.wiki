@@ -61,3 +61,10 @@ TODO
  └──────────────────────────┴────────────────────┴───────────────────────────────────────────────┘
 
 tag shorthand       │ NPM dist-tag                 │ "latest", "next", "canary"
+
+.yarnrc.yml
+
+```yml
+approvedGitRepositories:
+  - "https://github.com/.../*"
+```
