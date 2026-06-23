@@ -35,3 +35,5 @@
 ```
 
 exclusively for package.json
+
+i.e. can't be imported
