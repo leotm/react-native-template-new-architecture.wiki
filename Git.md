@@ -33,3 +33,5 @@
 ```json
 "ts-node": "https://github.com/TypeStrong/ts-node/archive/refs/pull/2161/head.tar.gz",
 ```
+
+exclusively for package.json
