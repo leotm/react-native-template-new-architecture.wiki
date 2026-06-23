@@ -41,15 +41,15 @@ yarn set resolution immer@npm:^1.10.0 <resolution>
 - lost if you delete/regen lockfile (e.g. renovate lockfile maintenance)
 - Yarn v2+ (berry)
 
+# Patches
+
+## Yarn v2+ (berry)
+
+`yarn patch <lib>` stored in `.yarn/patches`
+
 # Visualise dependencies
 
 - https://npm.anvaka.com
 - https://github.com/LavaMoat/LavaMoat/tree/lavamoat-viz
 - `npm list <dep>`
 - `yarn why <dep>`
-
-# Patches
-
-## Yarn v2+ (berry)
-
-`yarn patch <lib>` stored in `.yarn/patches`
