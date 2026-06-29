@@ -7,6 +7,24 @@ https://cs.android.com
 
 ---
 
+rncli > gradlew
+- metro > index.android.bundle
+- hermesc > index.android.bundle.hbc
+- rngp > node(codegen) > moduleJSI.h, moduleJSI.cpp
+- javac/kotlinc (.class)
+- ndk: /android/CMakeLists.txt > clang (.cpp -> .o -> .so native machinecode)
+- d8/r8 (app+libs .class -> classes.dex)
+- .apk
+
+runtime
+- .apk
+- ART(vm>process): classes.dex(bytecode: MainApplication.kt > SoLoader)
+- /lib/<cpu-arch>/libfbjni.so, libyoga.so, libhermes.so, libreactnative.so
+- MainActivity.kt
+- mmap: /assets/index.android.bundle(hbc)
+
+---
+
 # SDK
 
 - Nov 2007 - Android SDK
