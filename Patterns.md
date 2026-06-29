@@ -254,7 +254,7 @@ deprecated/legacy \
 EoL
 
 branch cut \
-cherry-picks \
+(cherry-picks) \
 release(bump/tag/publish) \
 active/security/commercial(support)
 
