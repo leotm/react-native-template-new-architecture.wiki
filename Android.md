@@ -19,7 +19,7 @@ rncli > gradlew
 runtime
 - .apk
 - ART(vm>process): classes.dex(bytecode: MainApplication.kt > SoLoader)
-- /lib/<cpu-arch>/libfbjni.so, libyoga.so, libhermes.so, libreactnative.so
+- /lib/<cpu-arch>/libfbjni.so, libyoga.so, libhermes.so, libreactnative.so, libappmodules.so
 - MainActivity.kt
 - mmap: /assets/index.android.bundle(hbc)
 
