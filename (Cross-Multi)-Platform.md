@@ -10,6 +10,7 @@ Which now?
 - simplicity
 - arch (lifecycle)
 - (declara/impera)tive/both
+- (iteration) speed
 
 # Native (Android/iOS) _Google/Apple_
 
