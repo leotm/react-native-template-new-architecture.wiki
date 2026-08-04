@@ -2,6 +2,7 @@ Which now?
 - team comp
 - existing app? (brownfield)
 - product requirements
+- company resources 
 
 # Native (Android/iOS) _Google/Apple_
 
