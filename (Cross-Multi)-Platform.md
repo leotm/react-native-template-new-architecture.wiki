@@ -11,6 +11,7 @@ Which now?
 - arch (lifecycle)
 - (declara/impera)tive/both
 - (iteration) speed
+- perf
 
 # Native (Android/iOS) _Google/Apple_
 
