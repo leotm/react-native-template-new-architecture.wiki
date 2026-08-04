@@ -8,6 +8,7 @@ Which now?
 - npm packages
 - platforms
 - simplicity
+- arch (lifecycle)
 
 # Native (Android/iOS) _Google/Apple_
 
