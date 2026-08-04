@@ -13,6 +13,7 @@ Which now?
 - (iteration) speed
 - [perf](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance)
 - typing: static analysis / unsound/dynamic (build/compile) / sound/static (run/exec)
+- accessibility
 
 # Native (Android/iOS) _Google/Apple_
 
