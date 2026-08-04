@@ -4,7 +4,7 @@ Which now?
 - product requirements
 - company resources
 - maturity (lindy effect)
-- devXP (buildtime / debugging)
+- devXP (buildtime / debugging / error monitoring)
 - js/npm eco
 - platforms
 - simplicity
