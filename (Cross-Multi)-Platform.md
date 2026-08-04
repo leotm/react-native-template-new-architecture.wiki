@@ -3,7 +3,7 @@ Which now?
 - existing app? (brownfield)
 - product requirements
 - company resources
-- maturity / lindy effect
+- maturity (lindy effect)
 - devXP (buildtime / debugging)
 - npm packages
 - platforms
