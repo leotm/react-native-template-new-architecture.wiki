@@ -7,7 +7,7 @@ Which now?
 - devXP (buildtime / debugging)
 - npm packages
 - platforms
-
+- simplicity
 
 # Native (Android/iOS) _Google/Apple_
 
