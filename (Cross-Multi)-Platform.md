@@ -5,7 +5,7 @@ Which now?
 - company resources
 - maturity (lindy effect)
 - devXP (buildtime / debugging)
-- npm packages
+- js/npm eco
 - platforms
 - simplicity
 - arch (lifecycle)
