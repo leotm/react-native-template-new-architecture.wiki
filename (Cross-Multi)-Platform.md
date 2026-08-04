@@ -1,6 +1,6 @@
 Which now?
 - team comp
-- existing app?
+- existing app? (brownfield)
 - product requirements
 
 # Native (Android/iOS) _Google/Apple_
