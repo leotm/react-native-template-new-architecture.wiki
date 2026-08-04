@@ -4,6 +4,7 @@ Which now?
 - product requirements
 - company resources
 - maturity / lindy effect
+- devXP (buildtime / debugging)
 
 # Native (Android/iOS) _Google/Apple_
 
