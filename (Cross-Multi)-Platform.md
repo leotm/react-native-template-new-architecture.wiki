@@ -9,7 +9,7 @@ Which now?
 - platforms
 - simplicity
 - arch (lifecycle)
-- declarative/imp/both
+- (declara/impera)tive/both
 
 # Native (Android/iOS) _Google/Apple_
 
