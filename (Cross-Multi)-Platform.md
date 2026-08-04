@@ -2,7 +2,8 @@ Which now?
 - team comp
 - existing app? (brownfield)
 - product requirements
-- company resources 
+- company resources
+- maturity / lindy effect
 
 # Native (Android/iOS) _Google/Apple_
 
