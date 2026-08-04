@@ -1,3 +1,8 @@
+Which now?
+- team comp
+- existing app?
+- product requirements
+
 # Native (Android/iOS) _Google/Apple_
 
 # 2013 Xamarin _Microsoft_
