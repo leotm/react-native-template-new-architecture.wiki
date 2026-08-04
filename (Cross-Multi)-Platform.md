@@ -11,7 +11,7 @@ Which now?
 - arch (lifecycle)
 - (declara/impera)tive/both
 - (iteration) speed
-- perf
+- [perf](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance)
 - typing: static analysis / unsound/dynamic (build/compile) / sound/static (run/exec)
 
 # Native (Android/iOS) _Google/Apple_
