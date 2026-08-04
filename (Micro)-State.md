@@ -1,6 +1,8 @@
 _aka client/UI state_
 
-note:
+[The Absolute State of Management](https://infrequently.org/2026/07/state-management/)
+
+nb:
 - [(Server)-State-query-clients](https://github.com/leotm/react-native-template-new-architecture/wiki/(Server)-State-query-clients)
 - [Micro-Frontends](https://github.com/leotm/react-native-template-new-architecture/wiki/Micro-Frontends)
 - [React](https://github.com/leotm/react-native-template-new-architecture/wiki/React)
