@@ -5,6 +5,9 @@ Which now?
 - company resources
 - maturity / lindy effect
 - devXP (buildtime / debugging)
+- npm packages
+- platforms
+
 
 # Native (Android/iOS) _Google/Apple_
 
