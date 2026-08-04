@@ -12,7 +12,7 @@ Which now?
 - (declara/impera)tive/both
 - (iteration) speed
 - perf
-- typing: static analysis / unsound (build/compile) / sound (run/exec)
+- typing: static analysis / unsound/dynamic (build/compile) / sound/static (run/exec)
 
 # Native (Android/iOS) _Google/Apple_
 
