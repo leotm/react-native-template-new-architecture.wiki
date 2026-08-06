@@ -71,6 +71,8 @@ HBC
 lazy \
 eager
 
+(non)greedy
+
 script \
 bin
 
