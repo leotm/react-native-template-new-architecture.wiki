@@ -11,6 +11,7 @@
 * `npx @react-native-community/cli@latest init MyApp --version 0.87.0-nightly-20260519-58cd1bf58`
 * `npx @react-native-community/cli@latest init MyApp --version nightly`
 * ~~https://github.com/react-native-community/react-native-template-typescript~~
+* ~~https://github.com/microsoft/TypeScript-React-Native-Starter~~
 * **https://github.com/react-native-community/template**
   * https://github.com/react-native-community/cli
 * **https://github.com/facebook/react-native/tree/main/packages/rn-tester**
