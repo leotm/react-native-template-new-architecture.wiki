@@ -47,7 +47,7 @@ brew untap <user>/python2
 ## Deps
 
 ```sh
-leo@Leos-MacBook-Pro ~ % brew deps --tree --installed folly
+user@MBP ~ % brew deps --tree --installed folly
 Warning: `brew deps` is not the actual runtime dependencies because --tree was passed!
 This means dependencies may differ from a formula's declared dependencies.
 Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
