@@ -17,7 +17,7 @@
 - Yarn 4 / pnpm / bun / npm + (workspaces) + (Turborepo)
 - TypeScript, RN (Ignite / Nx / other) / Expo
 - RN @latest ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2)
-- ~~JSC~~ / ~~V8~~ / Hermes / (Hermes V1) / (Static Hermes)
+- ~~JSC~~ / ~~V8~~ / ~~Hermes~~ / Hermes V1 / (Static Hermes)
 - ~~old arch~~ / new arch ([libs](https://github.com/reactwg/react-native-new-architecture/discussions/6))
 - Nitro / Turbo
 - Metro / (Re.Pack) / (rn-esbuild)
