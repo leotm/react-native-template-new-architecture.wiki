@@ -48,7 +48,7 @@
 - ~~dependabot~~ / renovate(pin), ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - SonarQube, CodeRabbit
 - ~~CodePush~~ / Expo EAS (billed per user) / Hot Updater (self-hosted) / Codemagic Patch (self-hosted)
-- ~~GitHub Copilot~~ / Pi / Claude Code / OpenAI Codex / Cursor / [other](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
+- ~~GitHub Copilot~~ / Pi / Claude Code / OpenAI Codex / Cursor / [other](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents), NVIDIA/SkillSpector
 - ADR
 
 [Navigation](https://github.com/leotm/react-native-template-new-architecture/wiki/Navigation-(routing))
