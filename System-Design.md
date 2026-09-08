@@ -47,7 +47,7 @@
 - jest, maestro / detox / appium, rn-owl
 - ~~dependabot~~ / renovate(pin), ~~depcheck~~ / knip / dependency-cruiser, @lavamoat/git-safe-dependencies
 - SonarQube, CodeRabbit
-- ~~CodePush~~ / Expo EAS (billed per user) / Hot Updater (self-hosted) / Codemagic Patch
+- ~~CodePush~~ / Expo EAS (billed per user) / Hot Updater (self-hosted) / Codemagic Patch (self-hosted)
 - ~~GitHub Copilot~~ / Pi / Claude Code / OpenAI Codex / Cursor / [other](https://github.com/leotm/react-native-template-new-architecture/wiki/AI-CLI-agents)
 - ADR
 
