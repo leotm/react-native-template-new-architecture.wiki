@@ -10,7 +10,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
   - Async code, Event handlers (e.g. Button onPress), Timers: `const { showBoundary } = useErrorBoundary()`; `try { ... } catch (error) { showBoundary(error) }`
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
 - ~~[Stack](https://legacy.reactjs.org/docs/implementation-notes.html)~~ [Fiber](https://legacy.reactjs.org/docs/codebase-overview.html#fiber-reconciler)  Reconciler
-- Portal
+- Portals
 - lazy
 
 # React 17 (RN 0.64)
