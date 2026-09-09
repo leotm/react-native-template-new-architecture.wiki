@@ -62,6 +62,7 @@ React Native New Architecture (RN 0.76) ✨
 - eslint-plugin-react-hooks upg
 + [19.3](https://react.dev/blog/2026/09/09/react-19-3)
 - Fragment [ref](https://react.dev/blog/2026/09/09/react-19-3#fragment-refs)
+- [browser](https://react.dev/blog/2026/09/09/react-19-3#browser)
 
 # React Experimental 🧪
 - [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
