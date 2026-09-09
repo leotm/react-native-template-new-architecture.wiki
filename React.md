@@ -25,7 +25,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 # React 18 (RN 0.69)
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
-  - [Suspense](https://react.dev/reference/react/Suspense) [*](https://reactjs.org/docs/react-api.html#reactsuspense) wait for children
+  - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~ wait for children
     - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </...> </...>`
   - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking update, old ui still visiable/interactive)
     - `const [isPending, startTransition] = useTransition()`
