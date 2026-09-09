@@ -25,17 +25,17 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 # React 18 (RN 0.69)
 + [React v18.0](https://reactjs.org/blog/2022/03/29/react-v18.html)
 - Concurrent rendering (default)
-  - ~~[Suspense](https://reactjs.org/docs/react-api.html#reactsuspense)~~ wait for children
+  - [Suspense](https://reactjs.org/docs/react-api.html#reactsuspense) wait for children
     - `<ErrorBoundary fallback={<p>RIP</p>}> <Suspense fallback={<Loading />}> <Component /> </...> </...>`
-  - ~~[startTransition](https://reactjs.org/docs/react-api.html#starttransition)~~, ~~[useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)~~ (background/non-blocking update, old ui still visiable/interactive)
+  - [startTransition](https://reactjs.org/docs/react-api.html#starttransition), [useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) (background/non-blocking update, old ui still visiable/interactive)
     - `const [isPending, startTransition] = useTransition()`
     - `<button disabled={pending} onClick={() => { startTransition(async () => { await fetchData() }) }} >`
     - wrap w ErrorBoundary>Suspense>Component as usual
-  - ~~[useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)~~
-  - ~~[useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)~~
+  - [useDeferredValue](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)
+  - [useSyncExternalStore](https://legacy.reactjs.org/docs/hooks-reference.html#usesyncexternalstore)
     - `const todos = useSyncExternalStore(todosStore.subscribe, todosStore.getSnapshot)`
-  - ~~[useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)~~
-  - ~~[useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)~~
+  - [useInsertionEffect](https://legacy.reactjs.org/docs/hooks-reference.html#useinsertioneffect)
+  - [useId](https://legacy.reactjs.org/docs/hooks-reference.html#useid) (SSR)
 - Auto batching
 
 ---
