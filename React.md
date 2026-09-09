@@ -5,7 +5,7 @@ https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
 # React 16 (RN 0.50)
 + ~~[React v16.0](https://legacy.reactjs.org/blog/2017/09/26/react-v16.0.html)~~
 - use{State,Effect,Context,Reducer,Callback,Memo,Ref,ImperativeHandle,LayoutEffect}
-- [Fragment](https://legacy.reactjs.org/docs/fragments.html), [Suspense](https://reactjs.org/docs/react-api.html#reactsuspense), [StrictMode](https://legacy.reactjs.org/docs/strict-mode.html), Profiler
+- [Fragment](https://legacy.reactjs.org/docs/fragments.html), [Suspense](https://reactjs.org/docs/react-api.html#reactsuspense), [StrictMode](https://legacy.reactjs.org/docs/strict-mode.html), [Profiler](https://legacy.reactjs.org/docs/profiler.html)
 - ErrorBoundary(react-error-boundary)
   - Async code, Event handlers (e.g. Button onPress), Timers: `const { showBoundary } = useErrorBoundary()`; `try { ... } catch (error) { showBoundary(error) }`
   - nb: try/catch: promise, !res.ok: http (e.g. 404)
