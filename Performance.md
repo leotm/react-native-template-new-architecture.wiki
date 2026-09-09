@@ -38,7 +38,7 @@
   - (dead/live)lock
   - race condition
 - backend
-  - http/rest
+  - rest
   - gql
   - sockets
   - webrtc
