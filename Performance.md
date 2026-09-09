@@ -115,6 +115,8 @@ Release builds (perf)
 
 https://reactnative.dev/docs/next/performance
 
+`The Ultimate Guide to React Native Optimization 2026.pdf`
+
 https://react.dev/reference/dev-tools/react-performance-tracks
 
 # [No Problem](https://youtu.be/Sss9aNbtEpA)
