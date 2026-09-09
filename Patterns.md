@@ -149,7 +149,7 @@ hoist/init(tdz)/assign/exec
 import/fn/var/(let/const)
 value/undefined/refError
 
-REST/GQL \
+REST/GQL(HTTP) \
 socket(new/io) \
 HLS \
 RTC(p2p) \
