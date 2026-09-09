@@ -113,7 +113,7 @@ Release builds (perf)
   - [react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 
-<img width="836" height="313" alt="image" src="https://github.com/user-attachments/assets/3718e0c4-f73f-44e5-b8b9-52dec0264b05" />
+<img alt="image" src="https://github.com/user-attachments/assets/3718e0c4-f73f-44e5-b8b9-52dec0264b05" />
 
 https://reactnative.dev/docs/next/performance
 
