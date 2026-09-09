@@ -40,7 +40,7 @@
 - backend
   - rest
   - gql
-  - sockets
+  - socket
   - webrtc
 
 # Metrics
