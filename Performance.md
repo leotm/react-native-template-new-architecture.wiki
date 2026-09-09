@@ -41,6 +41,7 @@
   - rest
   - gql
   - socket
+  - rpc
   - rtc
 
 # Metrics
