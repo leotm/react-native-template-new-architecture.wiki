@@ -41,6 +41,7 @@
   - rest
   - gql
   - socket
+  - hls
   - rpc
   - rtc
 
