@@ -41,7 +41,7 @@
   - rest
   - gql
   - socket
-  - webrtc
+  - rtc
 
 # Metrics
 - release
