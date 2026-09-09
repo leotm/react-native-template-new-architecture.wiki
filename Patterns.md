@@ -151,7 +151,7 @@ value/undefined/refError
 
 REST/GQL(HTTP) \
 socket(new/io) \
-HLS \
+HLS(HTTP) \
 RTC(p2p) \
 RPC(t/o/g/json/ocap) \
 (RTMP)
