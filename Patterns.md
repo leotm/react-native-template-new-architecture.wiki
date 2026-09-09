@@ -149,11 +149,11 @@ hoist/init(tdz)/assign/exec
 import/fn/var/(let/const)
 value/undefined/refError
 
-REST(GQL)
-socket(new/io)
-HLS
-RTC(p2p)
-RPC(t/o/g/json/ocap)
+REST(GQL) \
+socket(new/io) \
+HLS \
+RTC(p2p) \
+RPC(t/o/g/json/ocap) \
 (RTMP)
 
 relational \
