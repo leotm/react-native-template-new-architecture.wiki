@@ -156,6 +156,9 @@ RPC(t/o/g/json/ocap) \
 RTC(p2p) \
 (RTMP)
 
+TCP \
+UDP
+
 relational \
 noSQL
 
