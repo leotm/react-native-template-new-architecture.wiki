@@ -61,7 +61,7 @@ React Native New Architecture (RN 0.76) ✨
 - DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
 - eslint-plugin-react-hooks upg
 + [19.3](https://react.dev/blog/2026/09/09/react-19-3)
-- ViewTransition
+- ViewTransition (RN 🚧 [more](https://react.dev/reference/react/ViewTransition#caveats))
 - Fragment [ref](https://react.dev/blog/2026/09/09/react-19-3#fragment-refs)
 - DOM: [browser](https://react.dev/blog/2026/09/09/react-19-3#browser), [Trusted Types](https://react.dev/blog/2026/09/09/react-19-3#trusted-types-support)
 
