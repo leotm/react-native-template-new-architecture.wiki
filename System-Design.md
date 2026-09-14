@@ -29,7 +29,7 @@
 - View / ScrollView, SectionList / FlatList, FlashList / LegendList / (ShadowList)
 - fetch+/Axios+, rn-keychain+/expo-secure-store+, rn-app-auth+/expo-auth-session+
 - RTK(Query), redux-persist, rn-mmkv+ / Zustand, tanstack query / Zustand, apollo / urql
-- REST / GQL, sockets / HLS / RTC(p2p) / RPC(t/o/g/json/ocap) / ~~RTMP~~
+- REST / GQL, sockets / HLS / RTC(p2p) / ~~RTMP~~, [RPC(t/o/g/json/ocap)]
 - @rn-async-storage / rn-mmkv+, SQLite / WatermelonDB, MongoDB Realm / PouchDB
 - rn-fast-image+ / expo-image+
 - {rn,expo}-video+(rn-video-cache)
