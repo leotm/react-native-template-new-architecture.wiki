@@ -57,7 +57,7 @@ React Native New Architecture (RN 0.76) ✨
   - auto useCallback/useMemo (+inferred dep arrays)
   - can still `"use no memo"`
 - useEffectEvent
-- ViewTransition 🧪
+- [ViewTransition](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more#view-transitions) 🧪
 - DevTools: TS support, perf (re-render) insights, perf tracks (scheduler), debug react 19 hooks, Server Components, Suspense, Activity, cleaner errors
 - eslint-plugin-react-hooks upg
 + [19.3](https://react.dev/blog/2026/09/09/react-19-3)
