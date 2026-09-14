@@ -152,9 +152,9 @@ value/undefined/refError
 REST/GQL(HTTP) \
 socket(new/io) \
 HLS(HTTP) \
-RPC(t/o/g/json/ocap) \
 RTC(p2p) \
-(RTMP)
+(RTMP) \
+RPC(t/o/g/json/ocap)
 
 TCP \
 UDP
