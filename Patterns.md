@@ -154,7 +154,7 @@ socket(new/io) \
 HLS(HTTP) \
 RTC(p2p) \
 (RTMP) \
-RPC(t/o/g/json/ocap)
+[RPC(t/o/g/json/ocap)]
 
 TCP \
 UDP
