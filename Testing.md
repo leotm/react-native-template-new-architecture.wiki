@@ -15,7 +15,7 @@
 - units (Jest, Mocha, Chai)
   - fn props
 - UI regressions (react-native-owl, Reg Suit, Loki, Jest snapshots)
-- src code mutations
+- mutations (src code)
 - cov: `<target>`%
   - CLI included for checking locally?
 - env: QA / prod
