@@ -3,7 +3,7 @@
 - type (TypeScript, <s>Flow</s>)
 - rules (ESLint > Lint Staged)
 - format (Prettier)
-- enforce: Git hooks (Husky)
+- local: Git hooks (Husky)
 - prod: warnings as errors
 
 # Tests
