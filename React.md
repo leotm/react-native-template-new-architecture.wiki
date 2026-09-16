@@ -1,4 +1,6 @@
 https://github.com/leotm/react-native-template-new-architecture/wiki/Codemods
+- https://github.com/reactjs/react-codemod
+- https://github.com/eps1lon/types-react-codemod
 
 ---
 
