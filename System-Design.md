@@ -19,7 +19,7 @@
 - RN @latest ([React](https://github.com/leotm/react-native-template-new-architecture/wiki/React) 19.2, unofficial 19.3)
 - ~~JSC~~ / ~~V8~~ / ~~Hermes~~ / Hermes V1 / (Static Hermes)
 - ~~old arch~~ / new arch ([libs](https://github.com/reactwg/react-native-new-architecture/discussions/6))
-- Nitro / Turbo
+- Turbo / Nitro
 - Metro / (Re.Pack) / (rn-esbuild)
 - @lavamoat/rn-lockdown
 - StrictMode > Profiler > App
