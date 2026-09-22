@@ -108,6 +108,8 @@ https://github.com/emotion-js/emotion/tree/main/packages/native
 
 > A type-enforced system for building UI components in RN w TS
 
+> Restyle has a smaller user base than our other libraries, so we're archiving this repo. We'll keep it working through the end of 2026, then stop maintaining it. Anyone is welcome to fork it and take it forward, and we'll help with the handover if a team wants to pick it up.
+
 https://github.com/Shopify/restyle
 
 ## dripsy
