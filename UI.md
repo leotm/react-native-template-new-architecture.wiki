@@ -104,7 +104,7 @@ https://github.com/emotion-js/emotion/tree/main/packages/native
 - https://github.com/marklawlor/nativewind
 - https://github.com/vadimdemedes/tailwind-rn
 
-## Restyle
+## ~~Restyle~~
 
 > A type-enforced system for building UI components in RN w TS
 
