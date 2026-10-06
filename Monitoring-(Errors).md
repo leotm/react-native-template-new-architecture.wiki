@@ -1,5 +1,5 @@
 - Errors
-- [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance-n-Profiling) <--
+- [Performance](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance-n-Profiling) 👈
 - (Analytics)
 
 # Bugsnag RN (Oct2016)
