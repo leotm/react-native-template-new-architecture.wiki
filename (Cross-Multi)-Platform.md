@@ -81,7 +81,8 @@ Which now?
 
 # 2026 Angular Native (Google)
 
-- TODO
+- Fabric
+- Expo
 
 ---
 
