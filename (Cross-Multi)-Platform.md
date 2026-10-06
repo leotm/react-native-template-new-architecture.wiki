@@ -79,7 +79,7 @@ Which now?
 
 - TODO
 
-# 2026 Angular Native (Google)
+# 2026 Angular Native
 
 - web: Angular
 - RN Fabric
