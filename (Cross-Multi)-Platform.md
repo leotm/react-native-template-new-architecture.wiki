@@ -81,6 +81,7 @@ Which now?
 
 # 2026 Angular Native (Google)
 
+- web: Angular
 - Fabric
 - Expo
 
