@@ -110,6 +110,7 @@ Release builds (perf)
 - 23May: Expo dev menu
 - 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
 - 23Dec: [margelo/react-native-release-profiler](https://github.com/margelo/react-native-release-profiler)
+- 24May: React Compiler
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
 - 24Oct: React Native DevTools ([docs](https://reactnative-archive-august-2025.netlify.app/docs/0.76/react-native-devtools), [Issues and Feedback](https://github.com/react-native-community/discussions-and-proposals/discussions/819))
