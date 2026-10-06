@@ -1,5 +1,5 @@
 - Errors
-- [Performance/libs](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance) 👈
+- [Performance/libs](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance#libs) 👈
 - (Analytics)
 
 # Bugsnag RN (Oct2016)
