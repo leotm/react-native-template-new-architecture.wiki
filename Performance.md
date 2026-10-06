@@ -103,8 +103,8 @@ Release builds (perf)
 - 22Jun: [Shopify/react-native-performance](https://github.com/Shopify/react-native-performance)
 - 22Jul: [callstack/reassure](https://github.com/callstack/reassure)
 - 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
-- 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
 - 23May: Expo dev menu
+- 23Aug: [newrelic/newrelic-react-native-agent](https://github.com/newrelic/newrelic-react-native-agent) 💵
 - 23Dec: [margelo/react-native-release-profiler](https://github.com/margelo/react-native-release-profiler)
 - 24May: [expo/atlas](https://github.com/expo/atlas)
 - 24Oct: Expo dev tools (menu) plugins
