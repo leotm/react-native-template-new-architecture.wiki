@@ -114,6 +114,7 @@ Release builds (perf)
   - [react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
   - [callstackincubator/rozenite](https://github.com/callstackincubator/rozenite)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
+- 25Dec: RN 0.83 DevTools [Perf Panel](https://github.com/react/react-native/blob/main/CHANGELOG.md#v0830)
 - 26Oct: [callstackincubator/codex-mobile-dev-plugin](https://github.com/callstackincubator/codex-mobile-dev-plugin)
 
 <img alt="image" src="https://github.com/user-attachments/assets/3718e0c4-f73f-44e5-b8b9-52dec0264b05" />
