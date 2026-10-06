@@ -258,6 +258,8 @@ opt(in/out)
 priority \
 criticality
 
+backward compatible
+
 nightly/dev/exp/canary \
 alpha/beta/rc \
 current/active/maintenance \
