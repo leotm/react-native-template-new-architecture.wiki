@@ -67,7 +67,7 @@ JS \
 HBC
 
 primordials \
-intrinsics
+(visible/anonymous) intrinsics
 
 (v)DOM
 
