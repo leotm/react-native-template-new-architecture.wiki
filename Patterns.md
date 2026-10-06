@@ -66,7 +66,8 @@ ESM [fetch/parse/modrec] bind exec
 JS \
 HBC
 
-primordials
+primordials \
+intrinsics
 
 (v)DOM
 
