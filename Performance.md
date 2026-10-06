@@ -111,6 +111,7 @@ Release builds (perf)
   - [@react-native/debugger-frontend](https://github.com/facebook/react-native/tree/main/packages/debugger-frontend) ([facebook/react-native-devtools-frontend](https://github.com/facebook/react-native-devtools-frontend))
     - [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware)
   - [react-native/ReactCommon/jsinspector-modern](https://github.com/facebook/react-native/tree/main/packages/react-native/ReactCommon/jsinspector-modern)
+  - [callstackincubator/rozenite](https://github.com/callstackincubator/rozenite)
 - 24Dec: [software-mansion/radon-ide](https://github.com/software-mansion/radon-ide)
 - 26Oct: [callstackincubator/codex-mobile-dev-plugin](https://github.com/callstackincubator/codex-mobile-dev-plugin)
 
