@@ -85,6 +85,7 @@ Which now?
 - RN Fabric
 - Expo (go, eas, rn-screens)
 - e.g. @ng-native/components: rn-gesture-handler, rn-reanimated, rn-safe-area-context, rn-keyboard-controller, @rn-masked-view/masked-view
+- [comparison](https://github.com/ng-native/ng-native/blob/main/apps/documentation/src/content/guide/comparison.md)
 
 ---
 
