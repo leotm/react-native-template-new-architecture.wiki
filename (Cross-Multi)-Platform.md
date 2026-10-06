@@ -51,7 +51,7 @@ Which now?
   - Material Design (Android/iOS)
   - Cuptertino (native iOS)
 
-# 2019 Svelte Native
+# 2019 ~~Svelte Native~~
 
 - TODO
 
