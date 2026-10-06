@@ -15,20 +15,22 @@ Which now?
 - typing: static analysis / unsound/dynamic (build/compile) / sound/static (run/exec)
 - accessibility
 
-# Native (Android/iOS) _Google/Apple_
+# Native (Google/Apple)
 
-# 2013 Xamarin _Microsoft_
+- 
+
+# 2013 Xamarin (Microsoft)
 
 - C# -> native(+Windows)
 - succeeded by .NET MAUI, 2024 ☠️
 
-# 2014 NativeScript _Telerik_
+# 2014 NativeScript (Telerik)
 
 - js/ts -> native
 - 2015 official
 - 20:15 angular ☠️ 19 vue 20 svelte 23 react/solid
 
-# 2015 React Native (RN) _Meta_
+# 2015 React Native (Meta)
 
 - js/ts -> <s>bridge</s> new arch -> native
   - build: JSI codegen TurboModule(lazy) jsi::HostObject's
@@ -40,7 +42,7 @@ Which now?
 - js OTA: <s>codepush</s> expo eas)
 - js VM: debug: V8, prod: JSC/(Static)Hermes/any
 
-# 2017 Flutter _Google_
+# 2017 Flutter (Google)
 
 - Dart <-> native bridge
 - no VM (prod)
@@ -52,7 +54,7 @@ Which now?
 
 - TODO
 
-# 2020 Kotlin Multiplatform Mobile (KMM) _JetBrains_
+# 2020 KMM (JetBrains)
 
 - write native ez
 - no VM
@@ -68,11 +70,11 @@ Which now?
 - C#, XAML -> native(+Windows/macOS)
 - 2022 official
 
-# 2025 LynxJS _ByteDance_
+# 2025 LynxJS (ByteDance)
 
 - TODO
 
-# 2025 Valdi _SnapChat_
+# 2025 Valdi (SnapChat)
 
 - TODO
 
