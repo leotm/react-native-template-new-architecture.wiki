@@ -83,7 +83,7 @@ Which now?
 
 - web: Angular
 - Fabric
-- Expo (go, eas)
+- Expo (go, eas, react-native-screens)
 
 ---
 
