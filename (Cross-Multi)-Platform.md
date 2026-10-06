@@ -83,7 +83,7 @@ Which now?
 
 - web: Angular
 - Fabric
-- Expo
+- Expo (go, eas)
 
 ---
 
