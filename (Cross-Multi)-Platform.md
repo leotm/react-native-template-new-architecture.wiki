@@ -20,7 +20,7 @@ Which now?
 
 - https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms
 
-# 2013 Xamarin (Microsoft)
+# 2013 ~~Xamarin (Microsoft)~~
 
 - C# -> native(+Windows)
 - succeeded by .NET MAUI, 2024 ☠️
