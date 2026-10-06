@@ -100,6 +100,7 @@ Release builds (perf)
 - 21Feb: [oblador/react-native-performance](https://github.com/oblador/react-native-performance)
 - 21Mar: [getsentry/sentry-react-native](https://github.com/getsentry/sentry-react-native) 💵
 - 21Mar: [DataDog/dd-sdk-reactnative](https://github.com/DataDog/dd-sdk-reactnative) 💵
+- 21Mar: @logrocket/react-native 💵
 - 22Jun: [Shopify/react-native-performance](https://github.com/Shopify/react-native-performance)
 - 22Jul: [callstack/reassure](https://github.com/callstack/reassure)
 - 22Sep: [bamlab/android-performance-profiler](https://github.com/bamlab/android-performance-profiler) _flashlight_
