@@ -94,6 +94,7 @@ Release builds (perf)
 
 - 15Mar: ~~Chrome DevTools (Remote JS Debugging)~~
 - 16Apr: [infinitered/reactotron](https://github.com/infinitered/reactotron)
+- 16Oct: [bugsnag-react-native](https://github.com/bugsnag/bugsnag-react-native) 💵
 - 18Oct: [rnfirebase>perf](https://rnfirebase.io/perf/usage) 💵
 - 18Dec: ~~[welldone-software/why-did-you-render](https://github.com/welldone-software/why-did-you-render)~~
 - 20Feb: ~~[facebook/flipper](https://github.com/facebook/flipper)~~
