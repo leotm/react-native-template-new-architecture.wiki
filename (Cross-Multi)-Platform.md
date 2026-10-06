@@ -14,7 +14,7 @@ Which now?
 - [perf](https://github.com/leotm/react-native-template-new-architecture/wiki/Performance)
 - typing: static analysis / unsound/dynamic (build/compile) / sound/static (run/exec)
 - accessibility
-- ai support
+- ai integration support
 
 # Native (Google/Apple)
 
