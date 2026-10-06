@@ -66,6 +66,8 @@ ESM [fetch/parse/modrec] bind exec
 JS \
 HBC
 
+primordials
+
 (v)DOM
 
 lazy \
