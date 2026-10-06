@@ -82,7 +82,7 @@ Which now?
 # 2026 Angular Native (Google)
 
 - web: Angular
-- Fabric
+- RN Fabric
 - Expo (go, eas, react-native-screens)
 
 ---
