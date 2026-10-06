@@ -31,7 +31,7 @@ Which now?
 - 2015 official
 - 20:15 angular ☠️ 19 vue 20 svelte 23 react/solid
 
-# 2015 React Native (Meta)
+# 2015 React Native _RN_ (Meta)
 
 - js/ts -> <s>bridge</s> new arch -> native
   - build: JSI codegen TurboModule(lazy) jsi::HostObject's
