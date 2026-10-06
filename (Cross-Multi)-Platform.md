@@ -17,7 +17,7 @@ Which now?
 
 # Native (Google/Apple)
 
-- 
+- https://github.com/leotm/react-native-template-new-architecture/wiki/Platforms
 
 # 2013 Xamarin (Microsoft)
 
