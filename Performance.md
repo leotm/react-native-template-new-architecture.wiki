@@ -97,6 +97,7 @@ Release builds (perf)
 - 16Oct: [bugsnag-react-native](https://github.com/bugsnag/bugsnag-react-native) 💵
 - 18Oct: [rnfirebase>perf](https://rnfirebase.io/perf/usage) 💵
 - 18Dec: ~~[welldone-software/why-did-you-render](https://github.com/welldone-software/why-did-you-render)~~
+- 19Apr: @dynatrace/react-native-plugin 💵
 - 20Feb: ~~[facebook/flipper](https://github.com/facebook/flipper)~~
 - 21Feb: [oblador/react-native-performance](https://github.com/oblador/react-native-performance)
 - 21Mar: [getsentry/sentry-react-native](https://github.com/getsentry/sentry-react-native) 💵
