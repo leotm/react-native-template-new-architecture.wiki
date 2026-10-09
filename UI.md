@@ -150,6 +150,12 @@ https://github.com/wix/react-native-ui-lib
 
 https://github.com/ant-design/ant-design-mobile-rn
 
+## Tamagui
+
+> Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler
+
+https://github.com/tamagui/tamagui
+
 # Icons
 
 ## RN Vector Icons
