@@ -46,8 +46,7 @@ React Native New Architecture (RN 0.76) ✨
 
 ---
 
-# React Labs 🧪
-- [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
+[React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more) 🧪
 
 ---
 
