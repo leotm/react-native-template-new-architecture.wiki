@@ -46,6 +46,11 @@ React Native New Architecture (RN 0.76) ✨
 
 ---
 
+# React Labs 🧪
+- [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
+
+---
+
 # React 19 (RN 0.78)
 + [React v19](https://react.dev/blog/2024/12/05/react-19)
 - ~~useEffect+useState~~ use(fetchData), ~~useContext~~ use(Context)
@@ -67,9 +72,6 @@ React Native New Architecture (RN 0.76) ✨
 - Fragment [ref](https://react.dev/blog/2026/09/09/react-19-3#fragment-refs)
 - DOM: [browser](https://react.dev/blog/2026/09/09/react-19-3#browser), [Trusted Types](https://react.dev/blog/2026/09/09/react-19-3#trusted-types-support)
 - [RSC `<Context>`](https://react.dev/blog/2026/09/09/react-19-3#context-can-be-rendered-directly-in-server-components)
-
-# React Experimental 🧪
-- [React Labs: View Transitions, Activity, and more](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)
 
 ---
 
