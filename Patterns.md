@@ -1,3 +1,7 @@
+truth \
+understanding \
+utility
+
 human/machine/(vm)
 
 hardware/kernel/software
