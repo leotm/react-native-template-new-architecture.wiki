@@ -11,7 +11,7 @@ minimal/good/perfect
 code \
 data
 
-primitive/value \
+primitive/val \
 ref/obj
 
 logic \
@@ -21,6 +21,9 @@ state(ful/less)
 
 imperative \
 declarative
+
+statements \
+expressions
 
 idiomatic \
 literal
