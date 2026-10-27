@@ -266,7 +266,8 @@ noise
 (non)breaking
 
 default \
-opt(in/out)
+opt(in/out) \
+ft toggle
 
 (green/brown)field
 
