@@ -134,6 +134,7 @@ machine/device \
 vm/sim/emu
 
 compiler \
+interpreter (repl) \
 vm
 
 admin/sudo \
