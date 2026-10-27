@@ -14,18 +14,18 @@ data
 primitive/val \
 ref/obj
 
-logic \
-state
-
 src/bundle/byte/machine/micro(code)
 
 imperative \
 declarative
 
-state(ful/less)
-
 statements \
 expressions
+
+logic \
+state
+
+state(ful/less)
 
 idiomatic \
 literal
