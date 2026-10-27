@@ -22,6 +22,8 @@ state(ful/less)
 imperative \
 declarative
 
+src/bundle/byte/machine/micro(code)
+
 statements \
 expressions
 
@@ -51,8 +53,6 @@ dynamic
 
 concurrent \
 parallel
-
-src/bundle/byte/machine/micro(code)
 
 minify \
 obfuscate
