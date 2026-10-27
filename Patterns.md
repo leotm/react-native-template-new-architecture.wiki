@@ -17,12 +17,12 @@ ref/obj
 logic \
 state
 
-state(ful/less)
+src/bundle/byte/machine/micro(code)
 
 imperative \
 declarative
 
-src/bundle/byte/machine/micro(code)
+state(ful/less)
 
 statements \
 expressions
