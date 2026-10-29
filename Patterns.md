@@ -274,6 +274,8 @@ backward compatible
 
 minimal/good/perfect
 
+time/space
+
 nightly/dev/exp/canary \
 alpha/beta/rc \
 current/active/maintenance \
