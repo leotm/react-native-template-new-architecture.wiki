@@ -6,8 +6,6 @@ human/machine/(vm)
 
 hardware/kernel/software
 
-minimal/good/perfect
-
 code \
 data
 
@@ -15,6 +13,12 @@ primitive/val \
 ref/obj
 
 src/bundle/byte/machine/micro(code)
+
+AOT \
+JIT
+
+build(time) \
+run(time)
 
 imperative \
 declarative
@@ -41,12 +45,6 @@ proxy
 
 FP \
 OOP
-
-build(time) \
-run(time)
-
-AOT \
-JIT
 
 static \
 dynamic
@@ -269,12 +267,12 @@ default \
 opt(in/out) \
 ft toggle
 
-(green/brown)field
-
 priority \
 criticality
 
 backward compatible
+
+minimal/good/perfect
 
 nightly/dev/exp/canary \
 alpha/beta/rc \
@@ -287,6 +285,8 @@ branch cut \
 (cherry-picks) \
 release(bump/tag/publish) \
 active/security/commercial(support)
+
+(green/brown)field
 
 | Word Size | ISA (Exec State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
 | :--- | :--- | :--- | :--- | :--- |
