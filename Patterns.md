@@ -218,7 +218,7 @@ not to build
 
 UI \
 UX \
-DevX
+DX
 
 generic \
 custom
