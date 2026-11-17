@@ -288,6 +288,8 @@ branch cut \
 release(bump/tag/publish) \
 active/security/commercial(support)
 
+upstream/shim/polyfill/fork/patch/vendor/subsume
+
 (green/brown)field
 
 | Word Size | ISA (Exec State / Instruction Set) | Android (ABI) | iOS & Mac (Arch) | Context |
