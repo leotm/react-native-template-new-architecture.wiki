@@ -122,6 +122,7 @@ Release builds (perf)
 - 25Dec: RN [0.83](https://github.com/react/react-native/blob/main/CHANGELOG.md#v0830) DevTools panels (Network / [Perf](https://swmansion.com/blog/react-native-debugging-new-performance-panel-in-react-native-0-83-21ca90871f6d/))
 - 26Jun: [SymbioticSec/hermes-decomp](https://github.com/SymbioticSec/hermes-decomp)
 - 26Feb: [P1sec/hermes-dec](https://github.com/P1sec/hermes-dec)
+- 26Apr: [software-mansion/argent](https://github.com/software-mansion/argent)
 - 26Oct: [callstackincubator/codex-mobile-dev-plugin](https://github.com/callstackincubator/codex-mobile-dev-plugin)
 
 <img alt="image" src="https://github.com/user-attachments/assets/3718e0c4-f73f-44e5-b8b9-52dec0264b05" />
