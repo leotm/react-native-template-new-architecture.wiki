@@ -14,6 +14,8 @@ ref/obj
 
 src/bundle/byte/machine/micro(code)
 
+strict/sloppy
+
 AOT \
 JIT
 
