@@ -148,7 +148,7 @@ admin/sudo \
 user
 
 pure\
-side effects
+side fx
 
 dirty \
 pristine
