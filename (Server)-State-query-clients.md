@@ -81,4 +81,4 @@ _Redux + Promise/REST/GraphQL_
 
 ---
 
-[GraphQL](https://github.com/leotm/react-native-template-typescript/wiki/GraphQL)
+[GraphQL](https://github.com/leotm/react-native-template-new-architecture/wiki/GraphQL-(GQL))
